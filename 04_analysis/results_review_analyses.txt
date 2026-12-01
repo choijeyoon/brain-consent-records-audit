@@ -1,0 +1,72 @@
+== 1. consent to sharing by repository given length (Firth)
+  all four: penalised LR 7.04, df 3, p = 0.0707
+    DANDI vs OpenNeuro: OR 1.10, profile penalised likelihood CI (0.01-8.41); Wald (0.06-19.33)
+    EBRAINS vs OpenNeuro: OR 0.21, profile penalised likelihood CI (0.02-0.91); Wald (0.04-1.21)
+    Donders vs OpenNeuro: OR 0.43, profile penalised likelihood CI (0.05-1.65); Wald (0.08-2.23)
+  without DANDI: penalised LR 7.94, df 2, p = 0.0188
+    EBRAINS vs OpenNeuro: OR 0.21, profile penalised likelihood CI (0.02-0.91); Wald (0.04-1.21)
+    Donders vs OpenNeuro: OR 0.43, profile penalised likelihood CI (0.05-1.65); Wald (0.08-2.23)
+
+== 2. consent-to-sharing positives by depositor
+  positives 40 {'OpenNeuro': 38, 'EBRAINS': 1, 'Donders': 1}
+  OpenNeuro 38 positives: 31 distinct last authors (surname); largest groups {'scholte': 4, 'saxe': 3, 'pine': 3, 'henson': 1, 'nishimoto': 1}
+  datasets without an author list: 1
+
+== 3. country of origin without the funding route
+  all routes: EU/EEA 182, US 360
+    ethics_doc: 94/182 vs 193/360, OR 0.92, p = 0.716, q = 0.716
+    text_consent_any: 30/182 vs 75/360, OR 0.75, p = 0.251, q = 0.383
+    text_consent_sharing: 8/182 vs 6/360, OR 2.71, p = 0.082, q = 0.299
+    text_future_scope: 0/182 vs 0/360, OR nan, p = 1.000, q = nan
+    text_withdrawal: 0/182 vs 0/360, OR nan, p = 1.000, q = nan
+    reid_any: 0/182 vs 4/360, OR 0.00, p = 0.306, q = 0.383
+    text_deid: 25/182 vs 70/360, OR 0.66, p = 0.120, q = 0.299
+    pd: 180/182 vs 358/360, OR 0.50, p = 0.605, q = nan
+  without funding: EU/EEA 120, US 310
+    ethics_doc: 74/120 vs 180/310, OR 1.16, p = 0.514, q = 0.725
+    text_consent_any: 27/120 vs 70/310, OR 1.00, p = 1.000, q = 1.000
+    text_consent_sharing: 7/120 vs 4/310, OR 4.74, p = 0.013, q = 0.066
+    text_future_scope: 0/120 vs 0/310, OR nan, p = 1.000, q = nan
+    text_withdrawal: 0/120 vs 0/310, OR nan, p = 1.000, q = nan
+    reid_any: 0/120 vs 4/310, OR 0.00, p = 0.580, q = 0.725
+    text_deid: 19/120 vs 63/310, OR 0.74, p = 0.339, q = 0.725
+    pd: 119/120 vs 309/310, OR 0.39, p = 0.481, q = nan
+  EU/EEA list: AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV MT NL NO PL PT RO SE SI SK (United Kingdom and Switzerland not included)
+
+== 4. corrected machine-learning share, bootstrap over the 60-paper check
+  2019: screen 4/28; corrected 38% (95% interval 22-54%)
+  2026: screen 75/228; corrected 48% (95% interval 36-60%)
+  all years: screen 259/912 (28%); corrected 45% (95% interval 33-58%)
+  checked papers whose dataset is in the corpus: 52 of 60
+
+== 5. ethics field between the two dated events (OpenNeuro)
+  before BIDS release (2019-09-10 to 2020-04-13): ethics_field 2/71 (2.8%, 0.8-9.7)
+  before BIDS release (2019-09-10 to 2020-04-13): funding_field 31/71 (43.7%, 32.7-55.2)
+  BIDS release to page entry (2020-04-14 to 2020-11-16): ethics_field 8/125 (6.4%, 3.3-12.1)
+  BIDS release to page entry (2020-04-14 to 2020-11-16): funding_field 68/125 (54.4%, 45.7-62.9)
+  after page entry (2020-11-17 to 2021-06-21): ethics_field 35/106 (33.0%, 24.8-42.4)
+  after page entry (2020-11-17 to 2021-06-21): funding_field 66/106 (62.3%, 52.8-70.9)
+  of the filled fields between the two dates, latest snapshot after the page entry: 4
+
+== 6. agreement with the second coder at the dataset level
+  datasets of the sample in the corpus: 148
+    Q1_sharing (? as not applicable): both 31, first only 7, second only 4, kappa 0.80, AC1 0.88, PABAK 0.85
+    Q1_sharing (? as applicable): both 36, first only 6, second only 3, kappa 0.85, AC1 0.90, PABAK 0.88
+    Q2_future (? as not applicable): both 1, first only 1, second only 1, kappa 0.49, AC1 0.99, PABAK 0.97
+    Q2_future (? as applicable): both 2, first only 0, second only 4, kappa 0.49, AC1 0.97, PABAK 0.95
+    Q3_withdrawal (? as not applicable): both 0, first only 0, second only 0, kappa nan, AC1 1.00, PABAK 1.00
+    Q3_withdrawal (? as applicable): both 0, first only 0, second only 0, kappa nan, AC1 1.00, PABAK 1.00
+    Q4_reid (? as not applicable): both 13, first only 0, second only 1, kappa 0.96, AC1 0.99, PABAK 0.99
+    Q4_reid (? as applicable): both 13, first only 0, second only 1, kappa 0.96, AC1 0.99, PABAK 0.99
+  all datasets in the sample: 156
+    Q1_sharing (? as not applicable): both 32, first only 8, second only 4, kappa 0.79, AC1 0.88, PABAK 0.85
+    Q1_sharing (? as applicable): both 37, first only 7, second only 3, kappa 0.84, AC1 0.89, PABAK 0.87
+    Q2_future (? as not applicable): both 1, first only 1, second only 1, kappa 0.49, AC1 0.99, PABAK 0.97
+    Q2_future (? as applicable): both 2, first only 0, second only 4, kappa 0.49, AC1 0.97, PABAK 0.95
+    Q3_withdrawal (? as not applicable): both 0, first only 0, second only 0, kappa nan, AC1 1.00, PABAK 1.00
+    Q3_withdrawal (? as applicable): both 0, first only 0, second only 0, kappa nan, AC1 1.00, PABAK 1.00
+    Q4_reid (? as not applicable): both 13, first only 0, second only 1, kappa 0.96, AC1 0.99, PABAK 0.99
+    Q4_reid (? as applicable): both 13, first only 0, second only 1, kappa 0.96, AC1 0.99, PABAK 0.99
+
+== 7. EBRAINS data descriptors
+  EBRAINS datasets 90; with a data descriptor listed 59; text retrieved 57

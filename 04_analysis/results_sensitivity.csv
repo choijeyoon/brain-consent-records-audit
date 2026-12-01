@@ -1,0 +1,5 @@
+repo,item,k,n,pct,lo,hi,analysis
+OpenNeuro,Consent to sharing stated,39,1810,2.154696132596685,1.5801787220543615,2.931872671561099,sensitivity: ? counted as yes
+DANDI,Consent to sharing stated,0,47,0.0,0.0,7.555760416399634,sensitivity: ? counted as yes
+EBRAINS,Consent to sharing stated,2,90,2.2222222222222223,0.6115441986325209,7.744526688625375,sensitivity: ? counted as yes
+Donders,Consent to sharing stated,1,226,0.4424778761061947,0.07815095914513598,2.4633656369756776,sensitivity: ? counted as yes

@@ -1,0 +1,8 @@
+check,result
+"Second coder, consent to sharing: positive specific agreement","sentences 0.83 (both 35, first only 10, second only 4); datasets 0.85 (both 31, first only 7, second only 4)"
+"Second coder, consent to sharing: datasets under the second coder's labels","35 of the sampled datasets (first author 38); second-only marks among random unmarked sentences 1 of 120, about 4 (1-23) across the 501 unmarked candidates"
+"Second coder, scope of future use: positive specific agreement","sentences 0.50 (both 1, first only 1, second only 1); datasets 0.50 (both 1, first only 1, second only 1)"
+"Second coder, re-identification ban: positive specific agreement","sentences 0.89 (both 12, first only 1, second only 2); datasets 0.96 (both 13, first only 0, second only 1)"
+"Consent to sharing across repositories, EBRAINS length without the data descriptor","penalised likelihood ratio 1.56, 3 df, p = 0.67 (main analysis p = 0.071)"
+EBRAINS without closed or embargoed datasets,59 datasets; ban in the record or an attached agreement 40; consent to sharing 1; ethics approval documented 11
+DANDI draft metadata against the latest published version,"41 of 47 dandisets have a published version; the description differs for 1, the ethics approval and licence for none, the access entry for 3 (in form only: a schema key, or an empty entry in the published version, beside open access in the draft) and keywords for 4"

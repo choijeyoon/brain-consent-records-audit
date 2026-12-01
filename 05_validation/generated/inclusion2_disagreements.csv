@@ -1,0 +1,5 @@
+No,Repository,Dataset,included,live,brain,individual,j_live,j_brain,j_individual,Note
+42,EBRAINS,ea328dde-556e-4abf-af21-52c78d30aa63,True,True,True,True,1,1,0,
+79,OpenNeuro,ds001430,False,False,True,True,1,1,1,
+102,DANDI,DANDI:001333,True,True,True,True,1,1,?,
+160,EBRAINS,9ab095e0-24b6-4e87-be6e-e89ac1b80b63,True,True,True,True,1,1,0,

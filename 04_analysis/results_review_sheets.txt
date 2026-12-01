@@ -1,0 +1,32 @@
+== A. linked papers (100 random OpenNeuro datasets, seed 20261126)
+  sampled datasets outside the corpus: 2 ['ds000138', 'ds004616']
+  records stating consent to sharing: 4 of 98
+  DOI found: 44 (ReferencesAndLinks 26, README 18); paper reports the dataset: 40; read: 34; not viewable: 6
+  Q1 Consent to sharing: papers 4 ['ds003020', 'ds005106', 'ds002687', 'ds002338']; not stated in the record 4
+  Q2 Scope of future use: papers 0 []; not stated in the record 0
+  Q3 Withdrawal of shared data: papers 0 []; not stated in the record 0
+  consent to sharing in the record or the linked paper: 8 of 98
+
+== B. inclusion rules after correction (blind)
+  changed by the corrections: included 3 -> judged in 3, out 0, ? 0; excluded 2 -> judged out 2, in 0, ? 0
+  fresh sample: included 20 -> judged in 19, out 1, ? 0; excluded 20 -> judged out 18, in 2, ? 0
+    differ: DANDI:001940 (DANDI) rule in, judged 0: Size and Structural Control of Mechanoluminescent ZnS:Mn2+ Nanocrystals for Opto
+    differ: ccc680a2-995d-48f7-904a-53a7190c6632 (EBRAINS) rule out, judged 1: 3D reconstruction and analysis of four human brain cortex samples with two-photo
+    differ: ds004819 (OpenNeuro) rule out, judged 1: Flexible, Scalable, High Channel Count Stereo-Electrode for Recording in the Hum
+
+== C. Donders landing pages (30 random collections)
+  Only on the landing page: ethics approval: 0 of 30
+  Only on the landing page: consent mentioned: 0 of 30
+  Only on the landing page: consent to sharing: 0 of 30
+  Only on the landing page: re-identification ban (description): 0 of 30
+
+== D. second-coder disagreements, after the first author's second look
+  sentence labels changed by the second look: 4
+  Q1_sharing (? as not applicable): disagreements 13, kappa 0.80
+  Q1_sharing (? as applicable): disagreements 11, kappa 0.84
+  Q2_future (? as not applicable): disagreements 2, kappa 0.49
+  Q2_future (? as applicable): disagreements 4, kappa 0.49
+  Q3_withdrawal (? as not applicable): disagreements 0, kappa nan
+  Q3_withdrawal (? as applicable): disagreements 0, kappa nan
+  Q4_reid (? as not applicable): disagreements 2, kappa 0.92
+  Q4_reid (? as applicable): disagreements 2, kappa 0.92

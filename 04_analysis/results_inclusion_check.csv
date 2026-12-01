@@ -1,0 +1,5 @@
+repo,included_by_rule,included_judged_1,included_judged_0,included_judged_q,excluded_by_rule,excluded_judged_1,excluded_judged_0,excluded_judged_q
+DANDI,20,8,7,5,20,0,20,0
+Donders,20,19,1,0,20,13,7,0
+EBRAINS,20,18,2,0,20,0,20,0
+OpenNeuro,20,15,4,1,20,1,19,0

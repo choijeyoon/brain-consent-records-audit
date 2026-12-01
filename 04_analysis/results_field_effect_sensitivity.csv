@@ -1,0 +1,202 @@
+model,outcome,break_date,term,OR,lo,hi,p,n,notes
+M0 main (latest snapshot),ethics_field,2020-11-17,level change,3.616553615731504,1.484951437805836,8.808005246815897,0.004646941033937184,1810,
+M0 main (latest snapshot),ethics_field,2020-11-17,yearly trend change,0.3033925403631019,0.11476064403496467,0.8020783982349562,0.016190075629812953,1810,
+M0 main (latest snapshot),ethics_field,2020-11-17,yearly trend before,3.67002324680959,1.3913650199543124,9.680472369906985,0.008604205340511654,1810,
+M0 main (latest snapshot),funding_field,2020-11-17,level change,1.0615210565120858,0.6998972379881131,1.6099891416312073,0.7787619568463282,1810,
+M0 main (latest snapshot),funding_field,2020-11-17,yearly trend change,0.5920336571124751,0.48476401341655617,0.7230401627457129,2.754383459852646e-07,1810,
+M0 main (latest snapshot),funding_field,2020-11-17,yearly trend before,1.6501855338243543,1.3650872417707545,1.994826566916574,2.2673725283292047e-07,1810,
+M0 main (latest snapshot),ethics_text_only,2020-11-17,level change,0.7104129983200601,0.24904469047638583,2.0264902143334456,0.52262429966008,1810,
+M0 main (latest snapshot),ethics_text_only,2020-11-17,yearly trend change,1.1106449923812935,0.7145971161868547,1.7261926631944262,0.6409152266676672,1810,
+M0 main (latest snapshot),ethics_text_only,2020-11-17,yearly trend before,0.9744167213214782,0.6475415225785162,1.4662966214275028,0.9010798729934411,1810,
+M0 main (latest snapshot),consent_sharing,2020-11-17,level change,0.4892077583928309,0.08873096455055475,2.6971895559118226,0.4117403170597448,1810,
+M0 main (latest snapshot),consent_sharing,2020-11-17,yearly trend change,0.8496428475476243,0.33040344708165875,2.18488328364934,0.735272699826598,1810,
+M0 main (latest snapshot),consent_sharing,2020-11-17,yearly trend before,1.5002451817341986,0.6006170120048907,3.7473723859462558,0.3851388656811645,1810,
+M0 main (latest snapshot),ethics_field,2020-04-14,level change,7.292698501320674,1.5395983794570116,34.54371746605867,0.01228874918749686,1810,
+M0 main (latest snapshot),ethics_field,2020-04-14,yearly trend change,0.5459163507087683,0.14919872568715303,1.997501390166637,0.3604264440631151,1810,
+M0 main (latest snapshot),ethics_field,2020-04-14,yearly trend before,2.213892726967751,0.6058594134837495,8.089865235133741,0.2293447842208447,1810,
+M0 main (latest snapshot),funding_field,2020-04-14,level change,1.433382478475378,0.8821719714422572,2.3290077174422,0.1460146804449868,1810,
+M0 main (latest snapshot),funding_field,2020-04-14,yearly trend change,0.632672457804239,0.4822881645584228,0.8299487075958891,0.0009464887651487001,1810,
+M0 main (latest snapshot),funding_field,2020-04-14,yearly trend before,1.5728419808754908,1.2051799590693497,2.05266597588849,0.0008567418680919675,1810,
+M0 main (latest snapshot),ethics_text_only,2020-04-14,level change,0.7464530489769455,0.23037807077989061,2.418598924978995,0.6258875702500935,1810,
+M0 main (latest snapshot),ethics_text_only,2020-04-14,yearly trend change,1.0951273567661268,0.6117979309042598,1.9602941869465758,0.7596795568730177,1810,
+M0 main (latest snapshot),ethics_text_only,2020-04-14,yearly trend before,0.9656770153702531,0.5484039434058451,1.7004474698393657,0.9037057017816555,1810,
+M0 main (latest snapshot),consent_sharing,2020-04-14,level change,0.08435779257479688,0.015817271515477984,0.44990295330827845,0.0037897690872476593,1810,
+M0 main (latest snapshot),consent_sharing,2020-04-14,yearly trend change,0.26451499539317314,0.051084370339807866,1.3696592974021093,0.11295696650432888,1810,
+M0 main (latest snapshot),consent_sharing,2020-04-14,yearly trend before,5.097787020284091,0.9989049993979546,26.015919952187367,0.05015419752146635,1810,
+M1 first snapshot,ethics_field,2020-11-17,level change,0.9589370433706385,0.2599116315083119,3.5379726863782714,0.949805829223375,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,ethics_field,2020-11-17,yearly trend change,0.0015224593913370236,9.066109391857112e-06,0.25566453018448554,0.013075453902161945,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,ethics_field,2020-11-17,yearly trend before,763.81611532898,4.550649442981715,128204.79040327562,0.011095664134946512,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",ethics_field,2020-11-17,level change,0.8293325767600717,0.22456137668091644,3.062826444339081,0.778911617946738,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",ethics_field,2020-11-17,yearly trend change,0.0006680676858877838,2.2231485062999042e-06,0.20075781337265738,0.012020385592949441,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",ethics_field,2020-11-17,yearly trend before,1743.2614573599749,5.803612383136423,523632.57710786164,0.010344671694536504,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,funding_field,2020-11-17,level change,0.8501506140495084,0.5485088594527866,1.3176743713671375,0.46777797616643557,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,funding_field,2020-11-17,yearly trend change,0.37667652969442494,0.2878453602568241,0.4929216433992225,1.1199631530366622e-12,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,funding_field,2020-11-17,yearly trend before,2.63207406688045,2.026247976471867,3.419035564248855,4.1328686755192355e-13,1806,time = dataset creation; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",funding_field,2020-11-17,level change,0.7671894572384157,0.48478593961187716,1.2141021741863955,0.25780413127159396,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",funding_field,2020-11-17,yearly trend change,0.30547800532263786,0.22420716770207927,0.41620797716821684,5.714652513173637e-14,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+"M1b first snapshot, time = first snapshot date",funding_field,2020-11-17,yearly trend before,3.2352356128485296,2.3896283768815514,4.380074145379223,3.063336037837361e-14,1806,time = first snapshot date; 4 datasets without a readable first snapshot excluded
+M1 first snapshot,ethics_text_only,2020-11-17,(not refitted),,,,,1810,outcome from latest README / final human labels; identical to M0
+M1 first snapshot,consent_sharing,2020-11-17,(not refitted),,,,,1810,outcome from latest README / final human labels; identical to M0
+M2 two breaks,ethics_field,both,level change at 2020-04-14,0.35825488080488327,0.0300241934047315,4.274771278295024,0.417074064125855,1810,
+M2 two breaks,ethics_field,both,yearly trend change at 2020-04-14,111.61771289341686,0.9172282401384917,13582.78483627601,0.05426740988233138,1810,
+M2 two breaks,ethics_field,both,level change at 2020-11-17,1.228901790921207,0.3601967198413531,4.192707841410966,0.7420126409213017,1810,
+M2 two breaks,ethics_field,both,yearly trend change at 2020-11-17,0.0045059256431070425,4.4228442832728485e-05,0.45905676530364686,0.02202159988099458,1810,
+M2 two breaks,ethics_field,both,yearly trend before 2020-04-14,2.21389272696777,0.6058594134836052,8.089865235135811,0.22934478422092863,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_field,both,level change at 2020-04-14,1.00701704991833,0.15794775909732475,6.420371802814596,0.9940971042212662,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_field,both,level change at 2020-11-17,3.6174764475317076,1.4820639347259061,8.829670260390476,0.0047410979960396974,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_field,both,yearly trend change at 2020-11-17,0.3046552959549863,0.0702433852951245,1.3213322359601938,0.11234403301184696,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_field,both,yearly trend before 2020-04-14,3.6548114896572073,0.843943514876484,15.827655274873818,0.08308138281005611,1810,
+M2 two breaks,funding_field,both,level change at 2020-04-14,0.8202050999121712,0.39534200556422006,1.7016567843880537,0.5945255587014361,1810,
+M2 two breaks,funding_field,both,yearly trend change at 2020-04-14,3.7267838935625814,0.49971466419207017,27.793697452871086,0.19939849270553567,1810,
+M2 two breaks,funding_field,both,level change at 2020-11-17,0.6580708405412913,0.28544624593528484,1.517123582241479,0.32615387123086825,1810,
+M2 two breaks,funding_field,both,yearly trend change at 2020-11-17,0.1666709344575812,0.022725250475741494,1.2223935847315202,0.077995556076439,1810,
+M2 two breaks,funding_field,both,yearly trend before 2020-04-14,1.57284198087549,1.2051799590693506,2.052665975888487,0.0008567418680919306,1810,
+"M2b two level changes, slope change at 2020-11-17 only",funding_field,both,level change at 2020-04-14,1.0803739790991713,0.5943941746107865,1.9636934286559464,0.7998195843903239,1810,
+"M2b two level changes, slope change at 2020-11-17 only",funding_field,both,level change at 2020-11-17,1.0422530426764667,0.6712253091599991,1.618370746966895,0.853752887419102,1810,
+"M2b two level changes, slope change at 2020-11-17 only",funding_field,both,yearly trend change at 2020-11-17,0.6064904294054676,0.4617343450471078,0.7966282883351486,0.0003254979204270802,1810,
+"M2b two level changes, slope change at 2020-11-17 only",funding_field,both,yearly trend before 2020-04-14,1.61085044237522,1.2354956041627785,2.100241505479745,0.0004277854458181656,1810,
+M2 two breaks,ethics_text_only,both,level change at 2020-04-14,0.35339629387401267,0.038762277523956994,3.2219195697853418,0.3563079675575177,1810,
+M2 two breaks,ethics_text_only,both,yearly trend change at 2020-04-14,29.175466013062007,0.17443278953044494,4879.8612885266575,0.19654993750834515,1810,
+M2 two breaks,ethics_text_only,both,level change at 2020-11-17,0.2710551442554582,0.04950769876761029,1.484029616731338,0.13235288000903117,1810,
+M2 two breaks,ethics_text_only,both,yearly trend change at 2020-11-17,0.03841229844989301,0.00023633603169374547,6.2432489097374475,0.20953506742706118,1810,
+M2 two breaks,ethics_text_only,both,yearly trend before 2020-04-14,0.9656770153702527,0.5484039434058454,1.7004474698393635,0.9037057017816545,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_text_only,both,level change at 2020-04-14,0.8783865424943291,0.21132377713878087,3.651093731532349,0.858419870957655,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_text_only,both,level change at 2020-11-17,0.7375014768774748,0.23669537628089019,2.2979258697093927,0.5995070298224554,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_text_only,both,yearly trend change at 2020-11-17,1.0720018240819125,0.5947261842967833,1.9322974861007198,0.817089484160575,1810,
+"M2b two level changes, slope change at 2020-11-17 only",ethics_text_only,both,yearly trend before 2020-04-14,1.0095421740118269,0.5735555590882228,1.776942765106665,0.973737300469771,1810,
+M2 two breaks,consent_sharing,both,level change at 2020-04-14,,,,,1810,"not estimable: quasi-separation suspected (SE > 10 for post1, post2)"
+M2 two breaks,consent_sharing,both,yearly trend change at 2020-04-14,1.8936731269495935e-10,,,,1810,"quasi-separation suspected (SE > 10 for post1, post2)"
+M2 two breaks,consent_sharing,both,level change at 2020-11-17,,,,,1810,"not estimable: quasi-separation suspected (SE > 10 for post1, post2)"
+M2 two breaks,consent_sharing,both,yearly trend change at 2020-11-17,1320419541.6589792,,,,1810,"quasi-separation suspected (SE > 10 for post1, post2)"
+M2 two breaks,consent_sharing,both,yearly trend before 2020-04-14,5.097787020284095,0.9989049993980182,26.015919952185737,0.05015419752145737,1810,"quasi-separation suspected (SE > 10 for post1, post2)"
+"M2b two level changes, slope change at 2020-11-17 only",consent_sharing,both,level change at 2020-04-14,,,,,1810,"not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)"
+"M2b two level changes, slope change at 2020-11-17 only",consent_sharing,both,level change at 2020-11-17,,,,,1810,"not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)"
+"M2b two level changes, slope change at 2020-11-17 only",consent_sharing,both,yearly trend change at 2020-11-17,,,,,1810,"not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)"
+"M2b two level changes, slope change at 2020-11-17 only",consent_sharing,both,yearly trend before 2020-04-14,,,,,1810,"not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)"
+M3 clustered by last author,ethics_field,2020-11-17,level change,3.616553615731504,1.3011754159358393,10.052034410789666,0.01371176498438889,1810,
+M3 clustered by last author,ethics_field,2020-11-17,yearly trend change,0.3033925403631019,0.09299757350791374,0.9897788735331207,0.04804241245081031,1810,
+M3 clustered by last author,ethics_field,2020-11-17,yearly trend before,3.67002324680959,1.1305418892757824,11.913818284743964,0.03044941167762833,1810,
+M3 clustered by last author,ethics_field,2020-11-17,clusters,,,,,1810,1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+M3 clustered by last author,funding_field,2020-11-17,level change,1.0615210565120858,0.6668974609060797,1.6896554859986606,0.8012400919582561,1810,
+M3 clustered by last author,funding_field,2020-11-17,yearly trend change,0.5920336571124751,0.471889365549214,0.7427670058765442,5.909787780598299e-06,1810,
+M3 clustered by last author,funding_field,2020-11-17,yearly trend before,1.6501855338243543,1.3445507839205448,2.0252952351140716,1.6437581370619805e-06,1810,
+M3 clustered by last author,funding_field,2020-11-17,clusters,,,,,1810,1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+M3 clustered by last author,ethics_text_only,2020-11-17,level change,0.7104129983200601,0.24149984030011667,2.0898010845676485,0.5345485369029777,1810,
+M3 clustered by last author,ethics_text_only,2020-11-17,yearly trend change,1.1106449923812935,0.7243233228319237,1.7030133646378247,0.6303951797793546,1810,
+M3 clustered by last author,ethics_text_only,2020-11-17,yearly trend before,0.9744167213214782,0.6577521347077252,1.443534572811091,0.8971634515195323,1810,
+M3 clustered by last author,ethics_text_only,2020-11-17,clusters,,,,,1810,1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+M3 clustered by last author,consent_sharing,2020-11-17,level change,0.4892077583928309,0.1367806728500923,1.7496933293640902,0.2715160459050838,1810,
+M3 clustered by last author,consent_sharing,2020-11-17,yearly trend change,0.8496428475476243,0.3530661379191906,2.0446394906159524,0.7161093275054207,1810,
+M3 clustered by last author,consent_sharing,2020-11-17,yearly trend before,1.5002451817341986,0.7044046662162555,3.1952309705820316,0.29299808557881246,1810,
+M3 clustered by last author,consent_sharing,2020-11-17,clusters,,,,,1810,1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+M3b one dataset per depositor (earliest),ethics_field,2020-11-17,level change,2.0734842414943917,0.7557278014181935,5.689001902083617,0.1567493218776042,1001,
+M3b one dataset per depositor (earliest),ethics_field,2020-11-17,yearly trend change,0.17951552293967163,0.04581912223579313,0.7033269387061608,0.013697971112877318,1001,
+M3b one dataset per depositor (earliest),ethics_field,2020-11-17,yearly trend before,6.158269822267476,1.5766573066056506,24.05360191143669,0.008924548324344531,1001,
+M3b one dataset per depositor (earliest),funding_field,2020-11-17,level change,1.01377120465615,0.5933261843605129,1.7321535480482317,0.9600889272580686,1001,
+M3b one dataset per depositor (earliest),funding_field,2020-11-17,yearly trend change,0.6030649110874741,0.47383404536175083,0.7675414853470148,3.95558004957209e-05,1001,
+M3b one dataset per depositor (earliest),funding_field,2020-11-17,yearly trend before,1.6077039462885878,1.28403312271326,2.0129636324725055,3.477883741895675e-05,1001,
+M3b one dataset per depositor (earliest),ethics_text_only,2020-11-17,level change,0.4345404799372453,0.09736740973811221,1.9393083292651274,0.27478821603766823,1001,
+M3b one dataset per depositor (earliest),ethics_text_only,2020-11-17,yearly trend change,1.1576617024212372,0.6487617849827478,2.0657514796258787,0.6202435554342288,1001,
+M3b one dataset per depositor (earliest),ethics_text_only,2020-11-17,yearly trend before,1.001736049257891,0.598482484514969,1.6766992156772291,0.9947339490505605,1001,
+M3b one dataset per depositor (earliest),consent_sharing,2020-11-17,level change,0.5011469500209137,0.022605422363937366,11.110089494099581,0.6621308632178022,1001,
+M3b one dataset per depositor (earliest),consent_sharing,2020-11-17,yearly trend change,1.7482785866486228,0.48164188248626105,6.34595563150863,0.39571775950165855,1001,
+M3b one dataset per depositor (earliest),consent_sharing,2020-11-17,yearly trend before,0.950774475605733,0.27786772949578076,3.2532460861997397,0.9358976382646135,1001,
+M3c leave one depositor out,ethics_field,2020-11-17,"level change, smallest over 312 fits",2.6645650979681017,1.0293752413593702,6.897297385872404,0.04342207463586096,1795,"without a depositor of 15 datasets (ds000001..ds004636, created 2016-10-12 to 2023-07-11)"
+M3c leave one depositor out,ethics_field,2020-11-17,"level change, largest over 312 fits",4.2930004973656075,1.7047208085102719,10.811068403914716,0.0019887344386189166,1802,"without a depositor of 8 datasets (ds001547..ds005978, created 2018-10-11 to 2025-03-09)"
+M3c leave one depositor out,ethics_field,2020-11-17,"level change, without the depositor with most filled ethics fields after the page entry",3.115934273708544,1.2752508488078136,7.613440451459594,0.012653140669410872,1799,"without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)"
+M3c leave one depositor out,funding_field,2020-11-17,"level change, smallest over 312 fits",0.9880886758137366,0.6498732150479847,1.502322620265639,0.9552996151489576,1799,"without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)"
+M3c leave one depositor out,funding_field,2020-11-17,"level change, largest over 312 fits",1.1259477220832712,0.7406017671516147,1.7117948256326185,0.5788917058947269,1799,"without a depositor of 11 datasets (ds003458..ds005907, created 2021-01-04 to 2025-02-06)"
+M3c leave one depositor out,funding_field,2020-11-17,"level change, without the depositor with most filled ethics fields after the page entry",0.9880886758137366,0.6498732150479847,1.502322620265639,0.9552996151489576,1799,"without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)"
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,level change,4.836739449126077,1.9852966833788848,11.783653644611357,0.0005216874232892294,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,yearly trend change,0.40600729021889564,0.16306956970095327,1.0108686741075454,0.05277746799626391,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,yearly trend before,2.8206026087666696,1.136328634837307,7.0013188374157345,0.025385593247911654,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate modality = EEG,0.6748652233912866,0.5032256229876,0.9050474557298005,0.008632825899839202,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate modality = MEG,1.169219741592147,0.45735615009274977,2.989081493386654,0.7440850587749537,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate modality = iEEG,1.4867546940397813,0.8069287046970145,2.7393244376890764,0.2033881436923335,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate modality = other/multiple,1.5223535410397357,1.0566248556163595,2.1933615242888864,0.024096623667036417,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate country = EU/EEA,1.2656286613621575,0.8531732009763517,1.8774803364994181,0.24169136520746826,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate country = other,1.2698384338694644,0.8939979050139202,1.8036839226227792,0.18214860779202235,1810,
+"M4 adjusted (modality, country)",ethics_field,2020-11-17,covariate country = unresolved,0.16300673124033058,0.11994916286075603,0.22152046580352344,4.565079061723221e-31,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,level change,1.2944710260473171,0.8158137403057404,2.0539679028303848,0.27319339531793185,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",funding_field,2020-11-17,yearly trend change,0.6026375293472613,0.485824951721175,0.7475367217989313,4.090303346065868e-06,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",funding_field,2020-11-17,yearly trend before,1.6257338238460726,1.3263399821414164,1.9927096382406808,2.8746641720609087e-06,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate modality = EEG,0.2403528186702085,0.18289282346738403,0.315865195514445,1.4939945599634458e-24,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate modality = MEG,0.6805710392914237,0.29724560426546587,1.5582297362034383,0.362555496600391,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate modality = iEEG,0.8643910873287991,0.4669926754998757,1.5999650338277358,0.6427231085143184,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate modality = other/multiple,0.9904887503570231,0.6976597509191713,1.406226979973051,0.9573768566025134,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate country = EU/EEA,1.6453165035257786,1.0587735023049327,2.5567946221557816,0.026836385390804986,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate country = other,1.4880501573184362,1.0138433888275462,2.184058499662487,0.04233737409132982,1810,
+"M4 adjusted (modality, country)",funding_field,2020-11-17,covariate country = unresolved,0.23420747568183028,0.1777266350470109,0.30863771010319185,6.391882356195408e-25,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,level change,0.5749315166002761,0.19800107535624248,1.6694164321359186,0.3088195234584993,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,yearly trend change,1.388504787282087,0.8879804905583041,2.171157547721694,0.1501292474455262,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,yearly trend before,0.7798432144505533,0.5156492064841935,1.179397604955325,0.2387286217337511,1810,"ref: MRI, US"
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate modality = EEG,3.658421420276848,2.047302335943837,6.537406348520686,1.1914254411525863e-05,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate modality = MEG,1.673645146891307,0.21100874381440518,13.274748842524504,0.6259570245589892,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate modality = iEEG,1.2224976943242438,0.27396144324696503,5.4551494360498785,0.7923499087283201,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate modality = other/multiple,2.155512356585968,1.0200059585382502,4.555104291795723,0.04423550727505258,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate country = EU/EEA,0.21036398648075683,0.0728759806543341,0.6072372050535721,0.003948427466741788,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate country = other,0.6322976394361632,0.34139114084351163,1.171091621911204,0.1449180873262926,1810,
+"M4 adjusted (modality, country)",ethics_text_only,2020-11-17,covariate country = unresolved,0.16375529040421932,0.09032555763620898,0.29687937541855264,2.5118811504301883e-09,1810,
+"M4 adjusted (modality, country)",consent_sharing,2020-11-17,(model),,,,,1810,"not estimable: LinAlgError: Singular matrix; ref: MRI, US"
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,level change,0.5309077295448161,0.09628482396301802,2.9273877823019365,0.4672999334466319,1810,"ref: not MRI, US; refit because M4 was not estimable"
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,yearly trend change,0.8537854664127307,0.3318495694431262,2.196626694079633,0.7430216465394879,1810,"ref: not MRI, US; refit because M4 was not estimable"
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,yearly trend before,1.5210698905306774,0.6084008470098229,3.80284416639159,0.3696702905772302,1810,"ref: not MRI, US; refit because M4 was not estimable"
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,covariate country = EU/EEA,2.5829830093209103,0.8766060231059593,7.610946138381775,0.08523200862667395,1810,
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,covariate country = other,1.4590224671257968,0.4818764579334262,4.4176189239606805,0.5039170635758853,1810,
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,covariate country = unresolved,1.048273039305116,0.4077727982468988,2.6948250831303273,0.922041483415698,1810,
+"M4b adjusted (MRI vs not, country)",consent_sharing,2020-11-17,covariate MRI,2.576709757630545,1.1981427636947697,5.5414374448952355,0.015407186217972867,1810,
+M4c adjusted (modality only),ethics_field,2020-11-17,level change,3.9100548388372087,1.6046081696601528,9.52788919549892,0.0026948619257020443,1810,ref: MRI
+M4c adjusted (modality only),ethics_field,2020-11-17,yearly trend change,0.30254614598286356,0.11489728406269899,0.7966608714539707,0.015514051548714781,1810,ref: MRI
+M4c adjusted (modality only),ethics_field,2020-11-17,yearly trend before,3.6512948694259255,1.3898337356382933,9.592481375028122,0.00859056249570509,1810,ref: MRI
+"M4d adjusted (modality, country without the ethics-field route)",ethics_field,2020-11-17,level change,4.028224991875533,1.654579625431984,9.807081107344189,0.0021466581484742837,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",ethics_field,2020-11-17,yearly trend change,0.3127571265943412,0.11957718276911335,0.8180241244219612,0.017815630812603397,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",ethics_field,2020-11-17,yearly trend before,3.5383008371594844,1.3562383824002122,9.231100503207195,0.009801005433181036,1810,"ref: MRI, US"
+M4c adjusted (modality only),funding_field,2020-11-17,level change,1.3275218016705326,0.8635999161062312,2.0406603810899338,0.1965366062077485,1810,ref: MRI
+M4c adjusted (modality only),funding_field,2020-11-17,yearly trend change,0.5599439229107315,0.45699072260264406,0.6860909451706343,2.2147690797334663e-08,1810,ref: MRI
+M4c adjusted (modality only),funding_field,2020-11-17,yearly trend before,1.7354662986869351,1.4319055926755466,2.1033811790974544,1.9139491620455397e-08,1810,ref: MRI
+"M4d adjusted (modality, country without the ethics-field route)",funding_field,2020-11-17,level change,1.409867122078253,0.8977096104694202,2.214218583309826,0.13584798636015996,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",funding_field,2020-11-17,yearly trend change,0.6144413630734331,0.4971715456217098,0.7593720758564921,6.560567594797887e-06,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",funding_field,2020-11-17,yearly trend before,1.641075680152136,1.3433076248637406,2.004849327241759,1.2402356738941186e-06,1810,"ref: MRI, US"
+M4c adjusted (modality only),ethics_text_only,2020-11-17,level change,0.5705833613960112,0.19694848387818534,1.6530483804248859,0.3012045159258908,1810,ref: MRI
+M4c adjusted (modality only),ethics_text_only,2020-11-17,yearly trend change,1.2206534660215207,0.7812067937014813,1.9072989330398942,0.3812374608197565,1810,ref: MRI
+M4c adjusted (modality only),ethics_text_only,2020-11-17,yearly trend before,0.8742276462485205,0.5780081572270495,1.3222546566328321,0.5243027937790612,1810,ref: MRI
+"M4d adjusted (modality, country without the ethics-field route)",ethics_text_only,2020-11-17,level change,0.5924521933086762,0.20218123053050052,1.7360642253253578,0.3399136597757779,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",ethics_text_only,2020-11-17,yearly trend change,1.5172760706201494,0.9645402909444644,2.386760507663511,0.07126835650959937,1810,"ref: MRI, US"
+"M4d adjusted (modality, country without the ethics-field route)",ethics_text_only,2020-11-17,yearly trend before,0.7645451391743427,0.5039509245541648,1.1598932383192597,0.20678011031513266,1810,"ref: MRI, US"
+M4c adjusted (modality only),consent_sharing,2020-11-17,level change,0.5550025144526971,0.10048866320942562,3.0652989223954963,0.49950233251665976,1810,ref: MRI; modality collapsed to MRI vs not because the five-level fit was not estimable
+M4c adjusted (modality only),consent_sharing,2020-11-17,yearly trend change,0.8156280282490471,0.3157470969873472,2.106904819752267,0.6738332221363634,1810,ref: MRI; modality collapsed to MRI vs not because the five-level fit was not estimable
+M4c adjusted (modality only),consent_sharing,2020-11-17,yearly trend before,1.5831411915353861,0.6304499201818855,3.975472043224308,0.3280998161078017,1810,ref: MRI; modality collapsed to MRI vs not because the five-level fit was not estimable
+"M4d adjusted (modality, country without the ethics-field route)",consent_sharing,2020-11-17,level change,0.5432220002200371,0.09856119353607354,2.993978978298944,0.483468378533091,1810,"ref: MRI, US; modality collapsed to MRI vs not because the five-level fit was not estimable"
+"M4d adjusted (modality, country without the ethics-field route)",consent_sharing,2020-11-17,yearly trend change,0.8450503772331547,0.3277158579062596,2.1790527459497007,0.727574689827407,1810,"ref: MRI, US; modality collapsed to MRI vs not because the five-level fit was not estimable"
+"M4d adjusted (modality, country without the ethics-field route)",consent_sharing,2020-11-17,yearly trend before,1.5449168625151428,0.6168213330221336,3.869464274832381,0.35313291096865607,1810,"ref: MRI, US; modality collapsed to MRI vs not because the five-level fit was not estimable"
+M5 first snapshot + two breaks + clustered,ethics_field,both,level change at 2020-04-14,,,,,1806,"not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded"
+M5 first snapshot + two breaks + clustered,ethics_field,both,yearly trend change at 2020-04-14,,,,,1806,"not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded"
+M5 first snapshot + two breaks + clustered,ethics_field,both,level change at 2020-11-17,,,,,1806,"not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded"
+M5 first snapshot + two breaks + clustered,ethics_field,both,yearly trend change at 2020-11-17,,,,,1806,"not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded"
+M5 first snapshot + two breaks + clustered,ethics_field,both,yearly trend before 2020-04-14,,,,,1806,"not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded"
+M5b first snapshot + M2b + clustered,ethics_field,both,(model),,,,,1806,not estimable: LinAlgError: Singular matrix; 4 datasets without a readable first snapshot excluded
+M5 first snapshot + two breaks + clustered,funding_field,both,level change at 2020-04-14,1.1104865900490368,0.46901998080716756,2.629270643345462,0.8116410896784181,1806,4 datasets without a readable first snapshot excluded
+M5 first snapshot + two breaks + clustered,funding_field,both,yearly trend change at 2020-04-14,0.7098821676648083,0.07952712555142083,6.336613934859912,0.7589926452940632,1806,4 datasets without a readable first snapshot excluded
+M5 first snapshot + two breaks + clustered,funding_field,both,level change at 2020-11-17,0.9497979974497011,0.400842162037576,2.250552265694285,0.906845297819789,1806,4 datasets without a readable first snapshot excluded
+M5 first snapshot + two breaks + clustered,funding_field,both,yearly trend change at 2020-11-17,0.5320512857665416,0.06114336768852326,4.629751048844574,0.5675615893148255,1806,4 datasets without a readable first snapshot excluded
+M5 first snapshot + two breaks + clustered,funding_field,both,yearly trend before 2020-04-14,2.6249854651624016,1.7568961691028933,3.922001091181344,2.4674262064523476e-06,1806,4 datasets without a readable first snapshot excluded
+M5b first snapshot + M2b + clustered,funding_field,both,level change at 2020-04-14,1.0388498125421723,0.5112415995701354,2.110956803840557,0.9160909788857268,1806,4 datasets without a readable first snapshot excluded
+M5b first snapshot + M2b + clustered,funding_field,both,level change at 2020-11-17,0.8456185385086705,0.49723655581679876,1.4380895859414644,0.5359538356680189,1806,4 datasets without a readable first snapshot excluded
+M5b first snapshot + M2b + clustered,funding_field,both,yearly trend change at 2020-11-17,0.3825629915737236,0.2558871726867865,0.5719491172032256,2.8286106645428995e-06,1806,4 datasets without a readable first snapshot excluded
+M5b first snapshot + M2b + clustered,funding_field,both,yearly trend before 2020-04-14,2.591574583136747,1.7491576740997108,3.8397103471059304,2.0590618118688194e-06,1806,4 datasets without a readable first snapshot excluded
+"M5c first snapshot, from 2020-04-14, clustered",ethics_field,2020-11-17,level change,1.0251643604031122,0.28024829737934837,3.7501100833384338,0.9700396599507302,1492,
+"M5c first snapshot, from 2020-04-14, clustered",ethics_field,2020-11-17,yearly trend change,0.002459292136477112,2.104481561015499e-05,0.2873922929322171,0.013387853253612714,1492,
+"M5c first snapshot, from 2020-04-14, clustered",ethics_field,2020-11-17,yearly trend before,472.8511106057418,4.072625154087055,54900.258271179926,0.011121454604075083,1492,
+"M5d first snapshot, from 2020-04-14, flat before, clustered",ethics_field,2020-11-17,level change,5.175087383462136,2.0220227017737074,13.244920248905395,0.0006070714114708785,1492,
+"M5d first snapshot, from 2020-04-14, flat before, clustered",ethics_field,2020-11-17,yearly trend change,1.1628790180371698,1.0377807079616215,1.3030571875316663,0.009360874804324555,1492,
+"M5c first snapshot, from 2020-04-14, clustered",funding_field,2020-11-17,level change,0.9497979974496965,0.40094476316338856,2.249976352956712,0.9068177794840993,1492,
+"M5c first snapshot, from 2020-04-14, clustered",funding_field,2020-11-17,yearly trend change,0.5320512857665335,0.06118262512833758,4.626780398716656,0.5674466446964559,1492,
+"M5c first snapshot, from 2020-04-14, clustered",funding_field,2020-11-17,yearly trend before,1.8634303720981293,0.21477929710755422,16.16716694029838,0.5723254334117633,1492,
+"M5d first snapshot, from 2020-04-14, flat before, clustered",funding_field,2020-11-17,level change,1.182541640570471,0.7030129108904936,1.989159388142342,0.5274493169809886,1492,
+"M5d first snapshot, from 2020-04-14, flat before, clustered",funding_field,2020-11-17,yearly trend change,0.9914405254112195,0.9123996710420521,1.0773286604816972,0.8392943726337398,1492,
+"M6 local windows, latest snapshot, clustered",ethics_field,2020-11-17,level change (window after vs before),7.209507042253521,2.5568738848469175,20.328336137476338,0.00018774670653532116,231,2020-04-14 to 2021-06-21
+"M6 local windows, first snapshot, clustered",ethics_field,2020-11-17,level change (window after vs before),7.469696969696967,2.2912392555793053,24.35204995865558,0.0008529230688438203,231,2020-04-14 to 2021-06-21
+"M6 local windows, latest snapshot, clustered",funding_field,2020-11-17,level change (window after vs before),1.3830882352941178,0.6970701382496185,2.744247618198762,0.3535599743536728,231,2020-04-14 to 2021-06-21
+"M6 local windows, first snapshot, clustered",funding_field,2020-11-17,level change (window after vs before),1.3253856942496496,0.6608207035353459,2.6582811784250735,0.4275940328524134,231,2020-04-14 to 2021-06-21
+"M6b local windows, first snapshot, without the largest depositor, clustered",ethics_field,2020-11-17,level change (window after vs before),4.636363636363636,1.7165938598272088,12.522395816304964,0.0024793612502100465,220,"without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)"
+"M6b local windows, first snapshot, without the largest depositor, clustered",funding_field,2020-11-17,level change (window after vs before),1.082398316970547,0.582648643600838,2.010793519298579,0.8021492148761713,220,"without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)"

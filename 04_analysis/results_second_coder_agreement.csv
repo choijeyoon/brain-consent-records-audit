@@ -1,0 +1,9 @@
+item,mode,n,both_yes,first_only,second_only,both_no,kappa,ac1,pabak,agree_marked by first author,agree_negative,agree_open codebook flag
+Q1_sharing,? as not applicable,186,35,10,4,137,0.785,0.884,0.849,0.794,0.992,1.0
+Q1_sharing,? as applicable,186,41,8,3,134,0.842,0.905,0.882,0.857,0.983,1.0
+Q2_future,? as not applicable,186,1,1,1,183,0.495,0.989,0.978,0.968,1.0,1.0
+Q2_future,? as applicable,186,2,0,4,180,0.492,0.978,0.957,0.984,0.975,1.0
+Q3_withdrawal,? as not applicable,186,0,0,0,186,,1.0,1.0,1.0,1.0,1.0
+Q3_withdrawal,? as applicable,186,0,0,0,186,,1.0,1.0,1.0,1.0,1.0
+Q4_reid,? as not applicable,186,12,1,2,171,0.88,0.981,0.968,0.968,0.992,1.0
+Q4_reid,? as applicable,186,12,1,2,171,0.88,0.981,0.968,0.968,0.992,1.0

@@ -1,0 +1,21 @@
+== A. datasets of the corpus that may not record the brain
+  listed: 34 of 2173 {'OpenNeuro': 27, 'Donders': 4, 'EBRAINS': 3}
+  final positives among them, consent to sharing: 1 ['ds008162']
+  final positives among them, scope of future use: 0 []
+  final positives among them, withdrawal: 0 []
+  final positives among them, re-identification ban in the record: 0 []
+  re-identification ban in an attached agreement: 2 ['a12a4d28-ca1c-4e03-9891-3ab696a1ac28', '10.34973/s1m7-0a49']
+
+== B. EBRAINS records outside the corpus
+  EBRAINS records 657, in the corpus 90, outside 567: not from living participants 407, no brain record 9, group-level maps 151
+  candidate net: 15 sentences in 10 records
+    item rule Q1_sharing: 0 sentences
+    item rule Q2_future: 0 sentences
+    item rule Q3_withdrawal: 0 sentences
+    item rule Q4_reid: 0 sentences
+
+  shares if wrongly excluded EBRAINS datasets were added without a positive record
+    consent to sharing: EBRAINS 1/90 (1.1%), all 40/2173 (1.84%); +113: EBRAINS 0.5%, all 1.75%; +354: EBRAINS 0.2%, all 1.58%
+    scope of future use: EBRAINS 1/90 (1.1%), all 3/2173 (0.14%); +113: EBRAINS 0.5%, all 0.13%; +354: EBRAINS 0.2%, all 0.12%
+    withdrawal: EBRAINS 0/90 (0.0%), all 0/2173 (0.00%); +113: EBRAINS 0.0%, all 0.00%; +354: EBRAINS 0.0%, all 0.00%
+    re-identification ban in the record: EBRAINS 0/90 (0.0%), all 13/2173 (0.60%); +113: EBRAINS 0.0%, all 0.57%; +354: EBRAINS 0.0%, all 0.51%

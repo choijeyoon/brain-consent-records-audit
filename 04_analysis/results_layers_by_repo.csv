@@ -1,0 +1,49 @@
+repo,item,k,n,pct,lo,hi
+OpenNeuro,Re-identification ban in the record,11,1810,0.6077348066298343,0.3396882703722375,1.0849929604501893
+OpenNeuro,Re-identification ban in an attached agreement,0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Re-identification ban in site-wide terms,1810,1810,100.0,99.78821419027484,100.0
+OpenNeuro,Re-identification ban in any layer,1810,1810,100.0,99.78821419027484,100.0
+OpenNeuro,No redistribution (agreement),0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Purpose limited (agreement),0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Deletion after use (agreement),0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Participant withdrawal binds the user (agreement),0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Withdrawal of shared data in the record,0,1810,0.0,0.0,0.21178580972516362
+OpenNeuro,Consent to sharing stated,38,1810,2.0994475138121547,1.5333689873330207,2.868419186182689
+OpenNeuro,"Consent to sharing stated, not a withholding statement",21,1810,1.160220994475138,0.760102929861604,1.7672105019583353
+OpenNeuro,Some participants' data withheld for lack of consent,17,1810,0.9392265193370166,0.5872327230851441,1.49902782833579
+DANDI,Re-identification ban in the record,1,47,2.127659574468085,0.3765768038596795,11.112981041629332
+DANDI,Re-identification ban in an attached agreement,0,47,0.0,0.0,7.555760416399634
+DANDI,Re-identification ban in site-wide terms,0,47,0.0,0.0,7.555760416399634
+DANDI,Re-identification ban in any layer,1,47,2.127659574468085,0.3765768038596795,11.112981041629332
+DANDI,No redistribution (agreement),0,47,0.0,0.0,7.555760416399634
+DANDI,Purpose limited (agreement),0,47,0.0,0.0,7.555760416399634
+DANDI,Deletion after use (agreement),0,47,0.0,0.0,7.555760416399634
+DANDI,Participant withdrawal binds the user (agreement),0,47,0.0,0.0,7.555760416399634
+DANDI,Withdrawal of shared data in the record,0,47,0.0,0.0,7.555760416399634
+DANDI,Consent to sharing stated,0,47,0.0,0.0,7.555760416399634
+DANDI,"Consent to sharing stated, not a withholding statement",0,47,0.0,0.0,7.555760416399634
+DANDI,Some participants' data withheld for lack of consent,0,47,0.0,0.0,7.555760416399634
+EBRAINS,Re-identification ban in the record,0,90,0.0,0.0,4.09356255643268
+EBRAINS,Re-identification ban in an attached agreement,51,90,56.666666666666664,46.364097523724425,66.42342746875121
+EBRAINS,Re-identification ban in site-wide terms,90,90,100.0,95.90643744356734,100.00000000000003
+EBRAINS,Re-identification ban in any layer,90,90,100.0,95.90643744356734,100.00000000000003
+EBRAINS,No redistribution (agreement),51,90,56.666666666666664,46.364097523724425,66.42342746875121
+EBRAINS,Purpose limited (agreement),0,90,0.0,0.0,4.09356255643268
+EBRAINS,Deletion after use (agreement),50,90,55.55555555555556,45.271926455959665,65.38434437110338
+EBRAINS,Participant withdrawal binds the user (agreement),0,90,0.0,0.0,4.09356255643268
+EBRAINS,Withdrawal of shared data in the record,0,90,0.0,0.0,4.09356255643268
+EBRAINS,Consent to sharing stated,1,90,1.1111111111111112,0.19640841009183374,6.028408311753452
+EBRAINS,"Consent to sharing stated, not a withholding statement",1,90,1.1111111111111112,0.19640841009183374,6.028408311753452
+EBRAINS,Some participants' data withheld for lack of consent,0,90,0.0,0.0,4.09356255643268
+Donders,Re-identification ban in the record,1,226,0.4424778761061947,0.07815095914513598,2.4633656369756776
+Donders,Re-identification ban in an attached agreement,136,226,60.176991150442475,53.6758882257674,66.33790747324352
+Donders,Re-identification ban in site-wide terms,0,226,0.0,-1.734723475976807e-16,1.6713515657290352
+Donders,Re-identification ban in any layer,137,226,60.61946902654867,54.12292537037988,66.7610353590228
+Donders,No redistribution (agreement),151,226,66.8141592920354,60.43907404432765,72.62719711055993
+Donders,Purpose limited (agreement),17,226,7.522123893805309,4.749197665862447,11.714959416526822
+Donders,Deletion after use (agreement),13,226,5.752212389380531,3.392092550012471,9.591404410809684
+Donders,Participant withdrawal binds the user (agreement),1,226,0.4424778761061947,0.07815095914513598,2.4633656369756776
+Donders,Withdrawal of shared data in the record,0,226,0.0,-1.734723475976807e-16,1.6713515657290352
+Donders,Consent to sharing stated,1,226,0.4424778761061947,0.07815095914513598,2.4633656369756776
+Donders,"Consent to sharing stated, not a withholding statement",0,226,0.0,-1.734723475976807e-16,1.6713515657290352
+Donders,Some participants' data withheld for lack of consent,1,226,0.4424778761061947,0.07815095914513598,2.4633656369756776

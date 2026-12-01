@@ -1,0 +1,25 @@
+No,repo,id,sid,item,first,second,note
+5,OpenNeuro,ds002016,4,Q1_sharing,,1,Cant be sure about Q2
+20,OpenNeuro,ds005038,15,Q1_sharing,1,,
+22,OpenNeuro,ds004283,28,Q1_sharing,?,1,
+24,OpenNeuro,ds007441,24,Q1_sharing,1,,
+28,Donders,10.34973/dfcs-4194,3,Q1_sharing,1,,
+35,OpenNeuro,ds006248,142,Q1_sharing,?,1,
+37,OpenNeuro,ds003029,15,Q1_sharing,,?,Not clear who agreed to share
+44,OpenNeuro,ds007328,328,Q1_sharing,1,?,"Confused by ""author"""
+73,OpenNeuro,ds000117,84,Q1_sharing,1,,
+92,OpenNeuro,ds006071,2,Q1_sharing,1,,
+98,OpenNeuro,ds003568,5,Q1_sharing,1,?,Missing why?
+116,OpenNeuro,ds004944,66,Q1_sharing,,1,"If for reuse, then I assume also for sharing"
+129,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,1104,Q1_sharing,?,,Incomplete. NAS
+142,OpenNeuro,ds007738,26,Q1_sharing,1,,
+154,EBRAINS,0f03d410-70d3-47a4-8057-11331532b2f7,30,Q1_sharing,1,?,unclear wording. Ambiguous
+169,OpenNeuro,ds006948,4,Q1_sharing,1,,
+5,OpenNeuro,ds002016,4,Q2_future,,?,Cant be sure about Q2
+11,EBRAINS,40a998fb-9483-42ad-b46b-2f8d0bc5aa3e,66,Q2_future,,?,To what?
+13,EBRAINS,6f3f9c77-fd81-4b1c-a675-bb99a975d3fb,28,Q2_future,,?,To what?
+22,OpenNeuro,ds004283,28,Q2_future,,1,
+125,OpenNeuro,ds007036,8,Q2_future,1,?,I take a narrow approach to reuse
+57,OpenNeuro,ds004560,46,Q4_reid,,1,
+73,OpenNeuro,ds000117,84,Q4_reid,,1,
+147,OpenNeuro,ds004560,50,Q4_reid,1,,"Incomplete, so taken as NAS"

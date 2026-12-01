@@ -1,0 +1,71 @@
+Consent-like file names in the audited datasets. Retrieved 27 November 2026.
+Script: 04_analysis/consent_files.py. Candidate list: 05_validation/generated/consent_file_candidates_2026-11-27.csv
+Matching is on file paths only. Nothing here is a judgement of content.
+
+Datasets in the audit and listing status
+  OpenNeuro: 1825 datasets, 1823 listed, 2 not listed, 503536 keys listed (sources: {'s3': 1818, 'graphql': 5})
+  DANDI: 47 datasets, 47 listed, 0 not listed, 7850 keys listed (sources: {'dandi': 47})
+  EBRAINS: 90 datasets, not listed (no public file listing; no login attempted)
+  Donders: 226 datasets, not listed (no public file listing; no login attempted)
+  OpenNeuro folders not descended (sub-* or deeper than 4): 165588
+
+Keys hit per pattern (a key can hit several patterns)
+  OpenNeuro consent                                2
+  OpenNeuro informed                               0
+  OpenNeuro ICF                                    0
+  OpenNeuro assent                                 0
+  OpenNeuro permission                             0
+  OpenNeuro information sheet                      0
+  OpenNeuro participant information                10
+  OpenNeuro PIS                                    0
+  OpenNeuro patient information                    0
+  OpenNeuro toestemming                            0
+  OpenNeuro proefpersoneninformatie                0
+  OpenNeuro einwilligung                           0
+  OpenNeuro aufklaerung                            0
+  OpenNeuro consentement                           0
+  OpenNeuro consentimiento                         0
+  OpenNeuro consenso                               0
+  OpenNeuro 同意                                     0
+  OpenNeuro 동의                                     0
+  OpenNeuro document in docs/                      4
+  OpenNeuro README-like document in sourcedata/    19
+  DANDI     consent                                0
+  DANDI     informed                               0
+  DANDI     ICF                                    0
+  DANDI     assent                                 0
+  DANDI     permission                             0
+  DANDI     information sheet                      0
+  DANDI     participant information                0
+  DANDI     PIS                                    0
+  DANDI     patient information                    0
+  DANDI     toestemming                            0
+  DANDI     proefpersoneninformatie                0
+  DANDI     einwilligung                           0
+  DANDI     aufklaerung                            0
+  DANDI     consentement                           0
+  DANDI     consentimiento                         0
+  DANDI     consenso                               0
+  DANDI     同意                                     0
+  DANDI     동의                                     0
+  DANDI     document in docs/                      0
+  DANDI     README-like document in sourcedata/    0
+
+Candidates (keys hitting at least one pattern)
+  OpenNeuro: 35 candidate files in 25 datasets
+  DANDI: 0 candidate files in 0 datasets
+  Total: 35 candidate files in 25 datasets
+
+Documents (pdf, doc, docx, txt, md, rtf, odt, html)
+  candidate documents: 25
+  over 10 MB, not fetched: 0
+  fetched: 23 in 17 datasets
+  readable (text extracted, more than 0 characters): 22
+  fetched but no text: 1
+    no text layer (0 characters extracted): 1
+  extraction methods: {'decode utf-8': 21, 'ghostscript txtwrite': 2}
+  not fetched for other reasons: 2 ({'HTTP 403': 2})
+
+Listing failures: 2
+  OpenNeuro ds008092: S3 returned no keys; GraphQL failed: GraphQL error: Dataset ds008092 has been deleted. Reason: duplicate dataset.
+  OpenNeuro ds008958: S3 returned no keys; GraphQL failed: GraphQL error: Dataset ds008958 has been deleted. Reason: subject privacy.

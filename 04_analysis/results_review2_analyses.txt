@@ -1,0 +1,85 @@
+== 1. second coder: specific agreement and counts under the second coder's labels
+  candidates 567; unmarked pool 501; random sample from it 120
+  Q1_sharing: sentences both 35, first only 10, second only 4, neither 137; PSA 0.83, NSA 0.951
+     datasets in corpus: both 31, first only 7, second only 4, neither 106; PSA 0.85
+     second coder's count in the sample: 35 datasets (first author 38); second-only in the random sample 1/120, scaled to the pool 4.2 sentences (0.7-22.9)
+  Q2_future: sentences both 1, first only 1, second only 1, neither 183; PSA 0.50, NSA 0.995
+     datasets in corpus: both 1, first only 1, second only 1, neither 145; PSA 0.50
+     second coder's count in the sample: 2 datasets (first author 2); second-only in the random sample 0/120, scaled to the pool 0.0 sentences (0.0-15.5)
+  Q3_withdrawal: sentences both 0, first only 0, second only 0, neither 186; PSA nan, NSA 1.000
+     datasets in corpus: both 0, first only 0, second only 0, neither 148; PSA nan
+     second coder's count in the sample: 0 datasets (first author 0); second-only in the random sample 0/120, scaled to the pool 0.0 sentences (0.0-15.5)
+  Q4_reid: sentences both 12, first only 1, second only 2, neither 171; PSA 0.89, NSA 0.991
+     datasets in corpus: both 13, first only 0, second only 1, neither 134; PSA 0.96
+     second coder's count in the sample: 14 datasets (first author 13); second-only in the random sample 1/120, scaled to the pool 4.2 sentences (0.7-22.9)
+
+== 2. inclusion: estimated errors of the corrected rules, weighted by stratum size
+  OpenNeuro: included 1810, not judged in scope 0/5 -> about 0 (0-786); excluded 110, not judged out of scope 1/5 -> about 22 (4-69)
+  DANDI: included 47, not judged in scope 1/5 -> about 9 (2-29); excluded 621, not judged out of scope 0/5 -> about 0 (0-270)
+  EBRAINS: included 90, not judged in scope 0/5 -> about 0 (0-39); excluded 567, not judged out of scope 1/5 -> about 113 (21-354)
+  Donders: included 226, not judged in scope 0/5 -> about 0 (0-98); excluded 224, not judged out of scope 0/5 -> about 0 (0-97)
+  weighted totals: false inclusions about 9, false exclusions about 135
+  DANDI records excluded as not human: 619 of 668
+
+== 3. EBRAINS: length without the data descriptor; without closed or embargoed datasets
+  EBRAINS median characters: with descriptor 11029.5 ; Knowledge Graph text only 1357.5
+  consent to sharing, length from Knowledge Graph text only: penalised LR 1.56, df 3, p = 0.668
+    EBRAINS vs OpenNeuro OR 1.02 (profile 0.11-3.99)
+  EBRAINS positive 0f03d410-70d3-47a4-8057-11331532b2f7 descriptor exists: True
+  EBRAINS without closed or embargoed: n 59; ban in record or agreement 40; consent to sharing 1; ethics documented 11
+
+== 4. families of tests for the false discovery rate
+  across repositories, permutation (items): ['Ethics approval documented', 'Consent mentioned', 'Consent to sharing stated', 'Scope of future use stated', 'Withdrawal of shared data addressed', 'Re-identification ban attached to the dataset (record or agreement)', 'De-identification described']
+  left out (no positive record in any repository): ['Withdrawal of shared data addressed']
+    Ethics approval documented: p 0.0001, q 0.0001 (was 0.0001)
+    Consent mentioned: p 0.0001, q 0.0001 (was 0.0001)
+    Consent to sharing stated: p 0.2144, q 0.2144 (was 0.2144)
+    Scope of future use stated: p 0.2060, q 0.2144 (was 0.2144)
+    Re-identification ban attached to the dataset (record or agreement): p 0.0001, q 0.0001 (was 0.0001)
+    De-identification described: p 0.0001, q 0.0001 (was 0.0001)
+  across repositories, length-adjusted Firth (items with >= 20 positives): ['Ethics approval documented', 'Consent mentioned', 'Consent to sharing stated', 'Re-identification ban attached to the dataset (record or agreement)', 'De-identification described']
+  EU/EEA vs US columns: ['item', 'eu_k', 'eu_n', 'eu_pct', 'us_k', 'us_n', 'us_pct', 'OR', 'OR_lo', 'OR_hi', 'p', 'q']
+
+== 5. numbers no other script prints
+  DUO term, 'data use ontology' or Open Brain Consent in a record: 0 []
+  the bare word DUO (checked by hand, not DUO terms): []
+  DANDI ethics field filled: 5 of 47 ; by year: {2021: 1, 2022: 1, 2024: 2, 2025: 1} ; datasets by year: {2020: 5, 2021: 6, 2022: 8, 2023: 10, 2024: 8, 2025: 8, 2026: 2}
+    trend across years: odds ratio per year 1.13, p = 0.67
+  HCP-derived datasets: 10 {'EBRAINS': 6, 'OpenNeuro': 3, 'Donders': 1}
+    licences: {'CC0': 3, 'Creative Commons Attribution Non Commercial Share Alike 4.0 ': 2, 'Creative Commons Attribution Share Alike 4.0 International h': 2, 'The use of this dataset requires that the user cites the ass': 1, 'Creative Commons Attribution 4.0 International https://creat': 1, 'Creative Commons Attribution Non Commercial 4.0 Internationa': 1}
+  rule correction of 25 Nov, added ds001430: in corpus True
+  rule correction of 25 Nov, added ds001818: in corpus True
+  rule correction of 25 Nov, added ds005375: in corpus True
+  rule correction of 25 Nov, EBRAINS maps now excluded: 4 ['Functional map of right human hippocampus (v1.0)', 'Functional map of left human hippocampus (v1.0)', 'Right PMd subregions defined by their co-activation patterns (v1)', 'Left PMd subregions defined across CBP modalities (v1)']
+  outside-net probe: sentences 120 datasets 99 ; in corpus 102 sentences in 81 datasets
+  reuse_mentions_coded.csv columns: ['accession', 'pmid', 'pmcid', 'year', 'title', 'abstract', 'keywords', 'paper', 'ai', 'ai_v1']
+  reuse papers 912: before 2019 9, without a year 0
+
+== 6. consent documents named in the record; records partly not in English
+  consent_record (record names a deposited consent form or template): 1 {'EBRAINS': 1} ; of these with consent to sharing stated: 0
+  records where Dutch function words are over 3% of words: 13 {'OpenNeuro': 12, 'Donders': 1}
+  records where Dutch function words are over 8% of words: 0 {}
+  records where German function words are over 3% of words: 1 {'OpenNeuro': 1}
+  records where German function words are over 8% of words: 0 {}
+
+== 7. reuse: machine-learning shares among papers that analysed the dataset they name
+  screen flagged: ML 25/30; among papers that analysed the named dataset 23/28; of these in the corpus 18/23
+  screen unflagged: ML 9/30; among papers that analysed the named dataset 7/23; of these in the corpus 7/22
+  papers that analysed the named dataset: 51 of 60
+
+== 8. DANDI: draft metadata against the latest published version (retrieved 27 Nov 2026)
+  audited dandisets 47, with a published version 41; fields that differ: {'description': 1, 'ethicsApproval': 0, 'license': 0, 'access': 3, 'keywords': 4, 'name': 0}
+  description differs: ['DANDI:000469']
+   access draft: [{"status": "dandi:OpenAccess", "schemaKey": "AccessRequirements"}] | published: [{"status": "dandi:OpenAccess"}]
+   access draft: [{"status": "dandi:OpenAccess", "schemaKey": "AccessRequirements"}] | published: [{"status": "dandi:OpenAccess"}]
+   access draft: [{"status": "dandi:OpenAccess", "schemaKey": "AccessRequirements"}] | published: []
+
+== 9. record sentences on erasure, deletion or withdrawal (for the widened withdrawal definition)
+  OpenNeuro ds001491 | sub-02, participant withdrew from the study before scanning
+  OpenNeuro ds003800 | This study was approved by the Review Board of Tehran University of Medical Sciences (Approval ID: IR.TUMS.MEDICINE.REC.1398.524) and all participants provided informed consent before participating and were free to withdraw at any time.
+  OpenNeuro ds003800 | This study was approved by the Review Board of Tehran University of Medical Sciences (Approval ID: IR.TUMS.MEDICINE.REC.1398.524) and all participants provided informed consent before participating and were free to withdraw at any time.
+  OpenNeuro ds004356 | Subject 014 self-withdrew partway through the experiment.
+  OpenNeuro ds004532 | 2) Since this was updated, I had to erase each subject's *_events.json files.
+  OpenNeuro ds005048 | All methods were performed in accordance with the relevant guidelines and regulations, and all participants provided informed consent before participating and were free to withdraw at any time.
+  OpenNeuro ds008162 | Subject numbers were assigned during recruitment, and therefore some were assigned to participants who did not consent or withdrew before data collection.
+  sentences listed: 7

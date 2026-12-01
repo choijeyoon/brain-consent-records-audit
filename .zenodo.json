@@ -1,0 +1,32 @@
+{
+  "title": "Data and code for: Records of human brain datasets in four public repositories rarely state what participants consented to",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Choi, Jeyoon",
+      "affiliation": "Institute of Development, Aging and Cancer, Tohoku University"
+    },
+    {
+      "name": "Solarte Vasquez, Maria Claudia",
+      "affiliation": "Department of Law, Tallinn University of Technology"
+    }
+  ],
+  "description": "<p>Coded data, judgment sheets, results and code of an audit of the records and access terms of all 2,173 datasets of individual-level brain recordings from living human participants in OpenNeuro, DANDI, EBRAINS and the Donders Repository, retrieved on 4 November 2026. The audit asks what a user can learn from each dataset's record, attached agreement and the platform's site-wide terms about what participants consented to (consent to sharing, scope of future use, withdrawal) and which conditions are placed on the user.</p><p>Third-party texts (repository records, data descriptors, agreements, platform terms) are not redistributed; MANIFEST_third_party.csv lists each with its source and SHA-256.</p><p>Code: MIT License. Data written by the authors: CC BY 4.0. See README.md and LICENSE.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "informed consent",
+    "data sharing",
+    "neuroimaging",
+    "OpenNeuro",
+    "DANDI",
+    "EBRAINS",
+    "Donders Repository",
+    "data use agreement",
+    "re-identification",
+    "research ethics",
+    "metadata",
+    "audit"
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this deposit."
+type: dataset
+title: "Data and code for: Records of human brain datasets in four public repositories rarely state what participants consented to"
+authors:
+  - family-names: Choi
+    given-names: Jeyoon
+    affiliation: "Institute of Development, Aging and Cancer, Tohoku University"
+  - family-names: Solarte Vasquez
+    given-names: Maria Claudia
+    affiliation: "Department of Law, Tallinn University of Technology"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - informed consent
+  - data sharing
+  - neuroimaging
+  - OpenNeuro
+  - DANDI
+  - EBRAINS
+  - Donders Repository
+  - re-identification
+  - research ethics

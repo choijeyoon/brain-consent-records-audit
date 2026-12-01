@@ -1,0 +1,343 @@
+M0 check: ethics_field level change at 2020-11-17 OR 3.617 (1.485-8.808) equals results_field_effect.csv (3.617, 1.485-8.808)
+
+Sensitivity analyses of the field-effect interrupted time series (field_effect_sensitivity.py)
+OpenNeuro datasets in scope: 1810
+first snapshot read: 1806; missing: 4
+days from dataset creation to first snapshot: median 1, IQR 0-8; first snapshot after 2020-11-17 for datasets created before it: 6
+modality coding: {'MRI': 1112, 'EEG': 413, 'other/multiple': 201, 'iEEG': 56, 'MEG': 28}
+country group: {'unresolved': 998, 'US': 360, 'other': 270, 'EU/EEA': 182}
+clusters (last author surname): 1001; largest 30; top sizes [30, 17, 15, 15, 14, 13, 13, 11]
+
+== windows of 217 days: field filled in first vs latest snapshot
+  before BIDS release (2019-09-10 to 2020-04-13): n 71; ethics latest 2/71 (2.8%); with a first snapshot 71: ethics first 0/71 (0.0%) vs latest 2/71 (2.8%); funding first 27/71 (38.0%); filled only later 2, emptied later 0; first snapshot after page entry 3; depositors 63, with the ethics field filled (latest) 2, (first) 0; largest depositor among filled 1
+  BIDS release to page entry (2020-04-14 to 2020-11-16): n 125; ethics latest 8/125 (6.4%); with a first snapshot 125: ethics first 6/125 (4.8%) vs latest 8/125 (6.4%); funding first 62/125 (49.6%); filled only later 2, emptied later 0; first snapshot after page entry 1; depositors 106, with the ethics field filled (latest) 8, (first) 6; largest depositor among filled 1
+  after page entry (2020-11-17 to 2021-06-21): n 106; ethics latest 35/106 (33.0%); with a first snapshot 106: ethics first 29/106 (27.4%) vs latest 35/106 (33.0%); funding first 60/106 (56.6%); filled only later 8, emptied later 2; first snapshot after page entry 106; depositors 81, with the ethics field filled (latest) 23, (first) 17; largest depositor among filled 11
+
+== level change (odds ratio, 95% CI, p) by model
+  ethics_field
+    M0 main (latest snapshot)                        [2020-11-17] level change                     3.62 (1.48-8.81) p=0.0046 n=1810
+    M0 main (latest snapshot)                        [2020-04-14] level change                     7.29 (1.54-34.54) p=0.0123 n=1810
+    M1 first snapshot                                [2020-11-17] level change                     0.96 (0.26-3.54) p=0.9498 n=1806  [time = dataset creation; 4 datasets without a readable first snapshot excluded]
+    M1b first snapshot, time = first snapshot date   [2020-11-17] level change                     0.83 (0.22-3.06) p=0.7789 n=1806  [time = first snapshot date; 4 datasets without a readable first snapshot excluded]
+    M2 two breaks                                    [both] level change at 2020-04-14       0.36 (0.03-4.27) p=0.4171 n=1810
+    M2 two breaks                                    [both] level change at 2020-11-17       1.23 (0.36-4.19) p=0.7420 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-04-14       1.01 (0.16-6.42) p=0.9941 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-11-17       3.62 (1.48-8.83) p=0.0047 n=1810
+    M3 clustered by last author                      [2020-11-17] level change                     3.62 (1.30-10.05) p=0.0137 n=1810
+    M3b one dataset per depositor (earliest)         [2020-11-17] level change                     2.07 (0.76-5.69) p=0.1567 n=1001
+    M3c leave one depositor out                      [2020-11-17] level change, smallest over 312 fits   2.66 (1.03-6.90) p=0.0434 n=1795  [without a depositor of 15 datasets (ds000001..ds004636, created 2016-10-12 to 2023-07-11)]
+    M3c leave one depositor out                      [2020-11-17] level change, largest over 312 fits   4.29 (1.70-10.81) p=0.0020 n=1802  [without a depositor of 8 datasets (ds001547..ds005978, created 2018-10-11 to 2025-03-09)]
+    M3c leave one depositor out                      [2020-11-17] level change, without the depositor with most filled ethics fields after the page entry   3.12 (1.28-7.61) p=0.0127 n=1799  [without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)]
+    M4 adjusted (modality, country)                  [2020-11-17] level change                     4.84 (1.99-11.78) p=0.0005 n=1810  [ref: MRI, US]
+    M4c adjusted (modality only)                     [2020-11-17] level change                     3.91 (1.60-9.53) p=0.0027 n=1810  [ref: MRI]
+    M4d adjusted (modality, country without the ethics-field route) [2020-11-17] level change                     4.03 (1.65-9.81) p=0.0021 n=1810  [ref: MRI, US]
+    M5 first snapshot + two breaks + clustered       [both] level change at 2020-04-14     not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded
+    M5 first snapshot + two breaks + clustered       [both] level change at 2020-11-17     not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded
+    M5b first snapshot + M2b + clustered             [both] (model)                        not estimable: LinAlgError: Singular matrix; 4 datasets without a readable first snapshot excluded
+    M5c first snapshot, from 2020-04-14, clustered   [2020-11-17] level change                     1.03 (0.28-3.75) p=0.9700 n=1492
+    M5d first snapshot, from 2020-04-14, flat before, clustered [2020-11-17] level change                     5.18 (2.02-13.24) p=0.0006 n=1492
+    M6 local windows, latest snapshot, clustered     [2020-11-17] level change (window after vs before)   7.21 (2.56-20.33) p=0.0002 n=231  [2020-04-14 to 2021-06-21]
+    M6 local windows, first snapshot, clustered      [2020-11-17] level change (window after vs before)   7.47 (2.29-24.35) p=0.0009 n=231  [2020-04-14 to 2021-06-21]
+    M6b local windows, first snapshot, without the largest depositor, clustered [2020-11-17] level change (window after vs before)   4.64 (1.72-12.52) p=0.0025 n=220  [without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)]
+  funding_field
+    M0 main (latest snapshot)                        [2020-11-17] level change                     1.06 (0.70-1.61) p=0.7788 n=1810
+    M0 main (latest snapshot)                        [2020-04-14] level change                     1.43 (0.88-2.33) p=0.1460 n=1810
+    M1 first snapshot                                [2020-11-17] level change                     0.85 (0.55-1.32) p=0.4678 n=1806  [time = dataset creation; 4 datasets without a readable first snapshot excluded]
+    M1b first snapshot, time = first snapshot date   [2020-11-17] level change                     0.77 (0.48-1.21) p=0.2578 n=1806  [time = first snapshot date; 4 datasets without a readable first snapshot excluded]
+    M2 two breaks                                    [both] level change at 2020-04-14       0.82 (0.40-1.70) p=0.5945 n=1810
+    M2 two breaks                                    [both] level change at 2020-11-17       0.66 (0.29-1.52) p=0.3262 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-04-14       1.08 (0.59-1.96) p=0.7998 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-11-17       1.04 (0.67-1.62) p=0.8538 n=1810
+    M3 clustered by last author                      [2020-11-17] level change                     1.06 (0.67-1.69) p=0.8012 n=1810
+    M3b one dataset per depositor (earliest)         [2020-11-17] level change                     1.01 (0.59-1.73) p=0.9601 n=1001
+    M3c leave one depositor out                      [2020-11-17] level change, smallest over 312 fits   0.99 (0.65-1.50) p=0.9553 n=1799  [without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)]
+    M3c leave one depositor out                      [2020-11-17] level change, largest over 312 fits   1.13 (0.74-1.71) p=0.5789 n=1799  [without a depositor of 11 datasets (ds003458..ds005907, created 2021-01-04 to 2025-02-06)]
+    M3c leave one depositor out                      [2020-11-17] level change, without the depositor with most filled ethics fields after the page entry   0.99 (0.65-1.50) p=0.9553 n=1799  [without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18)]
+    M4 adjusted (modality, country)                  [2020-11-17] level change                     1.29 (0.82-2.05) p=0.2732 n=1810  [ref: MRI, US]
+    M4c adjusted (modality only)                     [2020-11-17] level change                     1.33 (0.86-2.04) p=0.1965 n=1810  [ref: MRI]
+    M4d adjusted (modality, country without the ethics-field route) [2020-11-17] level change                     1.41 (0.90-2.21) p=0.1358 n=1810  [ref: MRI, US]
+    M5 first snapshot + two breaks + clustered       [both] level change at 2020-04-14       1.11 (0.47-2.63) p=0.8116 n=1806  [4 datasets without a readable first snapshot excluded]
+    M5 first snapshot + two breaks + clustered       [both] level change at 2020-11-17       0.95 (0.40-2.25) p=0.9068 n=1806  [4 datasets without a readable first snapshot excluded]
+    M5b first snapshot + M2b + clustered             [both] level change at 2020-04-14       1.04 (0.51-2.11) p=0.9161 n=1806  [4 datasets without a readable first snapshot excluded]
+    M5b first snapshot + M2b + clustered             [both] level change at 2020-11-17       0.85 (0.50-1.44) p=0.5360 n=1806  [4 datasets without a readable first snapshot excluded]
+    M5c first snapshot, from 2020-04-14, clustered   [2020-11-17] level change                     0.95 (0.40-2.25) p=0.9068 n=1492
+    M5d first snapshot, from 2020-04-14, flat before, clustered [2020-11-17] level change                     1.18 (0.70-1.99) p=0.5274 n=1492
+    M6 local windows, latest snapshot, clustered     [2020-11-17] level change (window after vs before)   1.38 (0.70-2.74) p=0.3536 n=231  [2020-04-14 to 2021-06-21]
+    M6 local windows, first snapshot, clustered      [2020-11-17] level change (window after vs before)   1.33 (0.66-2.66) p=0.4276 n=231  [2020-04-14 to 2021-06-21]
+    M6b local windows, first snapshot, without the largest depositor, clustered [2020-11-17] level change (window after vs before)   1.08 (0.58-2.01) p=0.8021 n=220  [without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)]
+  ethics_text_only
+    M0 main (latest snapshot)                        [2020-11-17] level change                     0.71 (0.25-2.03) p=0.5226 n=1810
+    M0 main (latest snapshot)                        [2020-04-14] level change                     0.75 (0.23-2.42) p=0.6259 n=1810
+    M1 first snapshot                                [2020-11-17] (not refitted)                 outcome from latest README / final human labels; identical to M0
+    M2 two breaks                                    [both] level change at 2020-04-14       0.35 (0.04-3.22) p=0.3563 n=1810
+    M2 two breaks                                    [both] level change at 2020-11-17       0.27 (0.05-1.48) p=0.1324 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-04-14       0.88 (0.21-3.65) p=0.8584 n=1810
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-11-17       0.74 (0.24-2.30) p=0.5995 n=1810
+    M3 clustered by last author                      [2020-11-17] level change                     0.71 (0.24-2.09) p=0.5345 n=1810
+    M3b one dataset per depositor (earliest)         [2020-11-17] level change                     0.43 (0.10-1.94) p=0.2748 n=1001
+    M4 adjusted (modality, country)                  [2020-11-17] level change                     0.57 (0.20-1.67) p=0.3088 n=1810  [ref: MRI, US]
+    M4c adjusted (modality only)                     [2020-11-17] level change                     0.57 (0.20-1.65) p=0.3012 n=1810  [ref: MRI]
+    M4d adjusted (modality, country without the ethics-field route) [2020-11-17] level change                     0.59 (0.20-1.74) p=0.3399 n=1810  [ref: MRI, US]
+  consent_sharing
+    M0 main (latest snapshot)                        [2020-11-17] level change                     0.49 (0.09-2.70) p=0.4117 n=1810
+    M0 main (latest snapshot)                        [2020-04-14] level change                     0.08 (0.02-0.45) p=0.0038 n=1810
+    M1 first snapshot                                [2020-11-17] (not refitted)                 outcome from latest README / final human labels; identical to M0
+    M2 two breaks                                    [both] level change at 2020-04-14     not estimable: quasi-separation suspected (SE > 10 for post1, post2)
+    M2 two breaks                                    [both] level change at 2020-11-17     not estimable: quasi-separation suspected (SE > 10 for post1, post2)
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-04-14     not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)
+    M2b two level changes, slope change at 2020-11-17 only [both] level change at 2020-11-17     not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)
+    M3 clustered by last author                      [2020-11-17] level change                     0.49 (0.14-1.75) p=0.2715 n=1810
+    M3b one dataset per depositor (earliest)         [2020-11-17] level change                     0.50 (0.02-11.11) p=0.6621 n=1001
+    M4 adjusted (modality, country)                  [2020-11-17] (model)                        not estimable: LinAlgError: Singular matrix; ref: MRI, US
+    M4b adjusted (MRI vs not, country)               [2020-11-17] level change                     0.53 (0.10-2.93) p=0.4673 n=1810  [ref: not MRI, US; refit because M4 was not estimable]
+    M4c adjusted (modality only)                     [2020-11-17] level change                     0.56 (0.10-3.07) p=0.4995 n=1810  [ref: MRI; modality collapsed to MRI vs not because the five-level fit was not estimable]
+    M4d adjusted (modality, country without the ethics-field route) [2020-11-17] level change                     0.54 (0.10-2.99) p=0.4835 n=1810  [ref: MRI, US; modality collapsed to MRI vs not because the five-level fit was not estimable]
+
+== all terms
+                                                                      model          outcome break_date                                                                                    term           OR     lo          hi      p    n
+                                                  M0 main (latest snapshot)     ethics_field 2020-11-17                                                                            level change 3.616600e+00 1.4850      8.8080 0.0046 1810
+                                                  M0 main (latest snapshot)     ethics_field 2020-11-17                                                                     yearly trend change 3.034000e-01 0.1148      0.8021 0.0162 1810
+                                                  M0 main (latest snapshot)     ethics_field 2020-11-17                                                                     yearly trend before 3.670000e+00 1.3914      9.6805 0.0086 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-11-17                                                                            level change 1.061500e+00 0.6999      1.6100 0.7788 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-11-17                                                                     yearly trend change 5.920000e-01 0.4848      0.7230 0.0000 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-11-17                                                                     yearly trend before 1.650200e+00 1.3651      1.9948 0.0000 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-11-17                                                                            level change 7.104000e-01 0.2490      2.0265 0.5226 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-11-17                                                                     yearly trend change 1.110600e+00 0.7146      1.7262 0.6409 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-11-17                                                                     yearly trend before 9.744000e-01 0.6475      1.4663 0.9011 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-11-17                                                                            level change 4.892000e-01 0.0887      2.6972 0.4117 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-11-17                                                                     yearly trend change 8.496000e-01 0.3304      2.1849 0.7353 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-11-17                                                                     yearly trend before 1.500200e+00 0.6006      3.7474 0.3851 1810
+                                                  M0 main (latest snapshot)     ethics_field 2020-04-14                                                                            level change 7.292700e+00 1.5396     34.5437 0.0123 1810
+                                                  M0 main (latest snapshot)     ethics_field 2020-04-14                                                                     yearly trend change 5.459000e-01 0.1492      1.9975 0.3604 1810
+                                                  M0 main (latest snapshot)     ethics_field 2020-04-14                                                                     yearly trend before 2.213900e+00 0.6059      8.0899 0.2293 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-04-14                                                                            level change 1.433400e+00 0.8822      2.3290 0.1460 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-04-14                                                                     yearly trend change 6.327000e-01 0.4823      0.8299 0.0009 1810
+                                                  M0 main (latest snapshot)    funding_field 2020-04-14                                                                     yearly trend before 1.572800e+00 1.2052      2.0527 0.0009 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-04-14                                                                            level change 7.465000e-01 0.2304      2.4186 0.6259 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-04-14                                                                     yearly trend change 1.095100e+00 0.6118      1.9603 0.7597 1810
+                                                  M0 main (latest snapshot) ethics_text_only 2020-04-14                                                                     yearly trend before 9.657000e-01 0.5484      1.7004 0.9037 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-04-14                                                                            level change 8.440000e-02 0.0158      0.4499 0.0038 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-04-14                                                                     yearly trend change 2.645000e-01 0.0511      1.3697 0.1130 1810
+                                                  M0 main (latest snapshot)  consent_sharing 2020-04-14                                                                     yearly trend before 5.097800e+00 0.9989     26.0159 0.0502 1810
+                                                          M1 first snapshot     ethics_field 2020-11-17                                                                            level change 9.589000e-01 0.2599      3.5380 0.9498 1806
+                                                          M1 first snapshot     ethics_field 2020-11-17                                                                     yearly trend change 1.500000e-03 0.0000      0.2557 0.0131 1806
+                                                          M1 first snapshot     ethics_field 2020-11-17                                                                     yearly trend before 7.638161e+02 4.5506 128204.7904 0.0111 1806
+                             M1b first snapshot, time = first snapshot date     ethics_field 2020-11-17                                                                            level change 8.293000e-01 0.2246      3.0628 0.7789 1806
+                             M1b first snapshot, time = first snapshot date     ethics_field 2020-11-17                                                                     yearly trend change 7.000000e-04 0.0000      0.2008 0.0120 1806
+                             M1b first snapshot, time = first snapshot date     ethics_field 2020-11-17                                                                     yearly trend before 1.743262e+03 5.8036 523632.5771 0.0103 1806
+                                                          M1 first snapshot    funding_field 2020-11-17                                                                            level change 8.502000e-01 0.5485      1.3177 0.4678 1806
+                                                          M1 first snapshot    funding_field 2020-11-17                                                                     yearly trend change 3.767000e-01 0.2878      0.4929 0.0000 1806
+                                                          M1 first snapshot    funding_field 2020-11-17                                                                     yearly trend before 2.632100e+00 2.0262      3.4190 0.0000 1806
+                             M1b first snapshot, time = first snapshot date    funding_field 2020-11-17                                                                            level change 7.672000e-01 0.4848      1.2141 0.2578 1806
+                             M1b first snapshot, time = first snapshot date    funding_field 2020-11-17                                                                     yearly trend change 3.055000e-01 0.2242      0.4162 0.0000 1806
+                             M1b first snapshot, time = first snapshot date    funding_field 2020-11-17                                                                     yearly trend before 3.235200e+00 2.3896      4.3801 0.0000 1806
+                                                          M1 first snapshot ethics_text_only 2020-11-17                                                                          (not refitted)          NaN    NaN         NaN    NaN 1810
+                                                          M1 first snapshot  consent_sharing 2020-11-17                                                                          (not refitted)          NaN    NaN         NaN    NaN 1810
+                                                              M2 two breaks     ethics_field       both                                                              level change at 2020-04-14 3.583000e-01 0.0300      4.2748 0.4171 1810
+                                                              M2 two breaks     ethics_field       both                                                       yearly trend change at 2020-04-14 1.116177e+02 0.9172  13582.7848 0.0543 1810
+                                                              M2 two breaks     ethics_field       both                                                              level change at 2020-11-17 1.228900e+00 0.3602      4.1927 0.7420 1810
+                                                              M2 two breaks     ethics_field       both                                                       yearly trend change at 2020-11-17 4.500000e-03 0.0000      0.4591 0.0220 1810
+                                                              M2 two breaks     ethics_field       both                                                          yearly trend before 2020-04-14 2.213900e+00 0.6059      8.0899 0.2293 1810
+                     M2b two level changes, slope change at 2020-11-17 only     ethics_field       both                                                              level change at 2020-04-14 1.007000e+00 0.1579      6.4204 0.9941 1810
+                     M2b two level changes, slope change at 2020-11-17 only     ethics_field       both                                                              level change at 2020-11-17 3.617500e+00 1.4821      8.8297 0.0047 1810
+                     M2b two level changes, slope change at 2020-11-17 only     ethics_field       both                                                       yearly trend change at 2020-11-17 3.047000e-01 0.0702      1.3213 0.1123 1810
+                     M2b two level changes, slope change at 2020-11-17 only     ethics_field       both                                                          yearly trend before 2020-04-14 3.654800e+00 0.8439     15.8277 0.0831 1810
+                                                              M2 two breaks    funding_field       both                                                              level change at 2020-04-14 8.202000e-01 0.3953      1.7017 0.5945 1810
+                                                              M2 two breaks    funding_field       both                                                       yearly trend change at 2020-04-14 3.726800e+00 0.4997     27.7937 0.1994 1810
+                                                              M2 two breaks    funding_field       both                                                              level change at 2020-11-17 6.581000e-01 0.2854      1.5171 0.3262 1810
+                                                              M2 two breaks    funding_field       both                                                       yearly trend change at 2020-11-17 1.667000e-01 0.0227      1.2224 0.0780 1810
+                                                              M2 two breaks    funding_field       both                                                          yearly trend before 2020-04-14 1.572800e+00 1.2052      2.0527 0.0009 1810
+                     M2b two level changes, slope change at 2020-11-17 only    funding_field       both                                                              level change at 2020-04-14 1.080400e+00 0.5944      1.9637 0.7998 1810
+                     M2b two level changes, slope change at 2020-11-17 only    funding_field       both                                                              level change at 2020-11-17 1.042300e+00 0.6712      1.6184 0.8538 1810
+                     M2b two level changes, slope change at 2020-11-17 only    funding_field       both                                                       yearly trend change at 2020-11-17 6.065000e-01 0.4617      0.7966 0.0003 1810
+                     M2b two level changes, slope change at 2020-11-17 only    funding_field       both                                                          yearly trend before 2020-04-14 1.610900e+00 1.2355      2.1002 0.0004 1810
+                                                              M2 two breaks ethics_text_only       both                                                              level change at 2020-04-14 3.534000e-01 0.0388      3.2219 0.3563 1810
+                                                              M2 two breaks ethics_text_only       both                                                       yearly trend change at 2020-04-14 2.917550e+01 0.1744   4879.8613 0.1965 1810
+                                                              M2 two breaks ethics_text_only       both                                                              level change at 2020-11-17 2.711000e-01 0.0495      1.4840 0.1324 1810
+                                                              M2 two breaks ethics_text_only       both                                                       yearly trend change at 2020-11-17 3.840000e-02 0.0002      6.2432 0.2095 1810
+                                                              M2 two breaks ethics_text_only       both                                                          yearly trend before 2020-04-14 9.657000e-01 0.5484      1.7004 0.9037 1810
+                     M2b two level changes, slope change at 2020-11-17 only ethics_text_only       both                                                              level change at 2020-04-14 8.784000e-01 0.2113      3.6511 0.8584 1810
+                     M2b two level changes, slope change at 2020-11-17 only ethics_text_only       both                                                              level change at 2020-11-17 7.375000e-01 0.2367      2.2979 0.5995 1810
+                     M2b two level changes, slope change at 2020-11-17 only ethics_text_only       both                                                       yearly trend change at 2020-11-17 1.072000e+00 0.5947      1.9323 0.8171 1810
+                     M2b two level changes, slope change at 2020-11-17 only ethics_text_only       both                                                          yearly trend before 2020-04-14 1.009500e+00 0.5736      1.7769 0.9737 1810
+                                                              M2 two breaks  consent_sharing       both                                                              level change at 2020-04-14          NaN    NaN         NaN    NaN 1810
+                                                              M2 two breaks  consent_sharing       both                                                       yearly trend change at 2020-04-14 0.000000e+00    NaN         NaN    NaN 1810
+                                                              M2 two breaks  consent_sharing       both                                                              level change at 2020-11-17          NaN    NaN         NaN    NaN 1810
+                                                              M2 two breaks  consent_sharing       both                                                       yearly trend change at 2020-11-17 1.320420e+09    NaN         NaN    NaN 1810
+                                                              M2 two breaks  consent_sharing       both                                                          yearly trend before 2020-04-14 5.097800e+00 0.9989     26.0159 0.0502 1810
+                     M2b two level changes, slope change at 2020-11-17 only  consent_sharing       both                                                              level change at 2020-04-14          NaN    NaN         NaN    NaN 1810
+                     M2b two level changes, slope change at 2020-11-17 only  consent_sharing       both                                                              level change at 2020-11-17          NaN    NaN         NaN    NaN 1810
+                     M2b two level changes, slope change at 2020-11-17 only  consent_sharing       both                                                       yearly trend change at 2020-11-17          NaN    NaN         NaN    NaN 1810
+                     M2b two level changes, slope change at 2020-11-17 only  consent_sharing       both                                                          yearly trend before 2020-04-14          NaN    NaN         NaN    NaN 1810
+                                                M3 clustered by last author     ethics_field 2020-11-17                                                                            level change 3.616600e+00 1.3012     10.0520 0.0137 1810
+                                                M3 clustered by last author     ethics_field 2020-11-17                                                                     yearly trend change 3.034000e-01 0.0930      0.9898 0.0480 1810
+                                                M3 clustered by last author     ethics_field 2020-11-17                                                                     yearly trend before 3.670000e+00 1.1305     11.9138 0.0304 1810
+                                                M3 clustered by last author     ethics_field 2020-11-17                                                                                clusters          NaN    NaN         NaN    NaN 1810
+                                                M3 clustered by last author    funding_field 2020-11-17                                                                            level change 1.061500e+00 0.6669      1.6897 0.8012 1810
+                                                M3 clustered by last author    funding_field 2020-11-17                                                                     yearly trend change 5.920000e-01 0.4719      0.7428 0.0000 1810
+                                                M3 clustered by last author    funding_field 2020-11-17                                                                     yearly trend before 1.650200e+00 1.3446      2.0253 0.0000 1810
+                                                M3 clustered by last author    funding_field 2020-11-17                                                                                clusters          NaN    NaN         NaN    NaN 1810
+                                                M3 clustered by last author ethics_text_only 2020-11-17                                                                            level change 7.104000e-01 0.2415      2.0898 0.5345 1810
+                                                M3 clustered by last author ethics_text_only 2020-11-17                                                                     yearly trend change 1.110600e+00 0.7243      1.7030 0.6304 1810
+                                                M3 clustered by last author ethics_text_only 2020-11-17                                                                     yearly trend before 9.744000e-01 0.6578      1.4435 0.8972 1810
+                                                M3 clustered by last author ethics_text_only 2020-11-17                                                                                clusters          NaN    NaN         NaN    NaN 1810
+                                                M3 clustered by last author  consent_sharing 2020-11-17                                                                            level change 4.892000e-01 0.1368      1.7497 0.2715 1810
+                                                M3 clustered by last author  consent_sharing 2020-11-17                                                                     yearly trend change 8.496000e-01 0.3531      2.0446 0.7161 1810
+                                                M3 clustered by last author  consent_sharing 2020-11-17                                                                     yearly trend before 1.500200e+00 0.7044      3.1952 0.2930 1810
+                                                M3 clustered by last author  consent_sharing 2020-11-17                                                                                clusters          NaN    NaN         NaN    NaN 1810
+                                   M3b one dataset per depositor (earliest)     ethics_field 2020-11-17                                                                            level change 2.073500e+00 0.7557      5.6890 0.1567 1001
+                                   M3b one dataset per depositor (earliest)     ethics_field 2020-11-17                                                                     yearly trend change 1.795000e-01 0.0458      0.7033 0.0137 1001
+                                   M3b one dataset per depositor (earliest)     ethics_field 2020-11-17                                                                     yearly trend before 6.158300e+00 1.5767     24.0536 0.0089 1001
+                                   M3b one dataset per depositor (earliest)    funding_field 2020-11-17                                                                            level change 1.013800e+00 0.5933      1.7322 0.9601 1001
+                                   M3b one dataset per depositor (earliest)    funding_field 2020-11-17                                                                     yearly trend change 6.031000e-01 0.4738      0.7675 0.0000 1001
+                                   M3b one dataset per depositor (earliest)    funding_field 2020-11-17                                                                     yearly trend before 1.607700e+00 1.2840      2.0130 0.0000 1001
+                                   M3b one dataset per depositor (earliest) ethics_text_only 2020-11-17                                                                            level change 4.345000e-01 0.0974      1.9393 0.2748 1001
+                                   M3b one dataset per depositor (earliest) ethics_text_only 2020-11-17                                                                     yearly trend change 1.157700e+00 0.6488      2.0658 0.6202 1001
+                                   M3b one dataset per depositor (earliest) ethics_text_only 2020-11-17                                                                     yearly trend before 1.001700e+00 0.5985      1.6767 0.9947 1001
+                                   M3b one dataset per depositor (earliest)  consent_sharing 2020-11-17                                                                            level change 5.011000e-01 0.0226     11.1101 0.6621 1001
+                                   M3b one dataset per depositor (earliest)  consent_sharing 2020-11-17                                                                     yearly trend change 1.748300e+00 0.4816      6.3460 0.3957 1001
+                                   M3b one dataset per depositor (earliest)  consent_sharing 2020-11-17                                                                     yearly trend before 9.508000e-01 0.2779      3.2532 0.9359 1001
+                                                M3c leave one depositor out     ethics_field 2020-11-17                                                    level change, smallest over 312 fits 2.664600e+00 1.0294      6.8973 0.0434 1795
+                                                M3c leave one depositor out     ethics_field 2020-11-17                                                     level change, largest over 312 fits 4.293000e+00 1.7047     10.8111 0.0020 1802
+                                                M3c leave one depositor out     ethics_field 2020-11-17 level change, without the depositor with most filled ethics fields after the page entry 3.115900e+00 1.2753      7.6134 0.0127 1799
+                                                M3c leave one depositor out    funding_field 2020-11-17                                                    level change, smallest over 312 fits 9.881000e-01 0.6499      1.5023 0.9553 1799
+                                                M3c leave one depositor out    funding_field 2020-11-17                                                     level change, largest over 312 fits 1.125900e+00 0.7406      1.7118 0.5789 1799
+                                                M3c leave one depositor out    funding_field 2020-11-17 level change, without the depositor with most filled ethics fields after the page entry 9.881000e-01 0.6499      1.5023 0.9553 1799
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                                            level change 4.836700e+00 1.9853     11.7837 0.0005 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                                     yearly trend change 4.060000e-01 0.1631      1.0109 0.0528 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                                     yearly trend before 2.820600e+00 1.1363      7.0013 0.0254 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                                covariate modality = EEG 6.749000e-01 0.5032      0.9050 0.0086 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                                covariate modality = MEG 1.169200e+00 0.4574      2.9891 0.7441 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                               covariate modality = iEEG 1.486800e+00 0.8069      2.7393 0.2034 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                     covariate modality = other/multiple 1.522400e+00 1.0566      2.1934 0.0241 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                              covariate country = EU/EEA 1.265600e+00 0.8532      1.8775 0.2417 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                               covariate country = other 1.269800e+00 0.8940      1.8037 0.1821 1810
+                                            M4 adjusted (modality, country)     ethics_field 2020-11-17                                                          covariate country = unresolved 1.630000e-01 0.1199      0.2215 0.0000 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                                            level change 1.294500e+00 0.8158      2.0540 0.2732 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                                     yearly trend change 6.026000e-01 0.4858      0.7475 0.0000 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                                     yearly trend before 1.625700e+00 1.3263      1.9927 0.0000 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                                covariate modality = EEG 2.404000e-01 0.1829      0.3159 0.0000 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                                covariate modality = MEG 6.806000e-01 0.2972      1.5582 0.3626 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                               covariate modality = iEEG 8.644000e-01 0.4670      1.6000 0.6427 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                     covariate modality = other/multiple 9.905000e-01 0.6977      1.4062 0.9574 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                              covariate country = EU/EEA 1.645300e+00 1.0588      2.5568 0.0268 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                               covariate country = other 1.488100e+00 1.0138      2.1841 0.0423 1810
+                                            M4 adjusted (modality, country)    funding_field 2020-11-17                                                          covariate country = unresolved 2.342000e-01 0.1777      0.3086 0.0000 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                                            level change 5.749000e-01 0.1980      1.6694 0.3088 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                                     yearly trend change 1.388500e+00 0.8880      2.1712 0.1501 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                                     yearly trend before 7.798000e-01 0.5156      1.1794 0.2387 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                                covariate modality = EEG 3.658400e+00 2.0473      6.5374 0.0000 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                                covariate modality = MEG 1.673600e+00 0.2110     13.2747 0.6260 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                               covariate modality = iEEG 1.222500e+00 0.2740      5.4551 0.7923 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                     covariate modality = other/multiple 2.155500e+00 1.0200      4.5551 0.0442 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                              covariate country = EU/EEA 2.104000e-01 0.0729      0.6072 0.0039 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                               covariate country = other 6.323000e-01 0.3414      1.1711 0.1449 1810
+                                            M4 adjusted (modality, country) ethics_text_only 2020-11-17                                                          covariate country = unresolved 1.638000e-01 0.0903      0.2969 0.0000 1810
+                                            M4 adjusted (modality, country)  consent_sharing 2020-11-17                                                                                 (model)          NaN    NaN         NaN    NaN 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                                            level change 5.309000e-01 0.0963      2.9274 0.4673 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                                     yearly trend change 8.538000e-01 0.3318      2.1966 0.7430 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                                     yearly trend before 1.521100e+00 0.6084      3.8028 0.3697 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                              covariate country = EU/EEA 2.583000e+00 0.8766      7.6109 0.0852 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                               covariate country = other 1.459000e+00 0.4819      4.4176 0.5039 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                          covariate country = unresolved 1.048300e+00 0.4078      2.6948 0.9220 1810
+                                         M4b adjusted (MRI vs not, country)  consent_sharing 2020-11-17                                                                           covariate MRI 2.576700e+00 1.1981      5.5414 0.0154 1810
+                                               M4c adjusted (modality only)     ethics_field 2020-11-17                                                                            level change 3.910100e+00 1.6046      9.5279 0.0027 1810
+                                               M4c adjusted (modality only)     ethics_field 2020-11-17                                                                     yearly trend change 3.025000e-01 0.1149      0.7967 0.0155 1810
+                                               M4c adjusted (modality only)     ethics_field 2020-11-17                                                                     yearly trend before 3.651300e+00 1.3898      9.5925 0.0086 1810
+            M4d adjusted (modality, country without the ethics-field route)     ethics_field 2020-11-17                                                                            level change 4.028200e+00 1.6546      9.8071 0.0021 1810
+            M4d adjusted (modality, country without the ethics-field route)     ethics_field 2020-11-17                                                                     yearly trend change 3.128000e-01 0.1196      0.8180 0.0178 1810
+            M4d adjusted (modality, country without the ethics-field route)     ethics_field 2020-11-17                                                                     yearly trend before 3.538300e+00 1.3562      9.2311 0.0098 1810
+                                               M4c adjusted (modality only)    funding_field 2020-11-17                                                                            level change 1.327500e+00 0.8636      2.0407 0.1965 1810
+                                               M4c adjusted (modality only)    funding_field 2020-11-17                                                                     yearly trend change 5.599000e-01 0.4570      0.6861 0.0000 1810
+                                               M4c adjusted (modality only)    funding_field 2020-11-17                                                                     yearly trend before 1.735500e+00 1.4319      2.1034 0.0000 1810
+            M4d adjusted (modality, country without the ethics-field route)    funding_field 2020-11-17                                                                            level change 1.409900e+00 0.8977      2.2142 0.1358 1810
+            M4d adjusted (modality, country without the ethics-field route)    funding_field 2020-11-17                                                                     yearly trend change 6.144000e-01 0.4972      0.7594 0.0000 1810
+            M4d adjusted (modality, country without the ethics-field route)    funding_field 2020-11-17                                                                     yearly trend before 1.641100e+00 1.3433      2.0048 0.0000 1810
+                                               M4c adjusted (modality only) ethics_text_only 2020-11-17                                                                            level change 5.706000e-01 0.1969      1.6530 0.3012 1810
+                                               M4c adjusted (modality only) ethics_text_only 2020-11-17                                                                     yearly trend change 1.220700e+00 0.7812      1.9073 0.3812 1810
+                                               M4c adjusted (modality only) ethics_text_only 2020-11-17                                                                     yearly trend before 8.742000e-01 0.5780      1.3223 0.5243 1810
+            M4d adjusted (modality, country without the ethics-field route) ethics_text_only 2020-11-17                                                                            level change 5.925000e-01 0.2022      1.7361 0.3399 1810
+            M4d adjusted (modality, country without the ethics-field route) ethics_text_only 2020-11-17                                                                     yearly trend change 1.517300e+00 0.9645      2.3868 0.0713 1810
+            M4d adjusted (modality, country without the ethics-field route) ethics_text_only 2020-11-17                                                                     yearly trend before 7.645000e-01 0.5040      1.1599 0.2068 1810
+                                               M4c adjusted (modality only)  consent_sharing 2020-11-17                                                                            level change 5.550000e-01 0.1005      3.0653 0.4995 1810
+                                               M4c adjusted (modality only)  consent_sharing 2020-11-17                                                                     yearly trend change 8.156000e-01 0.3157      2.1069 0.6738 1810
+                                               M4c adjusted (modality only)  consent_sharing 2020-11-17                                                                     yearly trend before 1.583100e+00 0.6304      3.9755 0.3281 1810
+            M4d adjusted (modality, country without the ethics-field route)  consent_sharing 2020-11-17                                                                            level change 5.432000e-01 0.0986      2.9940 0.4835 1810
+            M4d adjusted (modality, country without the ethics-field route)  consent_sharing 2020-11-17                                                                     yearly trend change 8.451000e-01 0.3277      2.1791 0.7276 1810
+            M4d adjusted (modality, country without the ethics-field route)  consent_sharing 2020-11-17                                                                     yearly trend before 1.544900e+00 0.6168      3.8695 0.3531 1810
+                                 M5 first snapshot + two breaks + clustered     ethics_field       both                                                              level change at 2020-04-14          NaN    NaN         NaN    NaN 1806
+                                 M5 first snapshot + two breaks + clustered     ethics_field       both                                                       yearly trend change at 2020-04-14          NaN    NaN         NaN    NaN 1806
+                                 M5 first snapshot + two breaks + clustered     ethics_field       both                                                              level change at 2020-11-17          NaN    NaN         NaN    NaN 1806
+                                 M5 first snapshot + two breaks + clustered     ethics_field       both                                                       yearly trend change at 2020-11-17          NaN    NaN         NaN    NaN 1806
+                                 M5 first snapshot + two breaks + clustered     ethics_field       both                                                          yearly trend before 2020-04-14          NaN    NaN         NaN    NaN 1806
+                                       M5b first snapshot + M2b + clustered     ethics_field       both                                                                                 (model)          NaN    NaN         NaN    NaN 1806
+                                 M5 first snapshot + two breaks + clustered    funding_field       both                                                              level change at 2020-04-14 1.110500e+00 0.4690      2.6293 0.8116 1806
+                                 M5 first snapshot + two breaks + clustered    funding_field       both                                                       yearly trend change at 2020-04-14 7.099000e-01 0.0795      6.3366 0.7590 1806
+                                 M5 first snapshot + two breaks + clustered    funding_field       both                                                              level change at 2020-11-17 9.498000e-01 0.4008      2.2506 0.9068 1806
+                                 M5 first snapshot + two breaks + clustered    funding_field       both                                                       yearly trend change at 2020-11-17 5.321000e-01 0.0611      4.6298 0.5676 1806
+                                 M5 first snapshot + two breaks + clustered    funding_field       both                                                          yearly trend before 2020-04-14 2.625000e+00 1.7569      3.9220 0.0000 1806
+                                       M5b first snapshot + M2b + clustered    funding_field       both                                                              level change at 2020-04-14 1.038800e+00 0.5112      2.1110 0.9161 1806
+                                       M5b first snapshot + M2b + clustered    funding_field       both                                                              level change at 2020-11-17 8.456000e-01 0.4972      1.4381 0.5360 1806
+                                       M5b first snapshot + M2b + clustered    funding_field       both                                                       yearly trend change at 2020-11-17 3.826000e-01 0.2559      0.5719 0.0000 1806
+                                       M5b first snapshot + M2b + clustered    funding_field       both                                                          yearly trend before 2020-04-14 2.591600e+00 1.7492      3.8397 0.0000 1806
+                             M5c first snapshot, from 2020-04-14, clustered     ethics_field 2020-11-17                                                                            level change 1.025200e+00 0.2802      3.7501 0.9700 1492
+                             M5c first snapshot, from 2020-04-14, clustered     ethics_field 2020-11-17                                                                     yearly trend change 2.500000e-03 0.0000      0.2874 0.0134 1492
+                             M5c first snapshot, from 2020-04-14, clustered     ethics_field 2020-11-17                                                                     yearly trend before 4.728511e+02 4.0726  54900.2583 0.0111 1492
+                M5d first snapshot, from 2020-04-14, flat before, clustered     ethics_field 2020-11-17                                                                            level change 5.175100e+00 2.0220     13.2449 0.0006 1492
+                M5d first snapshot, from 2020-04-14, flat before, clustered     ethics_field 2020-11-17                                                                     yearly trend change 1.162900e+00 1.0378      1.3031 0.0094 1492
+                             M5c first snapshot, from 2020-04-14, clustered    funding_field 2020-11-17                                                                            level change 9.498000e-01 0.4009      2.2500 0.9068 1492
+                             M5c first snapshot, from 2020-04-14, clustered    funding_field 2020-11-17                                                                     yearly trend change 5.321000e-01 0.0612      4.6268 0.5674 1492
+                             M5c first snapshot, from 2020-04-14, clustered    funding_field 2020-11-17                                                                     yearly trend before 1.863400e+00 0.2148     16.1672 0.5723 1492
+                M5d first snapshot, from 2020-04-14, flat before, clustered    funding_field 2020-11-17                                                                            level change 1.182500e+00 0.7030      1.9892 0.5274 1492
+                M5d first snapshot, from 2020-04-14, flat before, clustered    funding_field 2020-11-17                                                                     yearly trend change 9.914000e-01 0.9124      1.0773 0.8393 1492
+                               M6 local windows, latest snapshot, clustered     ethics_field 2020-11-17                                                   level change (window after vs before) 7.209500e+00 2.5569     20.3283 0.0002  231
+                                M6 local windows, first snapshot, clustered     ethics_field 2020-11-17                                                   level change (window after vs before) 7.469700e+00 2.2912     24.3520 0.0009  231
+                               M6 local windows, latest snapshot, clustered    funding_field 2020-11-17                                                   level change (window after vs before) 1.383100e+00 0.6971      2.7442 0.3536  231
+                                M6 local windows, first snapshot, clustered    funding_field 2020-11-17                                                   level change (window after vs before) 1.325400e+00 0.6608      2.6583 0.4276  231
+M6b local windows, first snapshot, without the largest depositor, clustered     ethics_field 2020-11-17                                                   level change (window after vs before) 4.636400e+00 1.7166     12.5224 0.0025  220
+M6b local windows, first snapshot, without the largest depositor, clustered    funding_field 2020-11-17                                                   level change (window after vs before) 1.082400e+00 0.5826      2.0108 0.8021  220
+
+notes by model:
+  M1 first snapshot / consent_sharing: outcome from latest README / final human labels; identical to M0
+  M1 first snapshot / ethics_field: time = dataset creation; 4 datasets without a readable first snapshot excluded
+  M1 first snapshot / ethics_text_only: outcome from latest README / final human labels; identical to M0
+  M1 first snapshot / funding_field: time = dataset creation; 4 datasets without a readable first snapshot excluded
+  M1b first snapshot, time = first snapshot date / ethics_field: time = first snapshot date; 4 datasets without a readable first snapshot excluded
+  M1b first snapshot, time = first snapshot date / funding_field: time = first snapshot date; 4 datasets without a readable first snapshot excluded
+  M2 two breaks / consent_sharing: not estimable: quasi-separation suspected (SE > 10 for post1, post2) | quasi-separation suspected (SE > 10 for post1, post2)
+  M2b two level changes, slope change at 2020-11-17 only / consent_sharing: not estimable: did not converge; quasi-separation suspected (SE > 10 for post1, post2)
+  M3 clustered by last author / consent_sharing: 1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+  M3 clustered by last author / ethics_field: 1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+  M3 clustered by last author / ethics_text_only: 1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+  M3 clustered by last author / funding_field: 1001 clusters; largest 30 datasets; 312 clusters with more than one dataset; 55 datasets without authors as singletons
+  M3c leave one depositor out / ethics_field: without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18) | without a depositor of 15 datasets (ds000001..ds004636, created 2016-10-12 to 2023-07-11) | without a depositor of 8 datasets (ds001547..ds005978, created 2018-10-11 to 2025-03-09)
+  M3c leave one depositor out / funding_field: without a depositor of 11 datasets (ds003433..ds003446, created 2020-12-16 to 2020-12-18) | without a depositor of 11 datasets (ds003458..ds005907, created 2021-01-04 to 2025-02-06)
+  M4 adjusted (modality, country) / consent_sharing: not estimable: LinAlgError: Singular matrix; ref: MRI, US
+  M4 adjusted (modality, country) / ethics_field: ref: MRI, US
+  M4 adjusted (modality, country) / ethics_text_only: ref: MRI, US
+  M4 adjusted (modality, country) / funding_field: ref: MRI, US
+  M4b adjusted (MRI vs not, country) / consent_sharing: ref: not MRI, US; refit because M4 was not estimable
+  M4c adjusted (modality only) / consent_sharing: ref: MRI; modality collapsed to MRI vs not because the five-level fit was not estimable
+  M4c adjusted (modality only) / ethics_field: ref: MRI
+  M4c adjusted (modality only) / ethics_text_only: ref: MRI
+  M4c adjusted (modality only) / funding_field: ref: MRI
+  M4d adjusted (modality, country without the ethics-field route) / consent_sharing: ref: MRI, US; modality collapsed to MRI vs not because the five-level fit was not estimable
+  M4d adjusted (modality, country without the ethics-field route) / ethics_field: ref: MRI, US
+  M4d adjusted (modality, country without the ethics-field route) / ethics_text_only: ref: MRI, US
+  M4d adjusted (modality, country without the ethics-field route) / funding_field: ref: MRI, US
+  M5 first snapshot + two breaks + clustered / ethics_field: not estimable: did not converge; quasi-separation suspected (SE > 10 for Intercept, s, s_post1); 4 datasets without a readable first snapshot excluded
+  M5 first snapshot + two breaks + clustered / funding_field: 4 datasets without a readable first snapshot excluded
+  M5b first snapshot + M2b + clustered / ethics_field: not estimable: LinAlgError: Singular matrix; 4 datasets without a readable first snapshot excluded
+  M5b first snapshot + M2b + clustered / funding_field: 4 datasets without a readable first snapshot excluded
+  M6 local windows, first snapshot, clustered / ethics_field: 2020-04-14 to 2021-06-21
+  M6 local windows, first snapshot, clustered / funding_field: 2020-04-14 to 2021-06-21
+  M6 local windows, latest snapshot, clustered / ethics_field: 2020-04-14 to 2021-06-21
+  M6 local windows, latest snapshot, clustered / funding_field: 2020-04-14 to 2021-06-21
+  M6b local windows, first snapshot, without the largest depositor, clustered / ethics_field: without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)
+  M6b local windows, first snapshot, without the largest depositor, clustered / funding_field: without depositor 'cusiac' (11 datasets, 11 filled at first deposit after the page entry)
+
+window table:
+                    window      start        end   n  ethics_latest  n_first  ethics_first  ethics_latest_same_n  funding_latest  funding_first  first_after_page  filled_later  emptied_later  depositors  depositors_ethics_latest  depositors_ethics_first  largest_depositor_ethics
+       before BIDS release 2019-09-10 2020-04-13  71              2       71             0                     2              31             27                 3             2              0          63                         2                        0                         1
+BIDS release to page entry 2020-04-14 2020-11-16 125              8      125             6                     8              68             62                 1             2              0         106                         8                        6                         1
+          after page entry 2020-11-17 2021-06-21 106             35      106            29                    35              66             60               106             8              2          81                        23                       17                        11

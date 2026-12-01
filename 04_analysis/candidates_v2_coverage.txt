@@ -1,0 +1,20 @@
+candidates: 535 sentences in 333 datasets
+earlier candidate set (candidate_unique.csv): 418 of 452 found
+sentences judged by the first author (v3 sheet): 202 of 219 found
+  not found: 10.34973/8m6j-9695 | Thus, in participants with high working memory capacity, MPH boosted both approach and withdrawal PIT.
+  not found: 10.34973/8sw5-rv50 | In this collection, you can find the muscle synergy outcomes and spatiotemporal step characteristics per study participant, as well as the participant informati
+  not found: 10.34973/dfcs-4194 | Data from participants who did not agree to data sharing were removed from the dataset.
+  not found: 0d145ebe-3ecd-4b3c-9400-913a8cd21a6a | This dataset can be reused to reproduce the results presented in [Cecchini et al., (2023)](https://doi.org/10.1101/2023.02.14.528595), as well as further analys
+  not found: 10.34973/2xxa-g520 | Patients with PD did this twice: once after overnight withdrawal of dopaminergic medication and again 1 hour after medication intake.
+  not found: 10.34973/0h6b-b091 | These results provide a differentiated picture of the relation between psychopathy-related traits and decision-making, which might be useful for the interpretat
+  not found: 10.34973/hnmx-v790 | This repository contains the research data, informed consent form, and ethical clearance.
+  not found: 8dcb0e78-9bb4-44e9-8102-82e539f7d487 | The sulci sets are also provided in the “sulcal graph” format of BrainVISA[2] so that they can be loaded and reused easily with the BrainVISA/Anatomist programm
+  not found: 10.34973/fr4z-a489 | Patients with PD did this twice: once after overnight withdrawal of dopaminergic medication and again 1 hour after medication intake.
+  not found: 10.34973/8m6j-9695 | By assessing both approach and withdrawal actions, we revealed that MPH enhanced not only the invigorating effect of appetitive Pavlovian cues on active approac
+  not found: ds005143 | The contributors have the necessary ethics & permissions to share the data publicly.
+  not found: 10.34973/8m6j-9695 | We investigated the effects of the catecholamine reuptake inhibitor methylphenidate (MPH) in 100 healthy subjects using a combined appetitive and aversive Pavlo
+  not found: 10.34973/zp61-3y60 | It also includes two templates of informed consent that we used to acquire data from participants.
+  not found: 10.34973/5752-rf24 | All 15 individuals signed an informed consent for their scans to be shared.
+  not found: 10.34973/d7bc-7259 | In this collection, you can find the primary and secondary outcomes per subject, as well as the participant information letter and the informed consent form.
+  not found: 6999830e-a984-41b2-bf50-87b42da6bf50 | Informed consent was obtained before for each participant.
+  not found: DANDI:000954 | each dataset split is considered one "subject" by the dandi repository;

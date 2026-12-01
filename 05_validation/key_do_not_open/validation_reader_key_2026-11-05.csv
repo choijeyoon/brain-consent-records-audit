@@ -1,0 +1,212 @@
+No,repo,id,sent,Q1_dataset_coded_positive,Q2_dataset_coded_positive,Q3_dataset_coded_positive,Q4_dataset_coded_positive
+1,Donders,10.34973/8m6j-9695,"Thus, in participants with high working memory capacity, MPH boosted both approach and withdrawal PIT.",False,False,False,False
+2,OpenNeuro,ds008968,Participants gave written consent to the collection and dissemination of,True,False,False,False
+3,DANDI,DANDI:000004,This combined data and code release is a case study for how to utilize NWB:N for human single-neuron recordings and enables easy re-use of this hard-to-obtain data for both teaching and research on the mechanisms of human memory.,False,False,False,False
+4,OpenNeuro,ds005166,"Parents and youth completed written informed consent and assent, respectively.",True,False,False,False
+5,OpenNeuro,ds008894,Study procedures were conducted under the applicable institutional review and informed-consent requirements.,True,False,False,False
+6,OpenNeuro,ds007182,All participants provided written informed consent for public data sharing.,True,False,False,True
+7,DANDI,DANDI:000055,"In adherence with the FAIR data principles, we have shared AJILE12 on The Dandi Archive in the Neurodata Without Borders (NWB) data standard and developed a browser-based dashboard to facilitate data exploration and reuse.",False,False,False,False
+8,OpenNeuro,ds004280,Subjects provided written informed consent in accordance with the Declaration of Helsinki.,False,False,False,True
+9,OpenNeuro,ds002547,The informed consents signed by all participants contained a statement that their data could be shared with third parties;,True,False,False,False
+10,OpenNeuro,ds004940,Each participant provided written informed consent in accordance with the tenets laid out in the Declaration of Helsinki.,False,False,False,False
+11,OpenNeuro,ds005346,"Before the experiment, all participants provided written informed consent and were compensated for their participation.",True,False,False,False
+12,Donders,10.34973/8sw5-rv50,"In this collection, you can find the muscle synergy outcomes and spatiotemporal step characteristics per study participant, as well as the participant information letter and the informed consent form of this study.",False,False,False,False
+13,DANDI,DANDI:000950,"The dataset contains neural activity from participant T5, who gave informed consent and was enrolled in the BrainGate2 Neural Interface System clinical trial (ClinicalTrials.gov Identifier: NCT00912041, registered June 3, 2009).",False,False,False,False
+14,Donders,10.34973/dfcs-4194,Data from participants who did not agree to data sharing were removed from the dataset.,True,False,False,False
+15,EBRAINS,a2bcb3e6-227d-4d9d-a5c3-7c27eb49af91,Data can be reused to answer questions about the functional,False,False,False,False
+16,OpenNeuro,ds008987,"All aspects of fMRI data collection was approved by the Institutional Review Board of Emory University (#69592), and written consent was obtained before the experiment.",False,False,False,False
+17,Donders,10.34973/0c20-0j33,The purpose is to allow re-use of the data in different projects.,False,False,False,False
+18,OpenNeuro,ds002411,twenty-nine subjects approved to open their mri data to the public but one subject declined.,True,False,False,False
+19,OpenNeuro,ds004866,"the data were anonymized and de-faced with pydeface, and users shall not perform analyses to re-identify individual participants.",False,False,False,True
+20,Donders,10.34973/5rpw-rn92,We also provide usage notes and briefly outline possible future uses of the resource.,False,False,False,False
+21,EBRAINS,54719155-54c7-4456-8987-36b7d5dce071,sent to optional consent items.,False,False,False,False
+22,OpenNeuro,ds004840,- **Informed Consent**: All participants provided informed consent to participate in the study.,False,False,False,False
+23,OpenNeuro,ds005531,"the data have been anonymized, and users must not perform analyses aimed at re-identifying individual subjects.",False,False,False,True
+24,OpenNeuro,ds008101,Releasing the full dataset under non-commercial terms is intended to preserve its value for the research community while avoiding unrestricted commercial extraction without appropriate accountability and permission.,False,False,False,False
+25,EBRAINS,0d145ebe-3ecd-4b3c-9400-913a8cd21a6a,"This dataset can be reused to reproduce the results presented in [Cecchini et al., (2023)](https://doi.org/10.1101/2023.02.14.528595), as well as further analysis on the study of consequence assessment.",False,False,False,False
+26,OpenNeuro,ds008101,"(MEG data for additional subjects and for the final two Sherlock books, 8 and 9, are included in LibriBrain2 totalling >100 hours combined, also on Hugging Face.) The full dataset is not released on OpenNeuro because OpenNeuro datasets are distributed under a CC0 licence, which grants unrestricted commercial reuse.",False,False,False,False
+27,OpenNeuro,ds008082,Ethical permission was obtained from the Ethics Committee of the Cuban Neuroscience Center which also complied with the Ethical Principles for Medical Research Involving Human Subjects outlined in the Helsinki Declaration.,False,False,False,False
+28,OpenNeuro,ds006206,Five healthy adults who signed a consent form were scanned.,False,False,False,False
+29,DANDI,DANDI:000950,Permission was also granted by the Institutional Review Boards of Stanford University (protocol #20804).,False,False,False,False
+30,OpenNeuro,ds004141,Future studies should elucidate its role as a mechanistic target for neurofeedback strategies in clinical disorders of social cognition such as autism.,False,False,False,False
+31,OpenNeuro,ds004123,for which they were recruited and provided informed consent and provided demographics information.,False,False,False,False
+32,OpenNeuro,ds004725,All participants provided informed written consent before enrollment .,False,False,False,False
+33,OpenNeuro,ds008162,"Subject numbers were assigned during recruitment, and therefore some were assigned to participants who did not consent or withdrew before data collection.",True,False,False,False
+34,OpenNeuro,ds006644,"You are free to share, reuse, and adapt the data, **provided that you cite both the dataset and the corresponding publication**.",False,False,False,False
+35,Donders,10.34973/2xxa-g520,Patients with PD did this twice: once after overnight withdrawal of dopaminergic medication and again 1 hour after medication intake.,False,False,False,False
+36,OpenNeuro,ds004840,"HADS was administered after obtaining informed consent, both as a baseline and after the last music therapy sessions.",False,False,False,False
+37,EBRAINS,5f17a8ad-14ec-4242-b2c4-734187c34ee6,The license explicitly grants reuse of all non-personal aspects of the dataset.,False,False,False,False
+38,OpenNeuro,ds007441,All participants provided written informed consent in accordance with institutional ethics approval and the Declaration of Helsinki.,True,False,False,False
+39,EBRAINS,685b5844-7627-459c-a184-be1bab132c9d,All experiments were performed with the informed and overt consent of each participant or,False,False,False,False
+40,OpenNeuro,ds004280,# Restrictions on data access and reuse,False,False,False,True
+41,OpenNeuro,ds006072,-Able to provide informed consent.,False,False,False,False
+42,Donders,10.34973/0h6b-b091,"These results provide a differentiated picture of the relation between psychopathy-related traits and decision-making, which might be useful for the interpretation of results of previous studies and the design of future studies.",False,False,False,False
+43,Donders,10.34973/hnmx-v790,"This repository contains the research data, informed consent form, and ethical clearance.",False,False,False,False
+44,OpenNeuro,ds007921,it is released raw for reuse.,False,False,False,False
+45,EBRAINS,40a998fb-9483-42ad-b46b-2f8d0bc5aa3e,written informed consent.,False,False,False,False
+46,OpenNeuro,ds005237,Institutional Review Board approval and consent were obtained.,False,False,False,False
+47,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,All participants provided written informed consent and agreed to the use of their,True,True,False,False
+48,OpenNeuro,ds005191,"All subjects provided written informed consent, and the study protocol was approved by the Ethics Committee of NTT.",False,False,False,False
+49,OpenNeuro,ds004560,"The subjects have agreed in writing to the publication of these data, including the original anonymized DICOM files and waving the requirement of defacing.",True,False,False,False
+50,OpenNeuro,ds005371,**Important note**: Data of two participants (sub-05 and sub-06) was not uploaded to this repository because they did not provide the relevant consent for data sharing.,True,False,False,False
+51,OpenNeuro,ds006948,- Data is only available for participants who consented to data sharing (n=75).,True,False,False,False
+52,OpenNeuro,ds007179,Consent and assent were obtained from parents and participants respectively.,True,False,False,False
+53,OpenNeuro,ds007020,All subjects provided consent for EEG recording at the University of Iowa Hospitals and Clinics.,False,False,False,False
+54,OpenNeuro,ds006045,This dataset includes data from subjects who consented to data sharing.,True,False,False,False
+55,OpenNeuro,ds000218,"reuse memory =		""no"";",False,False,False,False
+56,OpenNeuro,ds001345,"All reported normal hearing and normal (or corrected-to-normal) vision, and provided written informed consent in accordance with procedures approved by the cantonal ethics committee of Vaud, Switzerland and according to the World Medical Association Helsinki Decla-ration (WMA General Assembly, 2008).",False,False,False,False
+57,OpenNeuro,ds006071,We do not have participants' consent to release the source data,True,False,False,False
+58,OpenNeuro,ds004467,"20 adult participants (18 participants consented to open data sharing and are included here) watched video clips from Sesame Street, in which the audio was played either forward or reversed.",True,False,False,False
+59,EBRAINS,83181fdf-63ad-4e92-a541-a0af27efda16,".find((row) => row.startsWith(""cookie_consent=""))",False,False,False,False
+60,OpenNeuro,ds005628,"The dataset includes both Electroencephalography (EEG) recordings from eight channels (Fz, C3, Cz, C4, Pz, PO7, Oz, and PO8) and user responses to the User Experience Questionnaire (UEQ), providing necessary data for future studies on how immersive environments affect user perception.",False,False,False,False
+61,OpenNeuro,ds006136,"Written consent was obtained from all participants by the research team, separate from the clinical team, and the patient was informed that study participation did not affect their clinical care in any way",False,False,False,False
+62,OpenNeuro,ds005754,"Parents and youth completed written informed consent and assent, respectively.",True,False,False,False
+63,OpenNeuro,ds004940,Covert semantic processing continues in neurotypical adolescents when explicit attention is withdrawn from sentence inputs.,False,False,False,False
+64,OpenNeuro,ds005901,"the data have been anonymized, and users must not perform analyses aimed at re-identifying individual subjects.",False,False,False,True
+65,EBRAINS,4df8c324-af31-4cfc-a8af-a7ebf1d59fa1,that might restrict data reuse (see MEG data pre-processing).,False,False,False,False
+66,OpenNeuro,ds004910,All participants provided written informed consent before participation and signed informed consent regarding publishing their data.,True,False,False,False
+67,DANDI,DANDI:001285,"In summary, ten healthy, consenting volunteers aged 18–36 years participated in a study approved by the MGH Human Research Committee.",False,False,False,False
+68,OpenNeuro,ds007738,Data were acquired and shared under approved IRB consent.,True,False,False,False
+69,OpenNeuro,ds006303,"Of the 206 enrolled participants, 149 participants consented to share their data publicly and are therefore included in the dataset.",True,False,False,False
+70,Donders,10.34973/peg8-xy67,"This is version 2 of this collection, published under a different licence (RU-HD-1.1) which allows for easier reuse by other researchers without manual approval by one of the managers of this collection.",False,False,False,False
+71,OpenNeuro,ds006837,All participants provided written informed consent according to the Declaration of Helsinki.,False,False,False,False
+72,OpenNeuro,ds007328,"You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",True,True,False,False
+73,OpenNeuro,ds004121,study for which they were recruited and provided informed consent and provided demographics information.,False,False,False,False
+74,OpenNeuro,ds004752,"The participants provided written informed consent for the study, which was approved by the institutional ethics review board (PB 2016–02055).",False,False,False,False
+75,OpenNeuro,ds005134,All participants provided written informed consent.,False,False,False,False
+76,OpenNeuro,ds004562,"All participants provided written informed consent, and the Institutional Review Board of the Korea Advanced Institute of Science and Technology approved the study (approval number: KH2019-164).",False,False,False,False
+77,EBRAINS,4df8c324-af31-4cfc-a8af-a7ebf1d59fa1,of Helsinki and all participants (or their caregivers) provided signed informed consent before enrolling.,False,False,False,False
+78,Donders,10.34973/g4we-5v66,Reporting effect sizes conveys a finding’s impact and robustness which in turn informs future research.,False,False,False,False
+79,OpenNeuro,ds007222,"After the subject arrived and they completed the informed consent form with the experimenters, they were seated and equipped with an EEG cap.",False,False,False,False
+80,OpenNeuro,ds006883,"- We share only the raw data from infants whose caregivers gave explicit consent and ""permission for pseudo-anonymized data, including the brain imaging data, to be shared with the scientific community and the general public via a fully open database on the internet.""",True,False,False,False
+81,OpenNeuro,ds001597,"Data was collected from consenting neurotypical subjects with standard inclusion/exclusion criteria (English speaking, right handed, no history of neurological or psychiatric illness) and the protocol was approved by the Carnegie Mellon University Institutional Review Board.",False,False,False,False
+82,OpenNeuro,ds005237,### Consent,False,False,False,False
+83,OpenNeuro,ds008544,All of the participants gave written consent which was approved by the Biomedical Commission in accordance with the Helsinki Declaration at the WSEI University (number of a decision 02/08/2024),False,False,False,False
+84,OpenNeuro,ds004327,"All individuals provided written informed consent, and the study procedures were approved by the Yale Human Investigations Committee (Institutional Review Board Protocol # 0405026766).",False,False,False,False
+85,OpenNeuro,ds007328,- Withdrawal burden (accumulated stress from irregular dosing),True,True,False,False
+86,EBRAINS,322bef65-40c1-485d-9942-35df2b0204d9,COMPUTATIONAL METHODS - Data reuse:,False,False,False,False
+87,OpenNeuro,ds003495,The informed consents signed by all participants contained a statement that their data could be shared with third parties;,True,False,False,False
+88,OpenNeuro,ds004934,"Experiment 1 has 16 subjects who gave consent to share (17 total), and Experiment 2 has 29 subjects who gave consent to share (32 total).",True,False,False,False
+89,EBRAINS,8dcb0e78-9bb4-44e9-8102-82e539f7d487,and reused easily with the BrainVISA/Anatomist programming tools (https://brainvisa.info).,False,False,False,False
+90,OpenNeuro,ds006010,"cases, I may be able to request the permission to share the original,",False,False,False,False
+91,OpenNeuro,ds004301,"Before each scanning, participants first completed a simple informational survey form and an informed consent form.",False,False,False,False
+92,OpenNeuro,ds003465,"All participants provided written informed consent in accordance with the Institutional Review Board at Washington University, St.",False,False,False,False
+93,OpenNeuro,ds005576,"the data were anonymised, and users should not perform analyses to re-identify individual subjects.",False,False,False,True
+94,OpenNeuro,ds008894,"The dataset includes 43 participants of the 53 adults in the manuscript who consented to data sharing, aged 19-67 years (mean 37.1, SD 14.3), 27 females and 16 males.",True,False,False,False
+95,OpenNeuro,ds008894,Each patient was assigned a Clinical Research Advocate from the Human Subjects Protection Unit who served as an independent advocate from consent through study completion.,True,False,False,False
+96,OpenNeuro,ds005360,**Note:** This repository contains brain structural data for the subset of HHS participants who completed 3 MRI sessions and consented to open data sharing (22/30).,True,False,False,False
+97,EBRAINS,83181fdf-63ad-4e92-a541-a0af27efda16,"During acquisition, runs for the ambiguous and unambiguous motion experiments were interleaved."", ""is_draft"": false, ""languages"": [{""id"": ""eng"", ""title_l10n"": ""English""}], ""publication_date_l10n_long"": ""November 15, 2018"", ""publication_date_l10n_medium"": ""Nov 15, 2018"", ""resource_type"": {""id"": ""dataset"", ""title_l10n"": ""Dataset""}, ""rights"": [{""description_l10n"": ""The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."", ""icon"": ""cc-by-icon"", ""id"": ""cc-by-4.0"", ""props"": {""scheme"": ""spdx"", ""url"": ""https://creativecommons.org/licenses/by/4.0/legalcode""}, ""title_l10n"": ""Creative Commons Attribution 4.0 International""}], ""updated_date_l10n_long"": ""January 24, 2020"", ""version"": ""1.0.1""}, ""updated"": ""2020-01-24T19:25:43.180048+00:00"", ""versions"": {""index"": 1, ""is_latest"": true}}' data-preview='false'>",False,False,False,False
+98,OpenNeuro,ds007036,"Participants included in this dataset were aged between 40 and 77, provided written and informed consent to participate in the research and for deidentified data to be made available through publication, shared with other researchers, and for other research purposes.",True,True,False,False
+99,OpenNeuro,ds007328,The participant (author) provided written informed consent for data acquisition and unrestricted public data sharing.,True,True,False,False
+100,OpenNeuro,ds007070,"The institutional review board of Dartmouth College approved the study (CPHS STUDY00031937: Spatial Topology 31937), and all participants provided written consent.",False,False,False,False
+101,OpenNeuro,ds002306,"the data were anonymised, and users shall not perform analyses to re-identify individual subjects.",False,False,False,True
+102,OpenNeuro,ds003800,This study was approved by the Review Board of Tehran University of Medical Sciences (Approval ID: IR.TUMS.MEDICINE.REC.1398.524) and all participants provided informed consent before participating and were free to withdraw at any time.,False,False,False,False
+103,DANDI,DANDI:000954,- i will not further disclose these data beyond the uses outlined in this agreement and my data use application and understand that redistribution of data in any manner is prohibited.,False,False,False,True
+104,OpenNeuro,ds003812,"consent form to read and sign, and talked through the screener form.",False,False,False,False
+105,OpenNeuro,ds003717,"safety screening, and were consented before being tested in the fMRI",False,False,False,False
+106,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,448   whose flatmates signed the consent form included the kitchen in their documentation.,True,True,False,False
+107,OpenNeuro,ds007544,## Notes for reuse,False,False,False,False
+108,EBRAINS,54719155-54c7-4456-8987-36b7d5dce071,•   Consent (v_imi_epadlcs_consent): Protocol version consent dates and record of individual con-,False,False,False,False
+109,OpenNeuro,ds003965,The informed consents signed by all participants contained a statement that their data could be shared with third parties;,True,False,False,False
+110,EBRAINS,5f17a8ad-14ec-4242-b2c4-734187c34ee6,We explicitly grant re-use of the overall dataset under the Creative Commons License Attribution-,False,False,False,False
+111,Donders,10.34973/fr4z-a489,Patients with PD did this twice: once after overnight withdrawal of dopaminergic medication and again 1 hour after medication intake.,False,False,False,False
+112,OpenNeuro,ds007946,all participants provided written informed consent.,False,False,False,False
+113,OpenNeuro,ds004194,Participants were included if their implantation covered parts of visual cortex and if they consented to participate in research.,False,False,False,False
+114,OpenNeuro,ds005754,"Of the 246 participants included in analyses, only 220 consented to share their data publicly.",True,False,False,False
+115,OpenNeuro,ds002603,The informed consents signed by all participants contained a statement that their data could be shared with third parties;,True,False,False,False
+116,OpenNeuro,ds006948,- Please note: data is only available for participants who consented to data sharing.,True,False,False,False
+117,OpenNeuro,ds007328,"- Pharmacological regressors (recent dose, 21-day average, withdrawal metrics)",True,True,False,False
+118,Donders,10.34973/8m6j-9695,"By assessing both approach and withdrawal actions, we revealed that MPH enhanced not only the invigorating effect of appetitive Pavlovian cues on active approach, but also the inhibitory effect of appetitive cues on active withdrawal, the invigorating effect of aversive cues on active withdrawal, and the inhibitory effect of aversive cues on active approach.",False,False,False,False
+119,OpenNeuro,ds005342,Participants voluntarily signed an informed consent form in accordance with the experimental protocol approved by the ethics committee of the Universidad Antonio Nariño.,False,False,False,False
+120,EBRAINS,dd25dfcc-0366-4b0f-a4e7-015edfd31cd7,The license explicitly grants reuse of all non-personal aspects of the dataset.,False,False,False,False
+121,EBRAINS,67eea200-0033-4bae-8dde-9d9f2ed463af,"approval, and all participants gave written informed consent before participating in the study (associated",False,False,False,False
+122,OpenNeuro,ds007369,- All participants provided informed consent for public data sharing.,True,False,False,False
+123,EBRAINS,83181fdf-63ad-4e92-a541-a0af27efda16,"data-permissions='{""can_edit"": false, ""can_immediately_delete"": false, ""can_manage"": false, ""can_media_read_files"": true, ""can_moderate"": false, ""can_new_version"": false, ""can_read_files"": true, ""can_remove_community_from_record"": false, ""can_request_deletion"": false, ""can_review"": false, ""can_update_draft"": false, ""can_view"": false, ""removable_community_ids"": []}'",False,False,False,False
+124,DANDI,DANDI:000954,- i will receive access to de-identified data and will not attempt to establish the identity of or attempt to contact any of the subjects.,False,False,False,True
+125,OpenNeuro,ds008083,"Participants gave written informed consent, were tested in the EEG laboratory of Psychologische Hochschule Berlin, and received course credit or monetary compensation.",False,False,False,False
+126,OpenNeuro,ds007179,"Consent Institutional Review Board approval, parent or guardian consent, and child assent were obtained.",True,False,False,False
+127,OpenNeuro,ds005143,The contributors have the necessary ethics & permissions to share the data publicly.,False,False,False,False
+128,OpenNeuro,ds007328,- Acute withdrawal indicator (>28h since last dose),True,True,False,False
+129,OpenNeuro,ds003382,The release of unreconstructed and reconstructed data acquired during task-evoked visual cortex activation provides significant re-use value.,False,False,False,False
+130,OpenNeuro,ds008110,Voluntary withdrawal from the study.,False,False,False,False
+131,OpenNeuro,ds007328,Written informed consent was obtained from the participant for all scanning procedures and data sharing.,True,True,False,False
+132,OpenNeuro,ds005038,"We updated our consent form to get explicit permission to publish the individual data, although not all participants resigned the new version.",True,False,False,False
+133,EBRAINS,3e7cd8b3-604f-48e4-892a-a358c5c9ff25,"access of the data set is governed by the permissions, rules and obligations set out in the accompanying",False,False,False,False
+134,OpenNeuro,ds007532,All participants provided informed written consent and were compensated $30/hour.,False,False,False,False
+135,OpenNeuro,ds007114,All volunteers provided written informed consent and received monetary compensation for their participation.,False,False,False,False
+136,Donders,10.34973/8m6j-9695,We investigated the effects of the catecholamine reuptake inhibitor methylphenidate (MPH) in 100 healthy subjects using a combined appetitive and aversive Pavlovian to instrumental transfer (PIT) paradigm including approach and withdrawal actions.,False,False,False,False
+137,Donders,10.34973/zp61-3y60,It also includes two templates of informed consent that we used to acquire data from participants.,False,False,False,False
+138,OpenNeuro,ds006921,The data has been organised according to the BIDS standard for more accessible reuse.,False,False,False,False
+139,OpenNeuro,ds004356,Subject 014 self-withdrew partway through the experiment.,False,False,False,False
+140,OpenNeuro,ds004934,All subjects who contributed data to this repository consented explicitly to share their de-faced brain images publicly on OpenNeuro.,True,False,False,False
+141,OpenNeuro,ds007286,Consent: Written informed consent for participation and data sharing in accordance with a protocol approved by the Yale Institutional Review Board (HIC #2000020891) was obtained from all participants.,True,False,False,False
+142,OpenNeuro,ds009055,"For secondary analyses, users should check the timing, run alignment, and included condition definitions.",False,False,False,False
+143,EBRAINS,a4feb3c6-d1d7-4466-903a-8ea7278b7739,Written informed consent to participate in the study was obtained from,False,False,False,False
+144,OpenNeuro,ds005048,"All methods were performed in accordance with the relevant guidelines and regulations, and all participants provided informed consent before participating and were free to withdraw at any time.",False,False,False,False
+145,OpenNeuro,ds008941,all participants gave written informed consent.,False,False,False,False
+146,EBRAINS,ceac8277-dc73-4083-8b5b-b029d097f400,Written informed consent to participate in the study was obtained directly from healthy control,False,False,False,False
+147,OpenNeuro,ds005027,Participants Consent was Acquired Consistent with the Approved IRB Protocol,False,False,False,False
+148,Donders,10.34973/5752-rf24,All 15 individuals signed an informed consent for their scans to be shared.,True,False,False,False
+149,OpenNeuro,ds005783,"17 adult participants (17 participants consented to open data sharing and are included here) watched short, ~3s video clips of the first-person perspective of walking through rooms.",True,False,False,False
+150,OpenNeuro,ds004460,The study was conducted in accordance to the Declaration of Helsinki and all participants signed a written informed consent.,False,False,False,False
+151,OpenNeuro,ds006248,A written informed consent with data acquisition and publication was obtained from all participants after thoroughly informing the participant.,True,False,False,False
+152,OpenNeuro,ds002322,"After giving their informed consent, participants were familiarized with the MRI facility and assumed a supine position on the scanner gurney.",False,False,False,False
+153,OpenNeuro,ds009055,Secondary users should verify event timing relative to the stored BOLD volumes and inspect any available run-specific omissions before modeling.,False,False,False,False
+154,OpenNeuro,ds004725,"No participant had neurological or psychiatric disorders, and all participants were able to understand and give informed written consent for this study.",False,False,False,False
+155,EBRAINS,dd25dfcc-0366-4b0f-a4e7-015edfd31cd7,Software re-use,False,False,False,False
+156,OpenNeuro,ds004920,"We outline several opportunities for extension and reuse, including exploration of individual differences, cross-task comparisons, and representational similarity analyses.",False,False,False,False
+157,Donders,10.34973/d7bc-7259,"In this collection, you can find the primary and secondary outcomes per subject, as well as the participant information letter and the informed consent form.",False,False,False,False
+158,OpenNeuro,ds003420,* The participants read the information notice and the consent form.,False,False,False,False
+159,OpenNeuro,ds006850,Participants signed consent and were then prepped for EEG.,False,False,False,False
+160,OpenNeuro,ds001785,Subjects gave written informed consent prior to participating and all experimental procedures were approved by the Commission Cantonale d'Ethique de la Recherche de la République et Canton de Genève (2015-00092 15-273).,False,False,False,False
+161,OpenNeuro,ds006616,all participants provided written informed consent.,False,False,False,False
+162,OpenNeuro,ds008162,All participants consented to sharing of de-identified data.,True,False,False,False
+163,OpenNeuro,ds006303,"Institutional Review Board approval, parent or guardian consent, and child assent were obtained.",True,False,False,False
+164,OpenNeuro,ds004280,"I request access to the data collected in the digital repository of the Donders Institute for Brain, Cognition and Behaviour, part of the Radboud University, established at Nijmegen, the Netherlands (hereinafter referred to as the Donders Institute), and I agree to the following:",False,False,False,True
+165,OpenNeuro,ds003436,One social and one random video were presented prior to scanning for practice and were not reused during the testing phase.,False,False,False,False
+166,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,453   participant consent limitations.,True,True,False,False
+167,OpenNeuro,ds004118,for which they were recruited and provided informed consent and provided demographics information.,False,False,False,False
+168,Donders,10.34973/xrmf-5726,"by using either dataset, you agree that you will not attempt to identify any participant.",False,False,False,True
+169,OpenNeuro,ds004129,"Inclusion criteria for the study require that participants are adults at or over 18 years of age in good health with the ability to read, speak, understand, and provide consent in English.",False,False,False,False
+170,EBRAINS,a96e54e6-4fd9-49ca-9096-23a5342fe05f,Written informed consent was obtained from all participants prior to participation.,False,False,False,False
+171,OpenNeuro,ds003136,"All women gave informed consent prior to participation, and all study procedures were approved by the University of Oregon Institutional Review Board.",False,False,False,False
+172,OpenNeuro,ds001491,"sub-02, participant withdrew from the study before scanning",False,False,False,False
+173,OpenNeuro,ds003720,"the data were anonymized, and users shall not perform analyses to re-identify individual subjects.",False,False,False,True
+174,OpenNeuro,ds006623,Participants gave written informed consent.,False,False,False,False
+175,OpenNeuro,ds005896,"the data have been anonymized, and users must not perform analyses aimed at re-identifying individual subjects.",False,False,False,True
+176,OpenNeuro,ds004054,"For all included participants, written informed consent was provided.)",False,False,False,False
+177,OpenNeuro,ds002725,Electroencephalography reflects the activity of sub-cortical brain regions during approach-withdrawal behaviour while listening to music.,False,False,False,False
+178,OpenNeuro,ds006883,This is the case for infants recruited from the NICU and those whose caregivers did not consent to open sharing.,True,False,False,False
+179,OpenNeuro,ds006138,"The creators give up their copyright and allowing reusers to distribute, remix, adapt, and build upon the material in any medium or format, even for commercial purposes.",False,False,False,False
+180,OpenNeuro,ds006303,### Consent,True,False,False,False
+181,EBRAINS,6999830e-a984-41b2-bf50-87b42da6bf50,Informed consent,False,False,False,False
+182,OpenNeuro,ds001555,"All participants gave informed consent in compliance with a protocol approved by the Institutional Review Board of the National Institute of Mental Health in Bethesda, MD, USA.",False,False,False,False
+183,OpenNeuro,ds007441,Structural images are shared without defacing based on explicit participant consent and ethics approval.,True,False,False,False
+184,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,"Written consent from flatmates was required for the photos, and only those participants",True,True,False,False
+185,OpenNeuro,ds007179,"Of the 98 participants in the study, 48 participant consented to share their data publicly and are therefore included in the dataset.",True,False,False,False
+186,OpenNeuro,ds004944,All patients and/or their parents provided informed consent to reuse their clinical data for research purposes.,False,True,False,False
+187,OpenNeuro,ds003568,Data from four confirmatory subjects are not made available because of missing data sharing consent.,True,False,False,False
+188,OpenNeuro,ds007376,"2 participants did not provide consent to share data, so only the 18 participants who did consent are included here.",True,False,False,False
+189,Donders,10.34973/k7ce-6n58,One participant with Parkinson's did not give permission to share research data and is excluded from this dataset.,True,False,False,False
+190,OpenNeuro,ds000117,"A subset of subjects have given consent for non-defaced versions to be shared - in which case, please contact [email removed].",True,False,False,False
+191,OpenNeuro,ds006902,Written informed consent was obtained from all participants before the study.,False,False,False,False
+192,OpenNeuro,ds004909,"Twenty-nine individuals (17 females, Age: M = 21.2, SD = 3.4) provided informed consent and participated in this experiment for compensation ($40 USD;",False,False,False,False
+193,EBRAINS,dd25dfcc-0366-4b0f-a4e7-015edfd31cd7,"Use and access of the data set is governed by the permissions, rules and obligations set out in the",False,False,False,False
+194,OpenNeuro,ds002080,"Out of the 11 glioma patients, 14 meningioma patients, and 11 healthy controls that were included pre-surgically (""BTC_preop, ds001226"" on OpenNeuro), 7 glioma patients (1 drop-out, 1 no resection, 2 end of study), 12 meningioma patients (1 drop-out, 1 MRI not possible because of cochlear implant), and 10 healthy controls (1 drop-out) agreed to participate post-operatively.",False,False,False,False
+195,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,"292   how much they agreed with each statement on a five-point scale, ranging from “strongly",True,True,False,False
+196,OpenNeuro,ds001233,"Data was collected from consenting neurotypical subjects with standard inclusion/exclusion criteria (English speaking, right handed, no history of neurological or psychiatric illness) and the protocol was approved by the Carnegie Mellon University Institutional Review Board.",False,False,False,False
+197,OpenNeuro,ds006502,All participants provided written informed consent.,False,False,False,False
+198,OpenNeuro,ds007046,All participants signed consent permitting data sharing.,True,False,False,False
+199,EBRAINS,83181fdf-63ad-4e92-a541-a0af27efda16,_paq.push(['rememberCookieConsentGiven']);,False,False,False,False
+200,DANDI,DANDI:000954,"each dataset split is considered one ""subject"" by the dandi repository;",False,False,False,True
+201,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,716   Infrastructure under restricted access due to participant consent and the presence of highly,True,True,False,False
+202,OpenNeuro,ds005166,"Of the 200 participants included in analyses, only 160 consented to share their data publicly and are included in this dataset.",True,False,False,False
+203,OpenNeuro,ds006395,"All participants provided written informed consent, and the study was approved by the Institutional Review Boards of Hospital Israelita Albert Einstein, Hospital do Servidor Público Estadual, and Universidade Federal de São Paulo.",False,False,False,False
+204,OpenNeuro,ds005226,"The complete stimulus generation pipeline (original images, masks, and processing code) is fully available in /derivatives/stimuli_dataset to support future research applications .",False,False,False,False
+205,DANDI,DANDI:000954,- i will require anyone on my team who utilizes these data or anyone with whom i share these data to comply with this data use agreement.,False,False,False,True
+206,Donders,10.34973/ajs0-4024,"We discuss possible avenues to improve the research design, so future research can more conclusively determine the presence or absence of prestimulus templates of higher-order categories.",False,False,False,False
+207,OpenNeuro,ds007524,Written informed consent was obtained prior to participation.,False,False,False,False
+208,EBRAINS,edf6f787-c36a-484e-8468-d452a5a64758,237   much they agreed with each statement on a scale from 0 to 100.,True,True,False,False
+209,OpenNeuro,ds005346,All participants provided written informed consent outlining the experimental procedures and the data sharing plan prior to participation.,True,False,False,False
+210,OpenNeuro,ds004460,and all participants signed a written informed consent.,False,False,False,False
+211,OpenNeuro,ds004131,All participants provided electronic informed consent for online screening and written informed consent for all other procedures.,False,False,False,False

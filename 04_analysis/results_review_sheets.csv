@@ -1,0 +1,12 @@
+check,result
+Linked papers: random OpenNeuro datasets,98; record states consent to sharing in 4
+Linked papers: paper that reports the dataset,"40 (read 34, not viewable 6)"
+Linked papers: consent to sharing stated in the paper,"4, none of them stated in the record; scope of future use 0; withdrawal 0"
+Linked papers: consent to sharing in the record or the paper,8 of 98
+"Inclusion rules after correction, changed by the corrections",included 3 of 3 in scope; excluded 2 of 2 out of scope
+"Inclusion rules after correction, fresh sample",included 19 of 20 in scope; excluded 18 of 20 out of scope
+Donders landing pages: information beyond the DataCite description,0 items in 30 collections
+Second coder: sentence labels changed by the second look,4
+"Second coder after the second look, Q1_sharing","kappa 0.80, 13 disagreements"
+"Second coder after the second look, Q2_future","kappa 0.49, 2 disagreements"
+"Second coder after the second look, Q4_reid","kappa 0.92, 2 disagreements"

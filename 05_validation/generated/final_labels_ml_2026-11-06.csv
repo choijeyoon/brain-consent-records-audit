@@ -1,0 +1,61 @@
+No,Dataset,Title,A Dataset analysed,B Narrow definition,B Wide definition,flag
+1,ds004848,Mapping the functional and structural connectivity of the scene network.,1,0,1,False
+2,ds000221,"Unmasking the Dark Triad: A Data Fusion Machine Learning Approach to Characterize the Neural Bases of Narcissistic, Machiavellian and Psychopathic Traits.",1,0,1,True
+3,ds006623,Architectural reorganization of functional connectivity after propofol anesthesia exceeds within-state measurement variability and is only marginally reversed during early recovery,1,0,0,False
+4,ds004889,The stroke outcome optimization project: Acute ischemic strokes from a comprehensive stroke center.,0,1,1,True
+5,ds004504,Multi-dimensional EEG analysis reveals distinct neurophysiological patterns in Alzheimer's and frontotemporal dementia.,1,1,1,True
+6,ds004513,Metabolism-weighted brain connectome reveals synaptic integration and vulnerability to neurodegeneration.,1,1,1,False
+7,ds003465,The Dual Mechanisms of Cognitive Control Project.,1,0,0,False
+8,"ds000243, ds002843, ds003798",Evidence for embracing normative modeling.,1,1,1,True
+9,ds000208,Exploring potential neuroimaging biomarkers for the response to non-steroidal anti-inflammatory drugs in episodic migraine.,1,1,1,True
+10,ds000030,Individualized functional connectome identified generalizable biomarkers for psychiatric symptoms in transdiagnostic patients.,1,1,1,False
+11,ds001705,Reproducibility of findings in modern PET neuroimaging: insight from the NRM2018 grand challenge.,0,0,0,False
+12,ds002776,A critical re-evaluation of fMRI signatures of motor sequence learning.,1,0,0,False
+13,"ds002785, ds002790",Multivariate connectivity deviations reveal task-evoked and clinical network reorganization.,1,1,1,True
+14,ds001246,NeuroFusion: A Unified Framework for Generalized Visual Stimulus Decoding from fMRI Across Datasets and Subjects.,1,1,1,True
+15,ds006502,Sequence action representations contextualize during early skill learning.,1,1,1,True
+16,ds004504,CONECT: Novel Weighted Networks Framework Leveraging Angle-Relation Connection (ARC) and Metaheuristic Algorithms for EEG-Based Dementia Classification.,1,1,1,True
+17,ds002116,Lesion mapping and functional characterization of hemiplegic children with different patterns of hand manipulation.,1,0,0,False
+18,ds004504,Multi-Threshold Recurrence Rate Plot: A Novel Methodology for EEG Analysis in Alzheimer's Disease and Frontotemporal Dementia.,1,1,1,True
+19,ds000228,Emergence and organization of adult brain function throughout child development.,1,1,1,True
+20,ds000030,Altered Hemispheric Asymmetry of Functional Hierarchy in Schizophrenia.,1,1,1,False
+21,ds000224,The spatial layout of antagonistic brain regions is explicable based on geometric principles.,1,0,0,False
+22,ds000201,A neural signature of sleep deprivation in the human brain.,1,1,1,True
+23,ds004616,Spatial distribution of hand-grasp motor task activity in spinal cord functional magnetic resonance imaging.,0,0,0,False
+24,ds001233,Binding During Sequence Learning Does Not Alter Cortical Representations of Individual Actions.,1,0,0,False
+25,ds006036,CNN-based framework for Alzheimer's disease detection from EEG via dynamic mode decomposition.,1,1,1,True
+26,ds000030,Linking cerebellar functional gradients to transdiagnostic behavioral dimensions of psychopathology.,1,1,1,False
+27,ds004081,Re-evaluating frontopolar and temporoparietal contributions to detection and discrimination confidence.,1,0,0,False
+28,ds003826,Exploring the Correlation Between Sleep Chronotype and the Volumes of Subcortical Structures and Hippocampal Subfields in Young Healthy Population.,1,0,0,False
+29,ds004884,Neural Predictors for the Generalization of Semantic and Phonological Treatment to Discourse Performance in Chronic Post-Stroke Aphasia.,1,0,0,False
+30,ds004504,Electroencephalography-based Alzheimer's disease detection using multi-scale information retention transform: a subject-level comparison of machine learning classifiers.,1,1,1,True
+31,ds000224,Three Distinct Sets of Connector Hubs Integrate Human Brain Function.,1,0,1,False
+32,ds004504,A novel approach integrating topological deep learning from EEG Data in Alzheimer's disease.,1,1,1,True
+33,ds004635,Microstate Analysis of Continuous Infant EEG: Tutorial and Reliability.,0,0,1,False
+34,ds003950,Neural correlates of local parallelism during naturalistic vision.,1,1,1,True
+35,"ds000210, ds000258",Sailing in rough waters: Examining volatility of fMRI noise.,1,1,1,True
+36,ds000108,"ENIGMA HALFpipe: Interactive, reproducible, and efficient analysis for resting-state and task-based fMRI data.",0,1,1,False
+37,ds004078,A synchronized multimodal neuroimaging dataset for studying brain language processing.,0,1,1,True
+38,ds005873,CMEpiNet: Complex-Valued Multimodal Epilepsy Detection Network Model.,1,1,1,True
+39,"ds004504, ds006036",NeuroFusionNet: a hybrid EEG feature fusion framework for accurate and explainable Alzheimer's Disease detection.,1,1,1,True
+40,ds003871,Intrinsic functional connectivity in the default mode network predicts mnemonic discrimination: A connectome-based modeling approach.,1,1,1,True
+41,ds004856,Evaluating the 8-Year Association Between Cognition and Beta Amyloid in the Dallas Lifespan Brain Study Cohort.,1,0,0,False
+42,ds000221,Sequence structure in children's speech reveals non-linear development of relations between word categories.,1,1,1,False
+43,ds004636,"Cognitive tasks, anatomical MRI, and functional MRI data evaluating the construct of self-regulation.",0,0,0,False
+44,"ds000243, ds001747, ds001796, ds002345, ds002382, ds003481, ds003643, ds004073, ds004285, ds004765, ds005613","NEBULA101: an open dataset for the study of language aptitude in behaviour, brain structure and function.",0,0,0,False
+45,ds001928,Spatial and temporal connectivity of brain resting-state fMRI during music-induced analgesia in fibromyalgia patients.,1,0,0,True
+46,ds001576,Refresh my memory: Episodic memory reinstatements intrude on working memory maintenance.,1,1,1,False
+47,ds005713,Along-tract white-matter microstructural differences in primary trigeminal neuralgia: a diffusion MRI tractometry study.,1,0,0,False
+48,ds000221,"Resting-state BOLD temporal variability of the default mode network predicts spontaneous mind wandering, which is negatively associated with mindfulness skills.",1,0,1,False
+49,ds000221,Salience and default networks predict borderline personality traits and affective symptoms: a dynamic functional connectivity analysis.,1,0,1,True
+50,"ds001810, ds002034, ds003458",EEG Phase Can Be Predicted with Similar Accuracy across Cognitive States after Accounting for Power and Signal-to-Noise Ratio.,1,0,0,False
+51,ds007262,"Benchmarking Multimodal Workload Classification: Effects of Modality, Validation Protocol, and Segmentation Contrast on an Open Graded-Arithmetic Dataset.",1,1,1,True
+52,ds004504,EEG classification for neurological disorders using frequency band deciles.,1,1,1,True
+53,ds006871,"Assessing molecular, cellular and transcriptomic bases of laminar perfusion and cytoarchitecture coupling in the human cortex.",1,0,0,False
+54,"ds003876, ds004100",Seizure onset zone (SoZ) identification from interictal intracranial electroencephalogram.,1,1,1,True
+55,ds004144,Graph theory-based machine learning for automated fibromyalgia diagnosis using fMRI during an emotional task.,1,1,1,True
+56,ds005713,Network control theory uncovers aberrant connectome controllability in trigeminal neuralgia.,1,0,0,True
+57,ds006947,"""Dense Amygdala"": Extensive Complex-valued Functional MRI of the Ventral and Medial Temporal Lobe during Passive Movie Watching in Three Individuals.",0,1,1,False
+58,ds004457,Electrical Stimulation of Temporal and Limbic Circuitry Produces Distinct Responses in Human Ventral Temporal Cortex.,1,0,1,True
+59,ds001618,"Brain neuromarkers predict self- and other-related mentalizing across adult, clinical, and developmental samples.",1,1,1,True
+60,ds007508,Rapid changes in risk attitudes originate from Bayesian inference on parietal magnitude representations,1,1,1,False

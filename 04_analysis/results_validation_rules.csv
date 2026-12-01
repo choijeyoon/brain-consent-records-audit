@@ -1,0 +1,5 @@
+item,final_pos,rule_pos,both,rule_only,final_only,kappa,n
+Q1_sharing,40,39,33,6,7,0.8323968981945689,2173
+Q2_future,3,3,2,1,1,0.6662058371735791,2173
+Q3_withdrawal,0,4,0,4,0,0.0,2173
+Q4_reid,13,13,11,2,2,0.8452279202279203,2173

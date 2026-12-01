@@ -1,0 +1,1265 @@
+No	연도	데이터셋	제목	원문 출처	본문 링크	A 근거 문장	B 근거 문장	B 용어 빈도	A 실제 분석	B 좁은 정의	B 넓은 정의	메모
+1	2024	ds004848	Mapping the functional and structural connectivity of the scene network.	Europe PMC full text (PMC10878195)	https://europepmc.org/article/PMC/PMC10878195	[DATA AVAILABILITY STATEMENT] The Game of Thrones dataset is available on OpenNeuro ( https://openneuro.org/datasets/ds004848 (https://openneuro.org/datasets/ds004848) ).	"[Game of Thrones and StudyForrest] First, an ICA‐based denoising strategy was applied prior to the temporal filtering but following all other pre‐processing steps listed above.
+
+[Game of Thrones and StudyForrest] The ICA‐AROMA toolbox (Pruim et al., ) was then used to automatically label noise components associated with head motion and regress them out of the data.
+
+[Game of Thrones and StudyForrest] High‐pass temporal filtering ( σ = 50 s) was applied following the ICA denoising.
+
+[Human Connectome Project] All datasets were obtained following application of the HCP minimal pre‐processing pipeline (Glasser et al., ; Smith et al., ) including ICA‐based denoising.
+
+[Core scene regions] We used a clustering algorithm to define ROIs from the scene‐selective statistical maps.
+
+[Core scene regions] We then used a surface‐based clustering algorithm to define clusters of spatially contiguous vertices (~500 mm 2 ) around the peak vertices of each scene region.
+
+[Functional connectivity] To provide additional visualisations, we applied multidimensional scaling and hierarchical clustering.
+
+[Functional connectivity] This was then submitted to metric multidimensional scaling (implemented in scikit‐learn ; Pedregosa et al., ) and hierarchical clustering using an unweighted average distance method (implemented in scipy ; Virtanen et al., ).
+
+[Functional connectivity] We generated Threshold Free Cluster Enhanced (TFCE; Smith & Nichols, ) images, then used a maximum permutation statistic approach to derive p ‐values controlling for the FWER over grayordinates and positive/negative contrasts (Alberton et al., ).
+
+[Structural connectivity] We additionally submitted the group average matrix to multidimensional scaling and hierarchical clustering by subtracting the probabilities from one to convert to a distance metric and averaging over the diagonal to render the matrix symmetrical.
+
+[Functional connectivity] Early visual regions emerged as a cluster near the top of the space, extended scene regions appeared in the bottom‐right, with core scene regions in between.
+
+[Functional connectivity] A further visualisation was derived using hierarchical clustering (Figure ).
+
+[Structural connectivity] To provide an alternative visualisation, we submitted the connectivity matrix to multidimensional scaling (Figure ) and hierarchical clustering (Figure ).
+
+[Structural connectivity] Each of these indicated a clear divide between the hemispheres, with the left and right hemispheres emerging on opposite sides of the multidimensional scaling space and in separate branches of the hierarchical clustering."	clustering 8; ica 4; cluster 2	1	0	1	
+2	2025	ds000221	Unmasking the Dark Triad: A Data Fusion Machine Learning Approach to Characterize the Neural Bases of Narcissistic, Machiavellian and Psychopathic Traits.	Europe PMC full text (PMC11754945)	https://europepmc.org/article/PMC/PMC11754945	"[Participants] Participants recruited for this study were 214 German native speakers, selected from the ‘MPI‐Leipzig Mind‐Brain‐Body’ database (OpenNeuro Dataset, https://openneuro.org (https://openneuro.org) , accession number ds000221; Babayan et al. ; Harvard Dataverse ), which consists of structural and functional MRI and behavioural data from 321 German‐speaking people.
+
+[Data Availability Statement] The dataset analysed during the current study is available in the MPI‐Leipzig Mind‐Brain‐Body repository ( https://openneuro.org/datasets/ds000221/versions/00002 (https://openneuro.org/datasets/ds000221/versions/00002) ).
+
+[Data Availability Statement] The complete LEMON and N&C Data can be downloaded through this link ( https://openneuro.org/datasets/ds000221/versions/00002/download (https://openneuro.org/datasets/ds000221/versions/00002/download) ).
+
+[Data Availability Statement] All data were downloaded using S3: aws s3 sync ‐‐no‐sign‐request s3:// openneuro.org/ds000221 (http://openneuro.org/ds000221) ds000221‐download/ (accessed 1 November 2022)."	"[Stepwise Regression Analysis] Figure shows a simplified representation of the pipeline (tIVA + regression) used to decompose the brains of our participants and predict the personality traits.
+
+[tIVA] tIVA is a blind source separation (BSS) method, which provides a fully multivariate approach and enables fusion of data from multiple modalities, such as GM and WM and then decompose the brain into joint GM‐WM profiles (Adali, Levin‐Schwartz, and Calhoun , ).
+
+[tIVA] The tIVA algorithm allows for the extraction of brain circuits that are maximally dependent across modalities while being independent among themselves within a modality, and this makes tIVA a more suitable algorithm when the correlation among components across modalities are significantly different as opposed to other solutions (e.g., joint independent component analysis; Adali, Levin‐Schwartz, and Calhoun , ).
+
+[tIVA] We applied tIVA to structural data by using the Fusion ICA Toolbox (FIT, http://mialab.mrn.org/software/fit (http://mialab.mrn.org/software/fit) ) (Calhoun et al. ) in the MATLAB 2018a environment ( https://it.mathworks.com/products/matlab.html (https://it.mathworks.com/products/matlab.html) ) ( MATLAB (R2018a) ) in order to compute the network decomposition, which consisted of separating the brain into naturally grouping circuits.
+
+[Unsupervised Machine Learning to Decompose the Brain Into Covarying GM–WM Circuits] The tIVA algorithm detected 15 distinct GM and WM brain networks that were independent yet correlated.
+
+[Unsupervised Machine Learning to Decompose the Brain Into Covarying GM–WM Circuits] Fundamentally, the covariation between GM and WM components implied that when GM concentration was high in a specific circuit (e.g., tIVA‐GM12), the corresponding WM concentration in that circuit (tIVA‐WM12) was also high.
+
+[Backward Stepwise Regression] This model included four tIVA components with a significant p value (tIVA4 = 0.032; tIVA5 = 0.020; tIVA12 = 0.047; tIVA13 = 0.040).
+
+[Backward Stepwise Regression] Upon subsequent analyses, we conducted correlation analyses (see Figures and for the distributions of Dark Triad traits and for the choice of the statistical test based on these distributions) to examine the relationship between the 4 tIVA estimated components and the specific Dark Triad subscales (psychopathy, narcissism and Machiavellianism).
+
+[Backward Stepwise Regression] Interestingly, we found that the tIVA‐4 component was negatively correlated with narcissistic traits (Spearman's ρ = −0.148, p < 0.037), whereas the tIVA‐13 component was positively correlated with Machiavellian traits (Spearman's ρ = 0.160, p < 0.024; Figure ).
+
+[The Role of Reward, Default and Executive Networks in the Dark Triad] Interestingly, in examining the individual subscales of the DT and their relationships with the predicted neural networks, we noticed specific patterns.
+
+[The Role of Reward, Default and Executive Networks in the Dark Triad] The tIVA‐4 circuit correlated with narcissistic traits, and the tIVA‐13 circuit was specifically linked to Machiavellian traits (see Figure ).
+
+[The Role of Reward, Default and Executive Networks in the Dark Triad] Furthermore, the tIVA‐4 component showed a reduced GM and WM concentration, whereas the tIVA‐13 component exhibited an increase in GM and WM concentration (see Figure ).
+
+[The Role of Reward, Default and Executive Networks in the Dark Triad] This latter hypothesis finds support in an unexpected observation: the involvement of the tIVA‐5 component, which overlapped with brain regions associated with the visual network."	tiva 17; independent component analysis 1; ica 1; neural network 1	1	1	1	
+3	2026	ds006623	Architectural reorganization of functional connectivity after propofol anesthesia exceeds within-state measurement variability and is only marginally reversed during early recovery	Europe PMC full text (PMC13660637)	https://europepmc.org/article/PMC/PMC13660637	"[Dataset and participants] id=""p0080"">Data were obtained from the Michigan Human Anesthesia fMRI Dataset-1 (OpenNeuro accession ds006623; ), originally collected and described in , and.
+
+[Ethics statement] id=""p0560"">This work is a secondary analysis of de-identified human neuroimaging data obtained from a public repository (OpenNeuro ds006623).
+
+[Acknowledgments] id=""p0595"">Data were provided by the OpenNeuro repository (ds006623; ) and were collected with support from the National Institute of General Medical Sciences of the National Institutes of Health (grant R01GM103894).
+
+[Data availability] id=""p0035"">The neuroimaging data analysed in this study are openly available from the OpenNeuro repository under accession ds006623 at https://openneuro.org/datasets/ds006623 (https://openneuro.org/datasets/ds006623) .
+
+[Data Availability Statement] The neuroimaging data analysed in this study are openly available from the OpenNeuro repository under accession ds006623 at https://openneuro.org/datasets/ds006623 (10.1038/s41598-018-31436-z) ."	[Clinical implications of minimal early recovery] We therefore regard these results as supporting group-level inference and per-subject research applications rather than individual-level classification.	classification 1	1	1	1	
+4	2024	ds004889	The stroke outcome optimization project: Acute ischemic strokes from a comprehensive stroke center.	Europe PMC full text (PMC11297183)	https://europepmc.org/article/PMC/PMC11297183	"[Magnetic resonance imaging data] A similar process was used to identify participants that additionally showed evidence of chronic stroke lesions, which showed up as hypointense on the same ADC images (acute and chronic stroke lesion files are stored separately in the SOOP OpenNeuro database).
+
+[Data Records] id=""Par17"">The anonymized images for the Stroke Outcome Optimization Project (SOOP) are available from OpenNeuro ( https://openneuro.org/datasets/ds004889 (https://openneuro.org/datasets/ds004889) ).
+
+[Data Records] The imaging, demographic and behavioral measures are organized using the brain imaging data structure (BIDS) and shared publicly on the OpenNeuro web site .
+
+[Usage Notes] id=""Par21"">The Stroke Outcome Optimization Project is publicly shared on OpenNeuro using the community developed BIDS structure to enable usage with any BIDS-compatible pipeline."	"[Magnetic resonance imaging data] Our rationale is that these regions can aid in modeling image inhomogeneity and our diverse dataset can help others develop brain extraction tools trained on a diverse dataset with features such as post-bregmatic depression and wide diploic spaces.
+
+[Cohort] Additionally, 54 participants were classified as unable to determine (UTD), reflecting instances where insufficient documentation or inconclusive evidence prevented any stroke etiology classification.
+
+[Technical Validation] Note that the goal of machine learning is to use features synergistically to provide the best prediction.
+
+[Technical Validation] The analysis utilizes a TensorFlow-based implementation in Python, employing a sequential neural network architecture.
+
+[Technical Validation] We also provide an identical analysis using support vector machines, which can sometimes be more robust for relatively small datasets.
+
+[Technical Validation] Both models significantly predict stroke scale, with the Neural Network correlation r = 0.543, p-value < 0.00001, and the SVR r = 0.550, p-value < 0.00001.
+
+[Usage Notes] We recognize that our exclusion criteria impact the generalizability of machine learning predictions by omitting structural and clinical comorbidities, and hemorrhagic strokes, that are represented in our entire stroke cohort; by omitting infrequent stroke subtypes such as anterior cerebral artery strokes and hemorrhages, generalizability to an entire stroke population is limited.
+
+[Usage Notes] We hope to stimulate machine learning methods that will enable a comprehensive accounting of many factors that may influence aphasia outcomes in particular, and eventually other stroke outcomes.
+
+[Code availability] We provide minimal Matlab and Python scripts to organize, process, and analyze these data using machine learning."	machine learning 4; neural network 2; classified 1; classification 1; trained on 1; support vector 1	1	1	1	
+5	2026	ds004504	Multi-dimensional EEG analysis reveals distinct neurophysiological patterns in Alzheimer's and frontotemporal dementia.	Europe PMC full text (PMC12947498)	https://europepmc.org/article/PMC/PMC12947498	"[Participants] id=""Par30"">A total of 88 participants were recruited from a publicly available dataset (OpenNeuro database, ds004504), consisting of 36 AD patients, 23 FTD patients, and 29 healthy controls (HC) [].
+
+[Acknowledgements] We sincerely thank the original data contributors and all the subjects who participated in the OpenNeuro dataset (ds004504).
+
+[Data availability] The datasets analyzed during the current study are publicly available in the OpenNeuro database (ds004504) at https://openneuro.org/datasets/ds004504 (https://openneuro.org/datasets/ds004504) ."	"[EEG acquisition and preprocessing] Independent Component Analysis (ICA) was subsequently conducted, with components identified as ocular or muscular artifacts through the ICLabel algorithm and subsequently removed from the data.
+
+[Graph theoretical analysis] id=""Par38"">To characterize the network architecture, we focused on two fundamental topological properties: nodal clustering coefficient and network efficiency.
+
+[Graph theoretical analysis] The clustering coefficient quantifies the tendency of nodes to form tightly interconnected groups, providing insights into local information processing capabilities.
+
+[Graph theoretical analysis] A higher clustering coefficient suggests enhanced local integration of neural information.
+
+[Graph theoretical analysis] This metric spans from 0 to 1, with elevated values reflecting enhanced local network clustering. 5 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${E_i}=~\frac{{\mathop \sum \nolimits_{{j \in N,~j \ne i}} {{\left( {{d_{ij}}} \right)}^{ - 1}}}}{{n - 1}}$$\end{document}
+
+[Statistical analysis] id=""Par43"">To control for multiple comparisons at the electrode level and to identify spatially contiguous effects, pairwise group differences were primarily assessed using cluster-based permutation tests implemented in FieldTrip.
+
+[Statistical analysis] This non-parametric approach accounts for spatial dependency between neighboring electrodes and provides cluster-level inference based on Monte Carlo permutation statistics (independent-samples t test, two-tailed).
+
+[Statistical analysis] Clusters were formed using an initial uncorrected threshold of p < 0.05, with the cluster-level statistic defined as the sum of t-values within each cluster (maxsum).
+
+[Statistical analysis] Statistical significance was evaluated using 5000 permutations, with cluster-level p < 0.05.
+
+[Statistical analysis] Cluster-based permutation results were considered the main inferential evidence for EEG group differences.
+
+[Spectral power analysis results] To control for multiple comparisons at the electrode level, cluster-based permutation correction was applied, revealing distinctive topographical patterns among groups (see Fig. ).
+
+[Spectral power analysis results] AD patients exhibited significantly elevated delta power compared to HC, forming a large positive cluster encompassing widespread frontal, central, parietal, and occipital regions ( p = 0.002), while FTD patients showed no significant clustering differences from HC.
+
+[Spectral power analysis results] AD patients showed widespread theta elevation across the entire scalp ( p < 0.001), whereas FTD patients exhibited theta increases in a large cluster encompassing posterior, temporal, and central regions, with extension to frontal areas ( p = 0.004).
+
+[Spectral power analysis results] No significant clustering differences emerged between AD and FTD groups in the alpha frequency range.
+
+[Spectral power analysis results] id=""Par54"">High-frequency activities presented distinct clustering patterns with group-specific alterations."	cluster 26; clustering 16; classification 8; classifier 5; classifiers 4; machine learning 3; svm 3; xgboost 3; lasso 2; cross-validation 2; dimensionality reduction 2; independent component analysis 1	1	1	1	
+6	2026	ds004513	Metabolism-weighted brain connectome reveals synaptic integration and vulnerability to neurodegeneration.	Europe PMC full text (PMC13321360)	https://europepmc.org/article/PMC/PMC13321360	[Data, Materials, and Software Availability] All raw and preprocessed data from the TUM site are available for download in the OpenNeuro repository ( https://openneuro.org/datasets/ds004513 (https://openneuro.org/datasets/ds004513) ).	"[Metabolism-Weighted Hubness Reflects Synaptic Gene Expression and Susceptibility to Neurodegenerative Diseases.] In addition, 10-fold cross-validation yielded a mean out-of-sample correlation of r = 0.45 ± 0.26.
+
+[Metabolism-Weighted Hubness Reflects Synaptic Gene Expression and Susceptibility to Neurodegenerative Diseases.] Among the metabolic genes, significant clusters were related to “mitochondrial membrane,” “transporter complex” and “mitochondrial matrix.” The majority of significant gene clusters related to synaptic signaling included compartments such as “presynapse,” “postsynapse,” or the “dendritic tree” (see SI Appendix, Table S1 (http://www.pnas.org/lookup/doi/10.1073/pnas.2531706123#supplementary-materials) in the supplementary for detailed information on each cluster).
+
+[Partial least squares (PLS).] As an additional robustness analysis, we performed 10-fold cross-validation.
+
+[Partial least squares (PLS).] In each fold, a one-component PLS model was trained on 90% of cortical regions and evaluated on the remaining 10%, and this procedure was repeated across all folds.
+
+[Partial least squares (PLS).] Out-of-sample performance was quantified as the correlation between predicted and observed MwC values in the held-out regions."	cross-validation 2; cluster 1; trained on 1; held-out 1	1	1	1	
+7	2021	ds003465	The Dual Mechanisms of Cognitive Control Project.	No open full text: abstract only. Open the link and read the methods.	https://europepmc.org/article/PMC/PMC10069323	(해당 문장 없음)	(해당 문장 없음)		1	0	0	
+8	2023	ds000243, ds002843, ds003798	Evidence for embracing normative modeling.	Europe PMC full text (PMC10036120)	https://europepmc.org/article/PMC/PMC10036120	"[Functional Brain Networks Normative Modeling] Many sites were pulled from publicly available datasets including ABCD (https://abcdstudy.org/) , CAMCAN (https://www.cam-can.org/index.php?content=dataset) , CMI-HBN (http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/) , HCP-Aging (https://www.humanconnectome.org/study/hcp-lifespan-aging) , HCP-Development (https://www.humanconnectome.org/study/hcp-lifespan-development) , HCP-Early Psychosis (https://www.humanconnectome.org/study/human-connectome-project-for-early-psychosis) , HCP-Young Adult (https://www.humanconnectome.org/study/hcp-young-adult) , NKI-RS (http://fcon_1000.projects.nitrc.org/indi/enhanced/) , OpenNeuro (https://openneuro.org/) , PNC (https://www.med.upenn.edu/bbl/philadelphianeurodevelopmentalcohort.html) , and UKBiobank (https://www.ukbiobank.ac.uk/) .
+
+[Functional Brain Networks Normative Modeling] To show generalizability of the models to new data not included in training, we leveraged three datasets (ds000243, ds002843, ds003798) from OpenNeuro.org (https://www.OpenNeuro.org) to create a multi-site transfer dataset."	"[Dataset selection and scanner parameters] Datasets used for training the functional normative models closely match the sample included in , apart from sites that did not collect or were unable to share functional data.
+
+[Dataset selection and scanner parameters] Evaluation of the functional normative models was performed in a test set (20% of the training set) and in two transfer sets that are comprised of scanning sites not seen by the model during training (clinical and healthy controls).
+
+[Dataset selection and scanner parameters] The COBRE and UMich datasets are used in the classification and group difference testing benchmarking tasks.
+
+[Image preprocessing] We also shared functional normative models using the Smith-10 ICA-based parcellation () which includes subcortical coverage, however, the benchmarking tasks only use the Yeo-17 functional data.
+
+[Normative model formulation] The covariates used to train the structural normative models included age, sex, data quality metric (Euler number), and site.
+
+[Normative model formulation] The covariates used to train the functional normative models were similar to the structural normative models which included age, sex, data quality metric (mean framewise displacement), and site.
+
+[Normative model formulation] Functional normative models were trained on a large multi-site dataset (approx.
+
+[Normative model formulation] N=22,000) and evaluated in several test sets using explained variance, mean standardized log loss, skew, and kurtosis.
+
+[Normative model formulation] HCP was included in the initial training (half of the sample was held out in the test set), while the UMich and COBRE datasets were not included in the training and can be considered as examples of transfer to new, unseen sites.
+
+[Task two: Multivariate prediction – classification] Support vector machine is a commonly used algorithm in machine learning studies and performs well in classification settings.
+
+[Task two: Multivariate prediction – classification] A support vector machine constructs a set of hyper-planes in a high dimensional space and optimizes to find the hyper-plane that has the largest distance, or margin, to the nearest training data points of any class.
+
+[Task two: Multivariate prediction – classification] A larger margin represents better linear separation between classes and will correspond to a lower error of the classifier in new samples.
+
+[Task two: Multivariate prediction – classification] Samples that lie on the margin boundaries are also called ‘support vectors.’ The decision function provides per-class scores than can be turned into probabilities estimates of class membership.
+
+[Task two: Multivariate prediction – classification] We used Support vector classification (SVC) with a linear kernel as implemented in the scikit-learn package (version 1.0.9) () to classify a schizophrenia group from a control group.
+
+[Task two: Multivariate prediction – classification] This classification setting of distinguishing schizophrenia from a control group was chosen due to past work showing the presence of both case-control group differences and individual differences ()."	classification 8; test set 6; training set 5; support vector 4; ica 3; training the 2; train the 2; cross-validation 2; predictive model 2; trained on 1; held out 1; machine learning 1	1	1	1	
+9	2024	ds000208	Exploring potential neuroimaging biomarkers for the response to non-steroidal anti-inflammatory drugs in episodic migraine.	Europe PMC full text (PMC11191194)	https://europepmc.org/article/PMC/PMC11191194	[External validation cohort] id="Par60">For external validation, we used a public database: the OpenNEURO database ( https://openneuro.org/datasets/ds000208/versions/1.0.1 (https://openneuro.org/datasets/ds000208/versions/1.0.1) ) [].	"[Participants] id=""Par51"">Patients diagnosed with episodic migraine conforming to the International Classification of Headache Disorders (the 3rd Edition) [] were recruited between January 2018 and December 2023.
+
+[Model construction] Further, the least absolute shrinkage and selection operator (LASSO) logistic regression and support vector machine recursive feature elimination (SVM-RFE) algorithms were used for feature selection.
+
+[Model construction] id=""Par57"">The included neuroimaging features were used for constructing multiple ML models including logistic regression, SVM, random forest (RF), decision tree (DT), k-nearest neighbor (KNN), multilayer perceptron, elastic network, light gradient boosting machine (Lightgbm), extreme gradient boosting algorithms.
+
+[Model performance] Six features were finally included after LASSO and SVM-RFE algorithms, namely the PerAF of the left insula (INS.L) and left transverse temporal gyrus (TTG.L), and the GMV of the left postcentral gyrus (PoCG.L), right PoCG (PoCG.R), left precuneus (PCU.L), and right superior frontal gyrus (SFG.R)."	svm 3; lasso 2; logistic regression 2; gradient boosting 2; classification 1; support vector 1; random forest 1; elastic net 1	1	1	1	
+10	2023	ds000030	Individualized functional connectome identified generalizable biomarkers for psychiatric symptoms in transdiagnostic patients.	No open full text: abstract only. Open the link and read the methods.	https://europepmc.org/article/PMC/PMC9938230	(해당 문장 없음)	(해당 문장 없음)		1	0	0	
+11	2021	ds001705	Reproducibility of findings in modern PET neuroimaging: insight from the NRM2018 grand challenge.	Europe PMC full text (PMC8504414)	https://europepmc.org/article/PMC/PMC8504414	"[How to boost result reproducibility in PET data analysis] Platforms for neuroimaging data sharing are already available, but dedicated resources for brain PET imaging are in course of development (e.g. https://openneuro.org/pet (https://openneuro.org/pet) is now working on a PET-dedicated section).
+
+[sj-pdf-2-jcb-10.1177_0271678X211015101 - Supplemental material for Reproducibility of findings in modern PET neuroimaging: insight from the NRM2018 grand challenge] Data availability: The full dataset, inclusive of simulated dynamic PET images, reference kinetic parameters and areas of displacement, is freely available via NITRC ( https://www.nitrc.org/projects/nrm2018_petgc/ (https://www.nitrc.org/projects/nrm2018_petgc/) ) and Openneuro ( https://openneuro.org/datasets/ds001705/versions/1.0.0 (https://openneuro.org/datasets/ds001705/versions/1.0.0) ) under Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) licence."	"[Solutions] Similarly to the quantification, statistical analysis methods varied across submitted solutions in all possible settings: data smoothing kernel, parametric vs non-parametric analysis, cluster size and uncorrected significant threshold, multiple comparison correction and statistical software ().
+
+[Solutions] Only 8 out of 14 groups were able to identify a significant cluster in ROI 3, which was a medium size region simulated with intermediate displacement ().
+
+[Solutions] The groups also performed very similarly in terms of false positive voxels (i.e. voxels in which the simulated PET did not change, but classified as displacement voxels by the participants), which represented a relatively small fraction of the true positive voxels (mean ± SD: 17% ± 23%).
+
+[Reproducibility] Nevertheless, the parametric maps were visually very similar and could be clustered in groups with comparable spatial quality and noise content ()."	cluster 2; classified 1; clustered 1	0	0	1	
+12	2020	ds002776	A critical re-evaluation of fMRI signatures of motor sequence learning.	Europe PMC full text (PMC7266617)	https://europepmc.org/article/PMC/PMC7266617	"[Introduction] In order to increase transparency, we pre-registered the design, as well as all tested hypotheses on the Open Science Framework (; https://osf.io/etnqc (https://osf.io/etnqc) ), and make the full dataset available to the research community (; OpenNeuro accession number ds002776).
+
+[Data availability] fMRI data and analysis pipelines have been deposited to OpenNeuro, under the accession number ds002776.
+
+[Data availability] Berlot E Nicola JP Diedrichsen J 2020 Motor sequence learning OpenNeuro ds002776
+
+[Data availability] fMRI data and analysis pipelines have been deposited to OpenNeuro, under the accession number ds002776.
+
+[Data availability] Berlot E Nicola JP Diedrichsen J 2020 Motor sequence learning OpenNeuro ds002776"	"[Learning paradigm] During the behavioral test sessions (), participants executed both the trained sequences they were trained on, as well as matched untrained sequences, with all sequences randomly interspersed.
+
+[Surface reconstruction and regions of interest] To detect sequence representation across the cortical surface, we used a surface-based searchlight approach (), where for each node we selected a circular region of 120 voxels in the grey matter.
+
+[Surface reconstruction and regions of interest] As a slightly coarser alternative to searchlights, we performed regular tessellation of cortical surface into 162 tessels per hemisphere.
+
+[Surface reconstruction and regions of interest] This allowed us to fit correlation models (see below) across the cortical surface, while not being as computationally intensive as searchlight analyses.
+
+[Changes in overall activation] Statistical maps were thresholded at p<0.01, uncorrected, and the family-wise error corrected p -value for the size of the peak activation and activation cluster size was determined using a permutation test.
+
+[Changes in overall activation] As for the data, we thresholded the statistical map from each permutation, and recorded the peak t -value (across the map) and the size of the largest cluster.
+
+[Changes in overall activation] The real data was then compared against this distribution to assess the probability of the observed t -value and cluster-size under the null hypothesis.
+
+[Dissimilarities between sequence-specific activity patterns] To evaluate which cortical areas display sequence-specific encoding, we performed a searchlight analysis calculating the dissimilarities between evoked beta patterns of individual sequences.
+
+[Dissimilarities between sequence-specific activity patterns] We then calculated the cross-validated squared Mahalanobis dissimilarities (i.e. crossnobis dissimilarities) between evoked sequence patterns (66 dissimilarity pairs for 6 trained and 6 untrained sequences).
+
+[Dissimilarities between sequence-specific activity patterns] This metric was used both for searchlight analysis and calculation of metric within predefined regions (cortical and striatal)."	searchlight 5; cluster 3; trained on 1; cross-validated 1	1	0	1	
+13	2026	ds002785, ds002790	Multivariate connectivity deviations reveal task-evoked and clinical network reorganization.	Europe PMC full text (PMC13718814)	https://europepmc.org/article/PMC/PMC13718814	[Data preprocessing] id="p0225">For AOMIC, preprocessed data using fMRIPrep version 1.4.1 provided via OpenNeuro was used.	"[Data preprocessing] Following minimal preprocessing, ICA-FIX was applied to identify and remove noise components using an automated classifier.
+
+[Quantification and statistical analysis] For each region, participants from the reference and target conditions were classified as inliers or outliers according to the region-specific OCSVM decision boundary.
+
+[OSCAR] id=""p0250"">To create region-specific models, we here propose a new method, One-class SVM-based Connectome Anomaly Recognition (OSCAR), that uses a multivariate density estimation method (OCSVM), and considers region-to-whole brain connectivity patterns ().
+
+[OSCAR] For a region we train a OCSVM classifier using the group A data to learn the multivariate density describing the connectivity pattern of that region with all other regions.
+
+[OSCAR] Connectivity profiles from the reference state served as input data for training the OCSVM models.
+
+[OSCAR] The hyperparameter nu (ν) of the OCSVM was optimized using a 5-fold GridSearchCV, searching over the range [0.001, 0.01, 0.025, 0.05, 0.1, 0.25, 0.5]. Νu defines the maximum fraction of training samples allowed to lie outside the decision boundary and the minimum fraction of support vectors that define it.
+
+[perMANOVA] In addition, we compared OSCAR to an adapted version of functional connectivity MultiVariate Pattern Analysis (fc-MVPA), a method for detection of multivariate patterns in FC described by Nieto-Castanon."	classifier 2; multivariate pattern 2; ica 1; svm 1; train a 1; training the 1; support vector 1; mvpa 1; classified 1	1	1	1	
+14	2026	ds001246	NeuroFusion: A Unified Framework for Generalized Visual Stimulus Decoding from fMRI Across Datasets and Subjects.	Europe PMC full text (PMC13379418)	https://europepmc.org/article/PMC/PMC13379418	"[Information Sharing Statement] The Natural Scenes Dataset (NSD) version 1.0 is available at https://naturalscenesdataset.org/ (https://naturalscenesdataset.org/) ; BOLD5000 is available at https://bold5000-dataset.github.io/website/ (https://bold5000-dataset.github.io/website/) ; and the Generic Object Decoding (GOD) dataset version 1.2.1 is available through OpenNeuro at https://openneuro.org/datasets/ds001246/versions/1.2.1 (https://openneuro.org/datasets/ds001246/versions/1.2.1) .
+
+[Data Availability] The GOD (Generic Object Decoding) dataset version 1.2.1 used in this study is available from OpenNeuro at https://openneuro.org/datasets/ds001246/versions/1.2.1 (https://openneuro.org/datasets/ds001246/versions/1.2.1) and is released under the Public Domain Dedication and License (PDDL).
+
+[Data Availability Statement] The GOD (Generic Object Decoding) dataset version 1.2.1 used in this study is available from OpenNeuro at https://openneuro.org/datasets/ds001246/versions/1.2.1 (https://openneuro.org/datasets/ds001246/versions/1.2.1) and is released under the Public Domain Dedication and License (PDDL)."	"[Methods] id=""Par11"">Our objective is to develop a generalized brain decoding framework that can effectively reconstruct visual stimuli from fMRI signals across different subjects and datasets.
+
+[Datasets] id=""Par14"">To evaluate our approach for brain decoding across subjects and datasets, we utilized three publicly available fMRI datasets that are widely recognized in the field of visual neuroscience: the Natural Scenes Dataset (NSD) (Allen et al., ), BOLD5000 (Chang et al., ), and Generic Object Decoding (GOD) (Horikawa & Kamitani, ).
+
+[Natural Scenes Dataset (NSD)] For each participant the training set included approximately 8,859 images and 24,980 corresponding fMRI trials, while the testing set comprised 982 images and 2,770 trials.
+
+[Cross-subject and Cross-dataset Neural Vision Alignment] id=""Par18"">In this section, we describe our core contribution, how we train the model across several datasets.
+
+[Cross-subject and Cross-dataset Neural Vision Alignment] This alignment enables effective visual stimulus decoding across multiple datasets and individuals.
+
+[Cross-subject and Cross-dataset Neural Vision Alignment] where is a subject and dataset specific alignment module that projects neural data from subject s into a common intermediate representation space, and is a shared neural decoder that maps this aligned space to the joint semantic space of visual embeddings.
+
+[Cross-subject and Cross-dataset Neural Vision Alignment] Through optimization of this contrastive objective, our model learns a shared latent space where semantic visual and neural representations are aligned across datasets and subjects, thereby enabling robust generalization for brain decoding tasks.
+
+[Data Augmentation] id=""Par19"">A major challenge in brain decoding is the limited availability of fMRI data, which hinders model generalization, especially across subjects and datasets.
+
+[Data Augmentation] We trained subject-specific encoding models that map image embeddings to fMRI voxel activity using ridge regression and controlled noise perturbation.
+
+[Data Augmentation] For each subject, we trained a separate ridge regression model to predict voxel activity from visual embeddings by minimizing the following objective:
+
+[Data Augmentation] To model inter-subject and trial variability, we injected stochastic noise sampled from an empirical distribution of decoding residuals.
+
+[Data Augmentation] This augmentation strategy produced a large pool of subject-specific, stimulus-driven fMRI samples, allowing our decoding models to train on a richer and more diverse neural distribution.
+
+[Data Augmentation] As a result, we observed improved robustness in cross-subject and cross-dataset decoding tasks.
+
+[Data Augmentation] Our approach highlights the utility of encoder-based augmentation to overcome data limitations in brain decoding.
+
+[Results] The neural decoding framework was trained using the AdamW optimizer with a learning rate of and a weight decay parameter tuned via validation."	decoding 38; ridge regression 7; trained on 4; held-out 4; transformer 3; foundation model 2; training set 2; test set 2; deep learning 1; train the 1; decoder 1; trained a 1	1	1	1	
+15	2025	ds006502	Sequence action representations contextualize during early skill learning.	Europe PMC full text (PMC12431778)	https://europepmc.org/article/PMC/PMC12431778	"[Study participants] These data are publicly available ( https://doi.org/10.18112/openneuro.ds006502.v1.0.0 (https://doi.org/10.18112/openneuro.ds006502.v1.0.0) ; Accession Number: ds006502).
+
+[Data availability] All de-identified and permanently unlinked from all personal identifiable information (PII) data are publicly available on the OpenNeuro platform (https://doi.org/10.18112/openneuro.ds006502.v1.0.0) .
+
+[Data Availability Statement] All de-identified and permanently unlinked from all personal identifiable information (PII) data are publicly available on the OpenNeuro platform (10.1016/j.neuron.2011.10.008) ."	"[Inclusion of keypress sequence context location optimized decoding performance] A representative example in (top row) depicts increased four-digit representation clustering across trials 1, 11, and 36.
+
+[Inclusion of keypress sequence context location optimized decoding performance] The cortical representation of these clusters changed over the course of training, beginning with predominant involvement of contralateral pre-central areas in trial 1 before transitioning to greater contralateral post-central, superior frontal, and middle frontal cortex contributions in trials 11 and 36 (, bottom row), paralleling improvements in decoding performance (see for trial-by-trial quantitative feature importance score changes during skill learning).
+
+[Inclusion of keypress sequence context location optimized decoding performance] Inclusion of sequence location information (i.e. sequence context) for each keypress action (five sequence elements with the one keypress represented twice at two different locations) improved decoding accuracy ( t =7.09, p<0.001, df = 25, Cohen’s d =0.86, ) from 90.47% (± SD 3.44%) to 94.15% (± SD 4.84%; weighted mean F1 score: 0.94), and reduced overall misclassifications by 54.3% (from 219 to 119; and ).
+
+[Inclusion of keypress sequence context location optimized decoding performance] The improved decoding accuracy is supported by greater differentiation in neural representations of the index finger keypresses performed at positions 1 and 5 of the sequence (), and by the trial-by-trial increase in 2-class decoding accuracy over early learning () across different decoder window durations ().
+
+[Inclusion of keypress sequence context location optimized decoding performance] As expected, the 5-class hybrid-space decoder performance approached chance levels when tested with randomly shuffled keypress labels (18.41% ± SD 7.4% for Day 1 data; ).
+
+[Inclusion of keypress sequence context location optimized decoding performance] Task-related eye movements did not explain these results since an alternate 5-class decoder constructed from three eye movement features (gaze position at the KeyDown event, gaze position 200ms later, and peak eye movement velocity within this window; ) performed at chance levels (cross-validated test accuracy = 0.2181; ).
+
+[Inclusion of keypress sequence context location optimized decoding performance] On Day 2, incorporating contextual information into the hybrid-space decoder enhanced classification accuracy for the trained sequence only (improving from 87.11% for 4-class to 90.22% for 5-class), while performing at or below-chance levels for the control sequences (≤30.22% ± SD 0.44%).
+
+[Inclusion of keypress sequence context location optimized decoding performance] Thus, the accuracy improvements resulting from inclusion of contextual information in the decoding framework were specific to the trained skill sequence.
+
+[Optimizing decoding of sequential finger movements from MEG activity] The initial phase of the study focused on optimizing the accuracy of decoding individual finger keypresses from MEG brain activity.
+
+[Optimizing decoding of sequential finger movements from MEG activity] We found consistent spatial differences between whole-brain parcel-space feature importance (predominantly contralateral frontoparietal, ) and regional voxel-space decoder accuracy (bilateral sensorimotor regions, ).
+
+[Optimizing decoding of sequential finger movements from MEG activity] The whole-brain parcel-space decoder likely emphasized more stable activity patterns in contralateral frontoparietal regions that differed between individual finger movements (; ), while the regional voxel-space decoder likely incorporated information related to adaptive interhemispheric interactions operating during motor sequence learning (; ; ), particularly pertinent when the skill is performed with the non-dominant hand (; ; ).
+
+[Optimizing decoding of sequential finger movements from MEG activity] The observation of increased cross-validated test accuracy (as shown in ) indicates that the spatially overlapping information in parcel- and voxel-space time-series in the hybrid decoder was complementary, rather than redundant ().
+
+[Optimizing decoding of sequential finger movements from MEG activity] The hybrid-space decoder, which achieved an accuracy exceeding 90%—and robustly generalized to Day 2 across trained and untrained sequences—surpassed the performance of both parcel-space and voxel-space decoders and compared favorably to other neuroimaging-based finger movement decoding strategies (; ; ; ; ).
+
+[Optimizing decoding of sequential finger movements from MEG activity] Evaluation of individual brain oscillatory activity revealed that low-frequency oscillations (LFOs) result in higher decoding accuracy compared to other narrow-band activity (; ).
+
+[Optimizing decoding of sequential finger movements from MEG activity] Task-related movements—which also express in lower frequency ranges—did not explain these results given the near chance-level performance of alternative decoders trained on (a) artifact-related ICA components removed during MEG pre-processing () and on (b) task-related eye movement features ()."	decoding 58; decoder 25; classifiers 8; trained on 6; cross-validation 4; dimensionality reduction 3; classifier 3; ica 3; cross-validated 2; unsupervised 2; svm 2; held-out 1	1	1	1	
+16	2025	ds004504	CONECT: Novel Weighted Networks Framework Leveraging Angle-Relation Connection (ARC) and Metaheuristic Algorithms for EEG-Based Dementia Classification.	Europe PMC full text (PMC12736904)	https://europepmc.org/article/PMC/PMC12736904	"[1. Introduction] To the best of our knowledge, this is the first application of ACO to EEG-based dementia classification, and specifically the first deployment on OpenNeuro ds004504 (AD, FTD, and healthy controls).
+
+[1. Introduction] The classification performance of the CONECT framework is evaluated on an online benchmark dataset, i.e., OpenNeuro ds004504, using five machine learning classifiers: Random Forest, AdaBoost, Bagged Trees, k-Nearest Neighbors (k-NN), and Radial Basis Function Support Vector Machine (RBF-SVM).
+
+[1. Introduction] First use of ACO for dementia EEG feature selection: First-time deployment of ACO on OpenNeuro ds004504 to discover crucial and discriminative feature subsets, enhancing performance and model interpretability.
+
+[1. Introduction] Raw-EEG benchmarking: The proposed framework is tested on unprocessed EEG recordings (OpenNeuro ds004504) without ICA or manual artifact removal, demonstrating robust performance under realistic signal conditions.
+
+[1. Introduction] The remainder of the paper is structured as follows. details the CONECT methodology comprising the dataset used, ARC construction, adaptive weighting, the 15-feature graph features including WAII/CBEFI, and ACO-guided selection, followed by classification and performance metrics used. reports results and discussion on OpenNeuro ds004504, including multiclass and binary performance, feature-importance analyses, implications for clinical deployment, and interpretability.
+
+[2. Materials and Methods] Dataset Description: An overview of the online benchmark EEG dataset (i.e., OpenNeuro ds004504 ( https://openneuro.org/datasets/ds004504/versions/1.0.8?utm_source (https://openneuro.org/datasets/ds004504/versions/1.0.8?utm_source) (accessed on 15 October 2025))), used in this study."	"[2. Materials and Methods] Classification : The performance of the CONECT framework is evaluated using five different machine learning classifiers.
+
+[2.3. Feature Extraction] Efficient feature extraction results in more accurate and robust classification outcomes by enhancing the interpretability and discriminative power of the model [].
+
+[2.3.1. Proposed Novel Features] These features will enhance the EEG classification performance by introducing nonlinear, local, and geometry-aware characterization of network dynamics.
+
+[2.4. Feature Selection] ACO employs machine learning to select a subset of features from a larger feature space to quickly determine which features are most informative.
+
+[2.4. Feature Selection] ACO Process Overview: In each iteration, a population of artificial “ants” builds candidate feature subsets that are then evaluated via a classification model.
+
+[2.4. Feature Selection] The classification accuracy attained for each subset is used as its fitness score.
+
+[2.4. Feature Selection] Configurations with too few ants or iterations typically led to premature convergence, while very large ranges increased redundancy without improving classification.
+
+[2.5. Classification] The efficiency of a framework is assessed by its classification performance, which reflects its ability to generalize and accurately distinguish distinct neurodegenerative conditions from EEG patterns.
+
+[2.5. Classification] In this context, the classification describes the task of automatically assigning each EEG recording to a diagnostic category (e.g., AD, FTD, or Healthy Control) based on the extracted CONECT network features.
+
+[2.5. Classification] An effective classification model contributes as a valuable decision-support tool by bridging the gap between data analytics and clinical insight in early diagnosis and patient stratification [,].
+
+[2.5. Classification] In this study, five different classifiers: Random Forest, AdaBoost, Bagged Trees, K-Nearest Neighbors (KNN), and Radial Basis Function Support Vector Machine (RBF-SVM), were used to examine the classification performance of the newly developed features and established features.
+
+[2.5. Classification] As in this study, we use the raw OpenNeuro ds004504 dataset (without preprocessing); therefore, it is essential to use multiple classifiers to handle the noise and variability in this raw data.
+
+[2.5. Classification] Random Forest and Bagged Trees are ensemble methods and generate strong performance on complex and nonlinear data, as they provide robustness against noise and outliers by averaging or combining the decisions from multiple trees [].
+
+[2.5. Classification] AdaBoost adaptively emphasized misclassified samples or difficult-to-classify data samples.
+
+[2.5. Classification] It performs well on the noisy or imbalanced datasets by improving accuracy via combining weak learners into a strong predictive model []."	classification 35; random forest 19; svm 10; classifiers 9; classifier 4; machine learning 2; support vector 2; classifications 2; deep-learning 1; transformer 1; neural network 1; classify 1	1	1	1	
+17	2024	ds002116	Lesion mapping and functional characterization of hemiplegic children with different patterns of hand manipulation.	Europe PMC full text (PMC10944177)	https://europepmc.org/article/PMC/PMC10944177	[VBM-DARTEL analysis] Data about control group are available on OpenNeuro platform (Dataset ds002116).	"[Study design and analysis pipeline] The MRI based investigation included both morphological methods, to investigate lesion patterns, and functional methods based on the execution of simple movements and grasping actions, to assess spared functional activations and cluster lateralization in the ipsilesional and contralesional hemispheres.
+
+[Lesion mapping and qualitative classification] id=""p0150"">Lesions were classified through a qualitative descriptive method, starting from the involvement of the gray matter (cortical) and the white matter.
+
+[Lesion mapping and qualitative classification] In particular, the degree of white matter loss, and consequently of ventricular dilatation, was classified as mild, moderate, or severe based on the involvement of subcortical, periventricular, and deep white matter.
+
+[Lesion mapping and qualitative classification] The degree of corpus callosum atrophy was classified as mild (1), moderate (2), severe (3), based on the extent of its involvement.
+
+[Lesion mapping and qualitative classification] Ventricle dilatation was classified as minimal, mild, moderate or severe, based on the extent of its involvement.
+
+[Lesion mapping and qualitative classification] Lastly, considering the different archetypes of childhood hemiplegia, the lesions were characterized using the classification proposed by .
+
+[Semi-quantitative lesion classification] id=""p0155"">Lesions were classified according to the method proposed by Fiori and colleagues, consisting in a semi-quantitative classification (sq-classification) (, ).
+
+[Semi-quantitative lesion classification] In this classification, higher score represents more severe pathology.
+
+[Analysis of structural data] id=""p0205"">Linear regression analyses were performed in order to investigate possible relation between lesion severity scored with sq-MRI classification and the levels of unimanual (MUUL assessment) and bimanual (AHA scale) ability.
+
+[Analysis of structural data] Significant effects were identified using an uncorrected threshold ( p < 0.001), followed by cluster level family-wise error (FWE) correction for multiple comparisons ( p < 0.05).
+
+[Analysis of fMRI data] Statistical inference was drawn at cluster level, with a threshold of p < 0.001, corrected for multiple comparisons with false discovery rate (FDR) method.
+
+[Analysis of fMRI data] id=""p0240"">Linear regression analyses were performed in order to investigate possible relation between LI and lesion Type according with Cioni et al. classification (1999).
+
+[Results] In particular, patient 08 was included only in lesion overlap analysis, and sq-MRI classification, because the aim of these analyses was purely descriptive, while we excluded the outlier from any statistical comparison.
+
+[Lesion analysis based on sq-MRI classification] id=""p0260"">The main results of the sq-MRI classification are shown in A.
+
+[Patients] The inclusion criteria were: (1) confirmed diagnosis of spastic UCP (according to MRI and clinical history) (); (2) predominant spasticity rather than dystonia or weakness interfering with upper limb function according to the definition of motor type (); (3) age 9 to 14 years at time of recruitment; (4) mild or moderate upper limb disability, that is, active use of affected upper limb ranging from poor active assisted use to spontaneous use, according to House Functional Classification System (HFCS) (, ) with grades between 4 and 7."	classification 19; classified 8; cluster 5	1	1	1	
+18	2024	ds004504	Multi-Threshold Recurrence Rate Plot: A Novel Methodology for EEG Analysis in Alzheimer's Disease and Frontotemporal Dementia.	Europe PMC full text (PMC11202180)	https://europepmc.org/article/PMC/PMC11202180	"[2.1. Dataset] Resting-state EEG recordings from a dataset of 88 participants (29 AD, 23 FTD, and 36 matched healthy controls) were collected by Miltiadous et al. [], retrieved from Openneuro Platform ( https://openneuro.org/datasets/ds004504 ), and accessed on 20 June 2023.
+
+[Data Availability Statement] Datasets used in this study are openly available at https://openneuro.org/datasets/ds004504 (accessed on 20 June 2023)."	"[2.3. EEG Data Preprocessing] Subsequently, EEGLab [], a open source MATLAB (version 2023a) tool for analysis of single-trial EEG dynamics including independent component analysis and other elements of EEG data preprocessing, was employed for artifact correction using the artifact subspace reconstruction approach.
+
+[2.3. EEG Data Preprocessing] Independent component analysis (ICA) was performed using the RunICA algorithm, resulting in the transformation of the 19 EEG signals into 19 distinct independent components.
+
+[3.2. SVM Classification] To test the effectiveness of our proposed method in diagnosing AD and FTD, SVM was used for classification tasks, using the recurrence complexity, Recurrence Hurst, and Recurrence Rate Gradient as input features.
+
+[3.2. SVM Classification] By applying leave-one-out cross-validation, we observed a promising classification performance, as seen in .
+
+[3.2. SVM Classification] Features demonstrating a stronger correlation were considered to have a potentially higher predictive value for classification.
+
+[3.2. SVM Classification] We tested the top 50 features (from 285 features = 19 EEG channels × 5 frequency bands × 3 metrics, for each subject) with the highest correlation in a SVM, and the classifier attained an accuracy of 86.36% in distinguishing AD and FTD from HC, an accuracy of 87.69% in distinguishing AD from HC, an accuracy of 82.69% in distinguishing FTD from HC, and an accuracy of 72.88% in distinguishing AD from FTD.
+
+[3.2. SVM Classification] The details of the classification performance are listed in , including accuracy, sensitivity, and specificity.
+
+[3.2. SVM Classification] To access the statistical significance of the classification results, a permutation test was performed by randomly shuffling the group labels of the samples.
+
+[3.2. SVM Classification] Specifically, each time, we shuffled the labels and trained a new SVM classification model based on the new data, thus obtaining and recording the performance of the classifier.
+
+[3.2. SVM Classification] This process was repeated 200 times to obtain a null distribution for each classification task.
+
+[3.2. SVM Classification] As presented in , the permutation test result showed a significantly lower classifier performance in HC vs.
+
+[3.2. SVM Classification] FTD ( p = 0.19), compared to the classification performance using real labels (see and )."	classification 8; svm 3; classifier 3; independent component analysis 2; ica 1; cross-validation 1; trained a 1	1	1	1	
+19	2021	ds000228	Emergence and organization of adult brain function throughout child development.	Europe PMC full text (PMC8323508)	https://europepmc.org/article/PMC/PMC8323508	[Data] id="P11">The Partly Cloudy dataset was obtained from the OpenNeuro database (accession number ds000228).	"[Experimental design] First, the time-points from a group of adults were evenly split into training and test sets for cross-validation purposes.
+
+[Experimental design] No child data were used for training the model.
+
+[Experimental design] Prior to any other analyses, we ran this analysis on subsets of the adult data varying the number of features (5–80, in increments of 5) and found that 10 features learned from a set of adults gave the highest whole-brain signal reconstruction values for held-out adults ( M = 0.087, SD = 0.031; ).
+
+[Experimental design] We ran this entire procedure twice, training the SRM on the first half of the movie and testing on the second half in one fold, and then vice versa in another fold, and present results averaged across these folds.
+
+[Experimental design] This was treated as the noise ceiling because the held-out participant was from the same age group used to train the SRM.
+
+[Experimental design] Our second objective was to quantify how signal reconstruction may change over development, and whether this could be a useful measure for predicting an entirely held-out child’s age.
+
+[Statistical analysis] This map was corrected for multiple comparisons using a cluster-based correction in FSL’s cluster tool (cluster-forming threshold, p <0.001).
+
+[Statistical analysis] id=""P19"">We used leave-one-out cross-validation to predict the age of children from signal reconstruction.
+
+[Statistical analysis] For each iteration, we fit the linear regression model between signal reconstruction and age in a training set of N -1 participants.
+
+[Statistical analysis] We did this separately for each voxel and retained the clusters that were significant within the training set (based on the previously described bootstrap resampling method).
+
+[Statistical analysis] Note that we ignored the sign of the significant relationship in a cluster and thus it was possible to find negative beta values.
+
+[Statistical analysis] We then fit a regularized ridge regression (penalty = 1) across voxels from the significant clusters.
+
+[Statistical analysis] To predict age in the held-out N th test participant, we input their signal reconstruction scores across these voxels and output an estimated age.
+
+[Statistical analysis] To test single-feature reconstruction within the adults, we could not perform the fully cross-validated approach described above of leaving one adult participant entirely out of both the training set used to learn the SRM and the testing set used to generate predicted activity.
+
+[Statistical analysis] This is because each training set would have contained a unique set of adults, which could lead to different features and/or a different ordering of features in the shared space."	held-out 7; cluster 5; training set 5; cross-validation 3; training the 3; ridge regression 2; cross-validated 2; trained a 2; test set 1; train the 1; multivariate pattern 1	1	1	1	
+20	2025	ds000030	Altered Hemispheric Asymmetry of Functional Hierarchy in Schizophrenia.	Europe PMC full text (PMC11940334)	https://europepmc.org/article/PMC/PMC11940334	"[Acknowledgments] Their accession number is ds000030.
+
+[Data Availability Statement] The datasets were obtained from COINS ( http://coins.mrn.org/dx (http://coins.mrn.org/dx) , accessed on 12 February 2023), the OpenNeuro database ( https://openneuro.org/ (https://openneuro.org/) , accessed on 20 August 2024), the DecNef Project Brain Data Repository ( https://bicr-resource.atr.jp/srpbsopen/ (https://bicr-resource.atr.jp/srpbsopen/) , accessed on 10 January 2023), and the Human Connectome Project (HCP) database ( https://www.humanconnectome.org/study/hcp-young-adult (https://www.humanconnectome.org/study/hcp-young-adult) , accessed on 20 December 2024).
+
+[Data Availability Statement] The datasets were obtained from COINS ( http://coins.mrn.org/dx (10.1109/TMI.2010.2046908) , accessed on 12 February 2023), the OpenNeuro database ( https://openneuro.org/ (https://openneuro.org/) , accessed on 20 August 2024), the DecNef Project Brain Data Repository ( https://bicr-resource.atr.jp/srpbsopen/ (https://bicr-resource.atr.jp/srpbsopen/) , accessed on 10 January 2023), and the Human Connectome Project (HCP) database ( https://www.humanconnectome.org/study/hcp-young-adult (https://www.humanconnectome.org/study/hcp-young-adult) , accessed on 20 December 2024)."	"[3.4. Relation to Clinical Data] First, we trained a classification model using logistic regression with L2 penalty to evaluate whether gradient asymmetries could serve as a biomarker to distinguish healthy controls from SZ patients.
+
+[3.4. Relation to Clinical Data] We found that across 100 random splits, the classification accuracy on test sets was 0.670 ± 0.048 (mean ± SD) (A) and the AUC value was 0.72 ± 0.05 (mean ± SD) (B).
+
+[3.4. Relation to Clinical Data] Then, we trained a ridge regression model to assess whether gradient asymmetries could predict PANSS scores.
+
+[3.4. Relation to Clinical Data] C–E showed the distribution of prediction performance on test sets across 100 random splits.
+
+[2.6. Prediction] We first trained a logistic regression model with L2 regularization to investigate whether these selected features could identify patients and healthy controls.
+
+[2.6. Prediction] We performed a five-fold nested cross-validation to establish models and assess their performance.
+
+[2.6. Prediction] We randomly divided the individuals into training and test sets in a 4:1 ratio and repeated this process 100 times.
+
+[2.6. Prediction] For each training set, we conducted another five-fold cross-validation to choose the optimal hyperparameter (the inverse of the regularization strength).
+
+[2.6. Prediction] The model performance was assessed on the test set using classification accuracy and the area under the receiver operating characteristic (ROC) curve (AUC).
+
+[2.6. Prediction] Subsequently, we used a ridge regression model to examine whether these features could predict the positive and negative syndrome scale (PANSS) scores of patients.
+
+[2.6. Prediction] We applied a five-fold nested cross-validation strategy, randomly dividing the individuals into training and test sets in a 4:1 ratio.
+
+[2.6. Prediction] The optimal hyperparameter ( α , regularization strength) was selected by conducting a four-fold cross-validation on the training set.
+
+[2.6. Prediction] The model performance was evaluated on the test set using Pearson’s correlation between the empirical and predicted PANSS scores.
+
+[2.6. Prediction] In accordance with previous work [,], we implemented the NeuroComBat harmonization method to corrected for multi-site effects in the training and test sets, respectively."	test set 7; cross-validation 4; trained a 3; classification 3; logistic regression 2; training set 2; ridge regression 2	1	1	1	
+21	2025	ds000224	The spatial layout of antagonistic brain regions is explicable based on geometric principles.	Europe PMC full text (PMC12145436)	https://europepmc.org/article/PMC/PMC12145436	"[Individual participant data] We used the preprocessed data from the ten participants’ contrast maps for three tasks (Mixed, Memory and Motor), resampled into 32k vertex atlas; full details of the preprocessing are available at OpenNeuro ds000224.
+
+[Data availability] All data included in the present analyses were acquired with informed consent (where appropriate) and are available at the following sources: https://db.humanconnectome.org/ (https://db.humanconnectome.org/) https://openneuro.org/datasets/ds000224 (https://openneuro.org/datasets/ds000224) https://nih.figshare.com/collections/Dataset_for_Sit_Goard_Distributed_and_Retinotopically_Asymmetric_Processing_of_Coherent_Motion_in_Mouse_Visual_Cortex/5018363 (https://nih.figshare.com/collections/Dataset_for_Sit_Goard_Distributed_and_Retinotopically_Asymmetric_Processing_of_Coherent_Motion_in_Mouse_Visual_Cortex/5018363) ."	"[Results] The model was estimated separately for each task, without prior training on other datasets; as such, each separate model was only provided with the thresholded spatial distribution of activity decreases for that specific task.
+
+[Spatial prediction with Lattice Kriging] The sparse basis function decomposition of the spatial covariance in Lattice Kriging guarantees a positive semi-definite covariance matrix (not possible for standard Kriging on a whole spherical mesh), allowing for valid spatial prediction models and highly computationally efficient spatial prediction to the whole cortical surface (10,000 s of vertices)."	training on 1; prediction model 1	1	1	1	
+22	2026	ds000201	A neural signature of sleep deprivation in the human brain.	Europe PMC full text (PMC13503868)	https://europepmc.org/article/PMC/PMC13503868	[Data availability] Dataset 4 is available in OpenNeuro database with accession number ds000201.	"[Participants and experimental procedure] These data were fed to a machine learning method to estimate sleep duration (range from 0 to 1), which was defined as the overall average proportion of time spent sleeping across the monitoring period (see for details).
+
+[Neuroimaging data acquisition and preprocessing] Thus, we retrained a classifier using the discovery dataset with the ten cerebellum regions excluded, and applied this classifier for UK Biobank data.
+
+[Neural signature construction using the discovery dataset] We used FC measures from the morning MRI session after sleep deprivation as features to classify SD ( n = 52) vs.
+
+[Neural signature construction using the discovery dataset] We employed support vector machine (SVM) with linear kernel from scikit-learn as the classifier.
+
+[Neural signature construction using the discovery dataset] We assessed the classification performance on the discovery dataset using a 10 × 10 cross-validation procedure.
+
+[Neural signature construction using the discovery dataset] Specifically, we evenly divided participants from the discovery dataset into ten folds, trained the classifier using data from nine folds of the participants, and tested the performance using data from the left-out participants.
+
+[Neural signature construction using the discovery dataset] This procedure was repeated ten times, with each fold of participants being the test set once.
+
+[Neural signature construction using the discovery dataset] To avoid a potential bias of dataset split, we repeated the cross-validation procedure ten times, using different splits in each repetition.
+
+[Neural signature construction using the discovery dataset] id=""Par59"">To further investigate the classification performance across MRI sessions, we conducted an internal dataset validation using data from another session (the evening after sleep deprivation) as a test set.
+
+[Neural signature construction using the discovery dataset] We trained the classifier using data from nine folds of the participants’ morning session, and tested the performance using data from the left-out participants’ evening session (instead of the morning session).
+
+[Neural signature construction using the discovery dataset] id=""Par60"">Permutation tests were used to determine the statistical significance of the classification performance.
+
+[Neural signature construction using the discovery dataset] We conducted the cross-validation procedure as described above using the permuted labels to obtain the null distribution of the classification accuracy.
+
+[Generalization of the neural signature on independent datasets] id=""Par61"">The external generalizability of the classifier on identifying sleep-deprived brains was examined using datasets 2 and 3.
+
+[Generalization of the neural signature on independent datasets] We constructed the neural signature (classifier) using all data from the discovery dataset and applied it to two datasets that were never used during training to evaluate classification performance.
+
+[Generalization of the neural signature on independent datasets] The two FC feature vectors of each participant (one from pre-SD and the other from post-SD) were fed to the classifier to obtain two scores of the probability of being sleep-deprived (PoSD)."	classifier 16; classification 14; cross-validation 7; decoder 6; svm 4; test set 3; classify 3; trained the 3; support vector 2; machine learning 2; classifying 2; classified 2	1	1	1	
+23	2023	ds004616	Spatial distribution of hand-grasp motor task activity in spinal cord functional magnetic resonance imaging.	Europe PMC full text (PMC10619382)	https://europepmc.org/article/PMC/PMC10619382	"[DATA AVAILABILITY STATEMENT] The data that support the findings of this study are openly available in OpenNeuro at https://doi.org/10.18112/openneuro.ds004616.v1.0.0 (https://doi.org/10.18112/openneuro.ds004616.v1.0.0) , reference number ds004616.
+
+[Data Availability Statement] The data that support the findings of this study are openly available in OpenNeuro at https://doi.org/10.18112/openneuro.ds004616.v1.0.0 (PMC7973824) , reference number ds004616."	[Group‐level analysis] For each contrast, a nonparametric one‐sample t ‐test using threshold‐free cluster enhancement and 5000 permutations was used to calculate group‐level activation maps with family‐wise error (FWE) rate correction ( randomise ; Winkler et al., ) (Nichols & Holmes, ; Smith & Nichols, ).	cluster 1	0	0	1	
+24	2019	ds001233	Binding During Sequence Learning Does Not Alter Cortical Representations of Individual Actions.	No open full text: abstract only. Open the link and read the methods.	https://europepmc.org/article/PMC/PMC6733560	(해당 문장 없음)	(해당 문장 없음)		1	0	1	
+25	2025	ds006036	CNN-based framework for Alzheimer's disease detection from EEG via dynamic mode decomposition.	Europe PMC full text (PMC12676564)	https://europepmc.org/article/PMC/PMC12676564	"[Dataset] This study used scalp EEG recordings from a publicly available dataset (OpenNeuro, dataset ID: ds006036, version 1.0.4; DOI: 10.18112/openneuro.ds006036.v1.0.4 (https://openneuro.org/datasets/ds006036/versions/1.0.4) , which was updated in April 2025.
+
+[Data availability statement] This data can be found here: https://openneuro.org/datasets/ds006036/versions/1.0.5 (https://openneuro.org/datasets/ds006036/versions/1.0.5) ."	"[Materials and methods] This section provides a detailed description of the dataset, feature construction process, and classification framework adopted in this study.
+
+[Materials and methods] We then present the CNN model architecture used for classification, along with the baseline algorithms against which our approach was evaluated.
+
+[Materials and methods] Finally, we detail the validation methodology, emphasizing the use of subject-wise partitions to ensure a fair and reliable assessment of classification performance.
+
+[Classification] In this section, the proposed 3D-CNN model architecture is described, the algorithms used for performance comparison are presented, and the validation method and performance metrics are analyzed.
+
+[Model architecture] Spectrogram–CNN approaches on long windows primarily learn static spectral–power patterns from a single time–frequency image ().
+
+[Model architecture] Since whole-epoch DMD is computationally prohibitive, we compute DMD on short segments and stack the resulting maps; a 3D CNN then acts jointly across the two spatial axes and the segment axis.
+
+[Model architecture] The input to the three-dimensional (3D) CNN model consists of 12 sequential 50 × 50 grayscale image with dimensions, 50 × 50 × 12 × 1 (height × width × depth × channel), where the height represents resized brain channels (originally 19), the width represents resized DMD modes between frequency 4–40 Hz, the depth corresponds to the temporal sequence of 12 frames, and the channel corresponds to a single grayscale channel.
+
+[Model architecture] The proposed 3D CNN model architecture begins with a 3D image input layer that incorporates z-score normalization.
+
+[Model architecture] The initial 3D convolutional layer uses 16 filters, each of size 3 × 3 × 3.
+
+[Model architecture] The model proceeds with two consequent blocks with 3D convolutional layer, increasing the number of filters to 32 and 64, respectively, while maintaining the 3 × 3 × 3 kernel size.
+
+[Model architecture] Following the three convolutional layers, a dropout rate of 0.25 is used to ensure robust feature extraction and avoid overfitting.
+
+[Model architecture] Finally, the network concludes with a binary classification via Softmax activation on 2 logits.
+
+[Model architecture] This activation function is suitable for multiclass classification as it converts the logits into probabilities, with each unit corresponding to one of the two target classes.
+
+[Model architecture] The final 3D-CNN configuration was determined after a series of targeted ablation studies that varied architectural and training choices (e.g., depth/width, kernel sizes, activation functions, normalization, dropout, learning rate, and batch size).
+
+[Model architecture] The overall architecture of the proposed 3D CNN model is illustrated in ."	classification 16; cnn 14; convolutional 3; test set 2; cross-validation 1; training set 1; held out 1; classified 1; machine learning 1; deep learning 1; classifier 1	1	1	1	
+26	2022	ds000030	Linking cerebellar functional gradients to transdiagnostic behavioral dimensions of psychopathology.	Europe PMC full text (PMC9450332)	https://europepmc.org/article/PMC/PMC9450332	"[Participants] id=""p0040"">Data from the UCLA Consortium for Neuropsychiatric Phenomics (CNP) dataset () were downloaded from OpenNeuro ( https://openneuro.org/datasets/ds000030/versions/00001 (https://openneuro.org/datasets/ds000030/versions/00001) ).
+
+[Data and code availability] id=""p0110"">All data are freely provided by from the UCLA Consortium for Neuropsychiatric Phenomics (CNP) 34 available from OpenNeuro ( https://openneuro.org/datasets/ds000030/versions/00001 (https://openneuro.org/datasets/ds000030/versions/00001) ).
+
+[Data availability] id=""p0015"">All data are freely provided by from the UCLA Consortium for Neuropsychiatric Phenomics (CNP) available from OpenNeuro (https://openneuro.org/datasets/ds000030/versions/00001)."	"[Partial least squares analysis] id=""p0080"">To test the generalizability of each LV, we used a 10-fold cross-validation of the PLS analysis with 200 repetitions.
+
+[Partial least squares analysis] Importantly, the cross-validation approach can help to guard against overfitting that arises from high dimensional neurobiological data ().
+
+[Partial least squares analysis] Specifically, first, we assigned 90 % of the participants (within each primary diagnostic group) to the training set and the remaining 10 % of participants (within each primary diagnostic group) to the test set.
+
+[Partial least squares analysis] For each training set, PLS was used to estimate gradient and behavioral saliences (i.e., U train and V train ).
+
+[Partial least squares analysis] Next, the test data were projected onto the gradient and behavioral patterns derived from the training set.
+
+[Meta -analytic decoding of the function of significant gradient loadings using NeuroSynth] id=""p0100"">We used a large-scale database-informed meta -analytic approach as implemented in NeuroSynth () to decode the functional properties of significant gradient loadings in LV1-LV4.
+
+[Four robust LVs linking cerebellar gradients and behavior] Importantly, 10-fold cross-validation confirmed generalizability (i.e. robustness of results in new data) of the first four LVs, as indicated by significant correlation between cerebellar gradient and behavioral composite scores in the test folds (LV1, r = 0.21, p = 2.5x10 −3 ; LV2, r = 0.27, p = 2.1x10 −3 ; LV3, r = 0.22, p = 2.3x10 −3 ; LV4, r = 0.16, p = 2.5x10 −3 ).
+
+[Four robust LVs linking cerebellar gradients and behavior] id=""p0120"">Considering significant group differences in many behavioral measures (), we took diagnostic groups into account for the permutation procedure, bootstrapping procedure and cross-validation in the main text.
+
+[Interpreting the functional significance of each latent variable] As other brain-behavior association studies using multivariate analysis based on machine learning (), while it is not possible to provide a definitive characterization of the functional significance of each LV based on the analyses presented here, we here present only one possible line of interpretation."	cross-validation 4; training set 3; test set 1; decode 1; machine learning 1	1	1	1	
+27	2023	ds004081	Re-evaluating frontopolar and temporoparietal contributions to detection and discrimination confidence.	Europe PMC full text (PMC10113806)	https://europepmc.org/article/PMC/PMC10113806	"[Imaging results] Anonymized imaging data from all included subjects are available on OpenNeuro ( https://openneuro.org/datasets/ds004081/versions/1.0.0 (https://openneuro.org/datasets/ds004081/versions/1.0.0) ).
+
+[Data accessibility] All raw imaging data is freely available on OpenNeuro: https://openneuro.org/datasets/ds004081/versions/1.0.0 (https://openneuro.org/datasets/ds004081/versions/1.0.0) .
+
+[Data Availability Statement] All raw imaging data is freely available on OpenNeuro: https://openneuro.org/datasets/ds004081/versions/1.0.0 (10.1146/annurev-vision-111815-114630) ."	"[Behavioural results] In an unequal variance signal detection setting, metacognitive sensitivity is expected to be higher for classifying a stimulus as belonging to the high-variance compared with the low-variance stimulus class.
+
+[Multivariate analysis] To further investigate the relationships between spatial activation patterns across tasks, responses and confidence levels, we next turned to representational similarity analysis [].
+
+[Multivariate analysis] This is in line with results from our previous study [], where cross-classification analysis revealed no evidence for task-specificity in multivariate confidence representations (see full pre-registered analyses https://osf.io/y3ftk/ (https://osf.io/y3ftk/) , section ‘Task-specific and task-invariant confidence representation’).
+
+[Multivariate analysis provides weak evidence for distinct confidence encoding in an unequal variance setting] Using RSA, we compared multivariate activation patterns in our pre-specified ROIs against theory-driven representational similarity matrices ().
+
+[Task-specific activations] Outside these regions, whole-brain analysis ( p < 0.05, corrected for family-wise error at the cluster level) revealed that activations in bilateral premotor cortex were sensitive to task identity.
+
+[Task- and response-specific confidence modulations] Whole-brain analysis further revealed differences in a quadratic modulation of confidence across tasks in the insula ( p < 0.05, cluster-corrected).
+
+[Task- and response-specific confidence modulations] In our original study [], a cluster in the rTPJ showed a negative linear effect of confidence, which was significantly more negative in detection ‘no’ compared with ‘yes’ responses.
+
+[Task- and response-specific confidence modulations] A whole-brain analysis revealed a cluster in the left lingual gyrus (MNI coordinates [−30, −64, −8]) in which a linear modulation of confidence was stronger in ‘tilt’ compared with ‘vertical’ responses ( p < 0.05, cluster-corrected).
+
+[A similar linear modulation of confidence for detection ‘yes’ and ‘no’ responses in right temporoparietal junction] In our previous study, whole-brain analysis revealed a cluster in the right posterior TPJ in which a linear modulation of decision confidence was more negative for detection ‘no’ compared with ‘yes’ responses.
+
+[Regions of interest] In addition to an exploratory whole-brain analysis (corrected for multiple comparisons at the cluster level), our analysis focused on the following a priori regions of interest:
+
+[Regions of interest] Defined using the rSTS cluster from the contrast confidence Detection 2 − confidence Discrimnation 2 from Mazor et al . [] (peak voxel [60,−43,2], see mask attached to the protocol folder at ‘ROIs/rSTS.nii’).
+
+[Regions of interest] Defined using the pre-SMA cluster from the contrast confidence Detection 2 − confidence Discrimnation 2 from Mazor et al . [] (peak voxel [0,35,47], see mask attached to the protocol folder at ‘ROIs/preSMA.nii’).
+
+[Group-level inference] Correction for multiple comparisons was performed at the cluster level, using a significance threshold of p = 0.05 and a cluster defining threshold of p = 0.001.
+
+[Footnotes] Due to a mistake, our pre-registration document specified that trials will be classified based on the presented stimulus rather than the response.
+
+[Footnotes] This would mean that high confidence hits would be classified together with high-confidence misses, as in both cases the stimulus was a grating."	cluster 11; representational similarity 2; classified 2; classifying 1; classification 1; classify 1	1	1	1	
+28	2025	ds003826	Exploring the Correlation Between Sleep Chronotype and the Volumes of Subcortical Structures and Hippocampal Subfields in Young Healthy Population.	Europe PMC full text (PMC11940034)	https://europepmc.org/article/PMC/PMC11940034	"[2.1. Subject Selection and Scanning] In the current study, the data were sourced from the OpenNeuro database ( https://openneuro.org/datasets/ds003826/versions/3.0.0 (https://openneuro.org/datasets/ds003826/versions/3.0.0) , accessed on 20 November 2024) and they were collected in the course of two functional MRI (fMRI) projects (National Science Centre, Poland grants: Symfonia 2013/08/W/NZ3/00700 and Harmonia 2013/08/M/HS6/0004), with the dataset identifier ds003826 and version 3.0.0.
+
+[Acknowledgments] The author wishes to acknowledge the OpenNeuro database for its open accessibility, public availability, and absence of usage restrictions.
+
+[Institutional Review Board Statement] The dataset was collected during two functional MRI (fMRI) projects (National Science Centre, Poland grants: Symfonia 2013/08/W/NZ3/00700 and Harmonia 2013/08/M/HS6/0004), with the dataset identifier ds003826 and version 3.0.0."	"[2.2. Pre-Processing Methods] Then, the segmentation process was applied, which consists of the following steps: spatially adaptive non-local means denoising, rough inhomogeneity correction, affining registration to MNI space, fine SPM-based inhomogeneity correction, intensity normalization, non-local Intracranial Cavity Extraction (NICE), tissue classification, non-local hemisphere segmentation (NABS) and non-local subcortical structure segmentation, as depicted in .
+
+[3.5. Regression Models] In the analysis of tissue classification and macrostructures, gender was the only factor that was related to the volumes of gray matter (GM) (β = −0.63, p < 0.001), gray matter (GM) (β = −0.56, p < 0.001), cerebrospinal fluid (CSF) (β = −0.4, p < 0.001), the overall brain (GM + WM) (β = −0.62, p < 0.001), the intracranial cavity (IC) (β = −0.64, p < 0.001), cerebrum (β = −0.61, p < 0.001), cerebellum (β = −0.45, p < 0.001), and vermis (β = −0.48, p < 0.001)."	classification 2	1	1	1	
+29	2025	ds004884	Neural Predictors for the Generalization of Semantic and Phonological Treatment to Discourse Performance in Chronic Post-Stroke Aphasia.	Europe PMC full text (PMC12727049)	https://europepmc.org/article/PMC/PMC12727049	[CODE AND DATA AVAILABILITY STATEMENT] The neural data is available on OpenNeuro: https://openneuro.org/datasets/ds004884/versions/1.0.1 (https://openneuro.org/datasets/ds004884/versions/1.0.1) .	"[Discourse Production in Aphasia] In general, treatment interventions not targeted at discourse performance can extend to improvement in discourse measures (; ). found that participants who improved in picture naming had similar improvements in discourse production. found that there were increases in utterance length and in the proportion of grammatical sentences and verbs with correct argument structure in four participants after training on the production of syntactically complex sentences.
+
+[Neural Predictors for Aphasia Recovery and Treatment Generalization] Importantly, not just gray matter lesions, but also white matter lesions and structural disconnection are predictive of naming performance and aphasia classification (; )."	training on 1; classification 1	1	1	1	
+30	2026	ds004504	Electroencephalography-based Alzheimer's disease detection using multi-scale information retention transform: a subject-level comparison of machine learning classifiers.	Europe PMC full text (PMC13661320)	https://europepmc.org/article/PMC/nan	"[Materials] This study used the publicly available OpenNeuro ds004504 dataset (), which contains scalp EEG recordings from participants with AD, frontotemporal dementia, and healthy controls (HC).
+
+[Data acquisition and pre-processing] The EEG data were obtained from OpenNeuro ds004504, version 1.0.0 (OpenNeuro, Stanford Center for Reproducible Neuroscience, Stanford, California, United States) (dataset digital object identifier: 10.18112/openneuro.ds004504.v1.0.0 ) (), accessed in July 2026.
+
+[Discussion] A strength of this study is the use of the public OpenNeuro ds004504 dataset.
+
+[Acknowledgments] The authors acknowledge the use of the OpenNeuro ds004504 dataset provided by Miltiadous et al.
+
+[Data availability statement] The EEG dataset analyzed in this article is publicly available in OpenNeuro as ds004504, version 1.0.0 (dataset DOI: 10.18112/openneuro.ds004504.v1.0.0 (https://doi.org/10.18112/openneuro.ds004504.v1.0.0) ), under the dataset's stated public-use terms."	"[Methods] The analysis comprised four stages: loading the dataset-provided pre-processed derivatives, selecting channels and applying residual quality checks, extracting entropy features, and evaluating participant-level classification. summarizes this workflow.
+
+[Data acquisition and pre-processing] Every classifier and ablation used the same indices.
+
+[MSIRT-based classification framework] The evaluation framework comprises derivative-file handling, entropy-feature extraction, MSIRT fusion, classifier training, and subject-level aggregation.
+
+[MSIRT-based classification framework] RF, support vector machine (SVM), k -nearest neighbors (KNN), AdaBoost, and Decision Tree are evaluated as alternative downstream classifiers. shows the RF configuration used for the ablation and permutation analyses, while summarizes the multi-classifier workflow.
+
+[MSIRT-based classification framework] The Random Forest classifier used 200 estimators, no maximum-depth constraint, the Gini criterion, and random seed 42.
+
+[MSIRT-based classification framework] These values were fixed for the non-nested comparison and were not tuned on held-out participants.
+
+[Classifier configurations] To determine whether performance depended on the classifier family, MSIRT features were also evaluated using a radial basis function (RBF)-kernel SVM, KNN, AdaBoost, and a Decision Tree.
+
+[Classifier configurations] The SVM used C = 1.0, gamma=scale , and probability estimation.
+
+[Classifier configurations] SVM and KNN were preceded by standardization fitted exclusively on the training portion of each fold.
+
+[Classifier configurations] All stochastic classifiers used a random seed of 42, and no classifier was tuned on the held-out test subjects.
+
+[Experiments and results] This section reports an exploratory comparison of five fixed classifier families, followed by a component-wise RF ablation and a paired participant-level comparison between revised MSIRT and direct concatenation.
+
+[Experiments and results] The dataset was then evaluated using subject-level 5-fold GroupKFold cross-validation as described in the Validation Strategy section.
+
+[Comparison of machine learning classifiers] To assess classifier dependence, RF, SVM, KNN, AdaBoost, and Decision Tree were compared using the same 2-s MSIRT features, the same five subject-level GroupKFold splits, and the same subject-level aggregation procedure.
+
+[Comparison of machine learning classifiers] RF was subsequently held fixed for the component ablation and paired permutation analysis to isolate changes in feature representation while keeping the classifier constant.
+
+[Comparison of machine learning classifiers] and present the exploratory classifier comparison."	classifier 12; svm 7; held-out 6; training set 5; random forest 3; classification 2; classifiers 2; cross-validation 2; support vector 1	1	1	1	
+31	2018	ds000224	Three Distinct Sets of Connector Hubs Integrate Human Brain Function.	No open full text: abstract only. Open the link and read the methods.	https://europepmc.org/article/PMC/PMC6886580	(해당 문장 없음)	(해당 문장 없음)		1	0	0	
+32	2025	ds004504	A novel approach integrating topological deep learning from EEG Data in Alzheimer's disease.	Europe PMC full text (PMC12618875)	https://europepmc.org/article/PMC/PMC12618875	"[Introduction] To validate our approach, we utilized an OpenNeuro dataset , demonstrating that TDL not only improves classification accuracy but also enhances biomedical interpretability.
+
+[Data] id=""Par9"">The EEG dataset used in this study was obtained from the OpenNeuro repository and originally provided by researchers led by .
+
+[Data] While the precise sampling frequency and preprocessing steps (e.g., artifact removal or band-pass filtering) are not explicitly documented in the OpenNeuro entry, the dataset structure is compatible with standard preprocessing pipelines for clinical and research applications.
+
+[Ethics declarations] id=""Par10"">This study used fully anonymized, publicly available data from the OpenNeuro repository (dataset accession number ds004504 ).
+
+[Data availability] The datasets analysed during the current study are publicly available in the OpenNeuro repository, under accession number ds004504 , version 1.0.2, at https://openneuro.org/datasets/ds004504/versions/1.0.2 (https://openneuro.org/datasets/ds004504/versions/1.0.2) .
+
+[Data Availability Statement] The datasets analysed during the current study are publicly available in the OpenNeuro repository, under accession number ds004504 , version 1.0.2, at https://openneuro.org/datasets/ds004504/versions/1.0.2 (https://openneuro.org/datasets/ds004504/versions/1.0.2) ."	"[Data] Each participant’s demographic information, including age and gender, is included in the metadata, along with diagnostic labels and disease stage classifications (early, moderate, or advanced), though no further sub-grouping based on cognitive impairment level was applied.
+
+[Methods] id=""Par11"">This section provides a detailed overview of the methodologies used for EEG data analysis, including preprocessing, artifact removal using ICA, and feature extraction through PSD and persistence images.
+
+[Methods] Additionally, TDL models are applied to evaluate the extracted features across various test datasets and validation settings, highlighting their significance in the interpretation and classification of EEG data.
+
+[Data preprocessing] id=""Par14"">A key component of preprocessing was the removal of artifacts using ICA , a powerful statistical method for separating multivariate signals into statistically independent sources.
+
+[Data preprocessing] ICA is especially effective for disentangling EEG signals into components representing distinct neural and non-neural activity, such as eye blinks, muscle movements, and line noise – .
+
+[Data preprocessing] While ICA is effective in removing common artifacts, it assumes statistical independence of sources and may require manual inspection, which introduces limitations for scalability and full automation.
+
+[Data preprocessing] ICA assumes that arises from a linear combination of statistically independent sources:
+
+[Data preprocessing] The goal of ICA is to compute an unmixing matrix such that:
+
+[Data preprocessing] id=""Par16"">In practice, once ICA was applied to EEG data, the resulting components were visually and quantitatively inspected.
+
+[Data preprocessing] This process significantly improved the quality of the EEG signals, as illustrated in Fig. , which shows raw and ICA-cleaned EEG data from a patient with Alzheimer’s disease.
+
+[Data preprocessing] These spectral alterations, particularly the characteristic increase in delta/theta and decrease in alpha/beta power, are consistent with cognitive decline in AD and provide frequency-specific features that complement topological descriptors in classification.
+
+[Data preprocessing] These features formed the foundation for training machine learning models designed to differentiate between clinical conditions.
+
+[Data preprocessing] Overall, thorough EEG preprocessing-encompassing ICA-based artifact removal and PSD-driven feature extraction-was critical to obtaining high-quality, interpretable signals that enabled reliable classification and effective topological data analysis.
+
+[Evaluation of classification] id=""Par52"">Evaluating classification models requires measuring the accuracy of label assignments for the test data.
+
+[Evaluation of classification] This involves determining the frequency of correct and incorrect classifications, categorized as follows:"	classification 20; ica 10; machine learning 9; classifiers 5; deep learning 5; svm 5; classify 4; classifying 4; classifications 3; neural network 3; classifier 2; cross-validation 2	1	1	1	
+33	2024	ds004635	Microstate Analysis of Continuous Infant EEG: Tutorial and Reliability.	Europe PMC full text (PMC11199263)	https://europepmc.org/article/PMC/PMC11199263	"[Introduction] We also shared our EEG data in the Brain Imaging Data Structure (BIDS; Pernet et al. ) format on OpenNeuro (Markiewicz et al. ).
+
+[Tutorial and Data Availability] Our tutorial includes (1) instructions for data preprocessing, including MATLAB scripts, (2) instructions for performing all stages of microstate analysis, including information about data preparation (e.g., formatting the EEG data, creating a compatible channel locations file) and source localization (e.g., template MRI files), (3) raw and preprocessed data files that are openly shared in BIDS format on OpenNeuro (OpenNeuro Accession Number: ds004635; https://openneuro.org/datasets/ds004635 (https://openneuro.org/datasets/ds004635) ), and (4) outputs of all statistical analyses performed to assess the reliability of microstates as described below.
+
+[Discussion] And to facilitate open science practices, EEG data were shared in BIDS format on OpenNeuro.
+
+[Data Availability] The data that support the findings of this study are openly available on OpenNeuro (OpenNeuro Accession Number: ds004635; https://openneuro.org/datasets/ds004635 (https://openneuro.org/datasets/ds004635) ) and GitHub ( https://github.com/gaffreylab/EEG-Microstate-Analysis-Tutorial (https://github.com/gaffreylab/EEG-Microstate-Analysis-Tutorial) ).
+
+[Data Availability Statement] The data that support the findings of this study are openly available on OpenNeuro (OpenNeuro Accession Number: ds004635; https://openneuro.org/datasets/ds004635 (10.1006/cbmr.1996.0014) ) and GitHub ( https://github.com/gaffreylab/EEG-Microstate-Analysis-Tutorial (https://github.com/gaffreylab/EEG-Microstate-Analysis-Tutorial) )."	"[EEG data Acquisition, Preprocessing, and Quality Checks] Then, a copy of the data was created, cleaned using Artifact Subspace Reconstruction (ASR; Mullen et al. ; i.e., artifacted periods were removed using a burst criterion of 20 as recommended by Chang et al. ), and submitted to extended infomax independent component analysis (ICA; Lee et al. ) with principal component analysis dimensionality reduction (i.e., 50 components).
+
+[EEG data Acquisition, Preprocessing, and Quality Checks] The resulting ICA fields and flags were subsequently copied over to the full-length data before ASR was performed, and flagged ICA components were removed.
+
+[EEG data Acquisition, Preprocessing, and Quality Checks] Application of the ICA matrix to the full-length data and subsequent removal of independent components allowed for the preservation of data that would have otherwise been removed by ASR or other artifact removal methods.
+
+[Tutorial and Data Availability] id=""Par17"">In this tutorial, microstate analysis was performed in three stages: individual-level clustering, group-level clustering, and backfitting.
+
+[Stage 1: Individual-Level Clustering] Fifty epochs, each composed of a random subsample of the extracted topographies and representing 99.9% of the participant’s data, were submitted to a polarity-invariant modified k -means cluster analysis (Pascual-Marqui et al. ), which was set to repeat 50 times and identify 1–12 clusters of topographies for each epoch (see Supplementary Materials S5 for number of subsamples, which varied, for each data duration).
+
+[Stage 1: Individual-Level Clustering] The resampling approach is thought to improve the reliability of k -means clustering and has been used in recent work (Bagdasarov et al. , ; Férat et al. ).
+
+[Stage 2: Group-Level Clustering] One-hundred epochs, each composed of a random subsample of these topographies and representing 99.9% of the group’s 50* k *48 topographies were submitted to a polarity-invariant modified k -means cluster analysis, which was set to repeat 100 times and identify 1–15 clusters of topographies for each epoch.
+
+[Stage 2: Group-Level Clustering] These topographies were combined and submitted to a final k -means cluster analysis with the same parameters, and the meta-criterion was used as guidance from which we selected the optimal number of clusters based on resting-state topographies observed in prior work (see below); now, the group-level microstates.
+
+[Stage 4: Source Localization] id=""Par22"">After backfitting, microstates were organized by cluster into separate files for each participant, and source localization was performed for each cluster separately."	cluster 5; ica 4; clustering 3; independent component analysis 1; dimensionality reduction 1	1	0	1	
+34	2022	ds003950	Neural correlates of local parallelism during naturalistic vision.	Europe PMC full text (PMC8782314)	https://europepmc.org/article/PMC/PMC8782314	(해당 문장 없음)	"[Experiment 1] To this end, we attempted to decode scene categories from patterns of brain activity elicited while observers viewed line drawings containing only the most or only the least parallel contours, as well as intact drawings containing all contours.
+
+[fMRI data analysis] We then used a multivariate decoding analysis with the goal of predicting scene categories from the activity patterns of voxels elicited by participants viewing the line drawings [, ].
+
+[fMRI data analysis] For each ROI, we trained a linear support vector machine (SVM) classifier on the voxel patterns of all experimental runs, except for one run, and then used the trained classifier to predict the scene categories seen during the left-out run.
+
+[fMRI data analysis] This procedure was repeated so that each run was left out once (leave-one-run-out cross validation), resulting in predicted category labels for all runs.
+
+[fMRI data analysis] We set the cutoff for the proportion of voxels to include in the MVPA analysis to the value that gave the highest classification accuracy by the SVM classifier.
+
+[fMRI data analysis] Voxel selection was performed in a nested cross validation, using only the training data of each cross validation fold.
+
+[fMRI data analysis] The SVMs were trained in Matlab using LIBSVM within the CoSMo MVPA toolbox [].
+
+[fMRI data analysis] Separate classifiers were trained for each image condition and tested on data from the same condition.
+
+[fMRI data analysis] We tested for differences in decoding accuracy between conditions using paired t-tests at the group level, separately for each ROI.
+
+[fMRI data analysis] The decoding accuracy for each subject and ROI is available at: https://osf.io/2g79d/ (https://osf.io/2g79d/) .
+
+[Multivariate analysis] We were able to decode scene categories significantly above chance for all three conditions in all ROIs ().
+
+[Multivariate analysis] For each ROI, we conducted a paired t-test of decoding accuracy for the symmetric versus the asymmetric condition.
+
+[Univariate analysis] Notice that, even though least parallel scenes recruit more activity than the most parallel scenes, this difference is not category-specific, since there was no significant difference in decoding accuracy between the conditions in these brain regions.
+
+[Univariate analysis] There were no significant differences (when correcting for multiple comparisons using FDR) in univariate activity in PPA, OPA, and RSC (all FDR adjusted p > 0.06, even though PPA exhibited significantly higher accuracy of decoding scene categories from the most parallel than the least parallel half-drawings.
+
+[fMRI analysis] Clusters of voxels were excluded if fewer than 60% of the participants had significant activations within the cluster."	decoding 6; classifier 3; cross validation 3; decode 2; svm 2; mvpa 2; cluster 2; trained a 1; support vector 1; classification 1; classifiers 1	1	1	1	
+35	2021	ds000210, ds000258	Sailing in rough waters: Examining volatility of fMRI noise.	Europe PMC full text (PMC7992030)	https://europepmc.org/article/PMC/PMC7992030	"[Introduction] All fMRI data is from participant sub-17,821 from dataset ds000258 available at https://openneuro.org/datasets/ds000258 (https://openneuro.org/datasets/ds000258) .
+
+[FMRI data acquisition] Multi-echo resting state data from two different datasets, ds000258 ( https://openneuro.org/datasets/ds000258/versions/1.0.0 (https://openneuro.org/datasets/ds000258/versions/1.0.0) ) and ds000210 ( https://openneuro.org/datasets/ds000210/versions/00002 (https://openneuro.org/datasets/ds000210/versions/00002) ), were used to examine whether patterns identified in the phantom data could be seen in vivo.
+
+[Agreement between the correlation governed by the Hurst parameter H and ARFIMA autocorrelation] id=""p0205""> ρ = Spearman correlation coefficient; ds000258 and ds000210 refer to the two Openneuro. datasets used."	"[Neural network training and test] id=""p0140"">We took a nested cross-validation approach whereby the simulated sample paths were first divided into training and test datasets with 30% holdout.
+
+[Evaluation of CNN H and η parameter estimation] id=""p0145"">The performance of the trained CNN was assessed by calculating the RMSE between the predicted θ ^ n = θ ^ i = 1 n and true θ n = { θ } i =1 n parameters, where θ ^ = H ^ η ^ and θ = ( H , η ).
+
+[Evaluation of CNN H and η parameter estimation] Therefore, performance of the CNN was additionally evaluated by examining agreement between the estimated H parameters and the memory in the fMRI noise log-volatility series.
+
+[Evaluation of CNN H and η parameter estimation] Agreement between the CNN H parameter estimates and memory was evaluated by conducting a Spearman correlation test.
+
+[Evaluation of CNN H and η parameter estimation] Although the relationship between smoothness of log-volatility processes and long memory is a complicated one [,, , ], this correlation will give us an indication of the performance of the CNN in estimating H .
+
+[Estimating roughness of realised volatility] id=""p0120"">We examined the roughness of fMRI noise volatility by adopting a neural network calibration method established in [].
+
+[Neural network architecture] id=""p0125"">To estimate the roughness and volatility of volatility of the fMRI noise volatility series we used a one-dimensional feed-forward convolutional neural network (CNN) [].
+
+[Neural network architecture] A further introduction to neural networks is given in ; very simply one can think of a neural network as a composition of affine and non-linear functions that approximates a mapping of inputs to outputs.
+
+[Neural network architecture] id=""p0130"">The CNN consisted of three kernel layers with kernel size 20.
+
+[Neural network architecture] The first convolutional layer had 32 kernels followed by a dropout layer with dropout rate of 0.25, the second had 64 kernels followed by a dropout layer with dropout rate of 0.25, the third had 128 kernels followed by a dropout layer with dropout rate of 0.4, and the fourth dense layer had 128 units followed by a dropout layer with dropout rate of 0.3.
+
+[Spatial pattern in estimated Hurst parameters] This voxel also represents the centre of the cluster near the top of the phantom in A.
+
+[Artificial neural networks] An artificial neural network is a biologically inspired system of interconnected processing units, where each processing unit is called a layer.
+
+[Artificial neural networks] The processing unit or units between the input layer and output layer are referred to as hidden layers; typically artificial neural networks have more than one hidden layer.
+
+[Artificial neural networks] id=""p0275"">Convolutional neural networks (CNNs) are a class of artificial neural networks, where the hidden layers can be grouped into different classes according to their purpose; one such class of hidden layer is the eponymous convolutional layer.
+
+[Artificial neural networks] Below we describe the classes of hidden layers used in our CNN."	cnn 12; neural network 8; convolutional 8; cross-validation 1; cluster 1; deep learning 1; classification 1	1	1	1	
+36	2022	ds000108	ENIGMA HALFpipe: Interactive, reproducible, and efficient analysis for resting-state and task-based fMRI data.	Europe PMC full text (PMC9120555)	https://europepmc.org/article/PMC/PMC9120555	[Ecosystem] In addition, before inclusion in the source tree, changes will be reviewed and then undergo automated testing, which includes unit tests and also running an entire analysis for one subject of the OpenNeuro dataset ds000108 (Wager, Davidson, Hughes, Lindquist, & Ochsner, ).	"[Preprocessing] ICA‐AROMA is an algorithm based on independent component analysis.
+
+[Preprocessing] It classifies components into those that contain signal and those that are noise (Pruim et al., ).
+
+[Preprocessing] To accomplish this, ICA‐AROMA relies on reference templates defined in MNI152NLin6Asym space, which is different from the standard space template MNI152NLin2009cAsym that is used by fMRIPrep .
+
+[Preprocessing] To allow ICA‐AROMA to run, it is thus necessary to provide the preprocessed image not just in the default template space, but also in the one required by ICA‐AROMA .
+
+[Preprocessing] By default, fMRIPrep will estimate a second normalization to this other template, apply it to the fMRI image in native space, and run ICA‐AROMA on the resulting image (Ciric et al., ).
+
+[Preprocessing] Finally, Independent component analysis‐based automatic removal Of motion artifacts ( ICA‐AROMA) is run on the resulting fMRI image in MNI152NLin6Asym space using fMRIPrep 's ica_aroma_wf workflow, which also includes spatial smoothing fixed to a 6 mm FWHM smoothing kernel.
+
+[Preprocessing] The resulting classifications are kept for step 4.
+
+[Preprocessing] If selected, the previously estimated ICA‐AROMA noise components are removed from the smoothed and grand‐mean‐scaled fMRI data.
+
+[Preprocessing] ICA‐AROMA implements this step using the FSL command fsl_regfilt , which calculates an ordinary least squares regression for each voxel, where the design matrix includes both the signal and the noise components as regressors.
+
+[Workflow engine] For the second and third pipelines, we used the same settings but disabled ICA‐AROMA .
+
+[Confound time series removal] For example, when the user chooses to perform ICA‐AROMA denoising, then the same denoising will be applied to the time fMRIPrep confound time series, and the same applies when using a temporal filter.
+
+[Quality assessment] Efforts to automate this process, either through predefined thresholds of image quality features (Alfaro‐Almagro et al., ) or machine learning (Esteban et al., ) are not yet ready to replace the eyes of a trained researcher checking the data.
+
+[Running on a high‐performance cluster] Deploying Nipype to perform computations on multiple nodes, such as on a high‐performance cluster (HPC) is particularly challenging.
+
+[Running on a high‐performance cluster] By default, Nipype submits a separate job to the cluster queue for each processing command (graph node) regardless of the amount of time required to execute the command.
+
+[Running on a high‐performance cluster] The smallest granularity available is one subgraph per subject that is invoked automatically with the command line flag—use‐cluster."	ica 13; cluster 4; independent component analysis 2; classified 2; classifies 1; classifications 1; machine learning 1; classification 1	1	1	1	
+37	2022	ds004078	A synchronized multimodal neuroimaging dataset for studying brain language processing.	Europe PMC full text (PMC9525723)	https://europepmc.org/article/PMC/PMC9525723	"[Data Records] id=""Par25"">The data collection using the BIDS data representation is available on the OpenNeuro platform at https://openneuro.org/datasets/ds004078 (https://openneuro.org/datasets/ds004078) database .
+
+[Author contributions] H.Z. helped collect the fMRI and MEG data, performed the technical validation of the fMRI data, calculated some of the textual annotations, and prepared the OpenNeuro archive.
+
+[Code availability] The scripts for preprocessing the MRI and MEG data as well as those used in the technical validation section are available at https://openneuro.org/datasets/ds004078 (https://openneuro.org/datasets/ds004078) .
+
+[Data Availability Statement] The scripts for preprocessing the MRI and MEG data as well as those used in the technical validation section are available at https://openneuro.org/datasets/ds004078 (10.1152/physrev.00006.2011) ."	"[MRI] This is performed on a local server cluster with native installation version scripts on Centos 7.8 operating system including 20 computing nodes (17 CPU nodes and 3 GPU nodes).
+
+[MEG] The independent component analysis (ICA) method was applied to remove ocular artifacts using MNE software at http://www.martinos.org/mne/ (http://www.martinos.org/mne/) .
+
+[MEG] Specifically, as shown in Fig. , the ICA components with the highest correlation to the EOG (blinks, ICA003), EKG (heart beats, ICA017) and saccade (eye movement, ICA020) signals were selected and rejected.
+
+[Annotations] id=""Par20""> Speech-to-text alignment (Fig. ) The character and word boundaries in the audio were identified and aligned to the transcripts using a pretrained GMM-HMM model in the Kaldi tools, where the model was trained with AISHELL-2 data and open-source scripts at https://github.com/kaldi-asr/kaldi/tree/master/egs/aishell2/s5 (https://github.com/kaldi-asr/kaldi/tree/master/egs/aishell2/s5) .
+
+[Neural encoding] Then, we trained voxel-wise ridge regression models for each participant to predict brain activity based on the stimulus representations."	ica 2; cluster 1; independent component analysis 1; trained with 1; ridge regression 1	1	0	1	
+38	2026	ds005873	CMEpiNet: Complex-Valued Multimodal Epilepsy Detection Network Model.	Europe PMC full text (PMC13364173)	https://europepmc.org/article/PMC/PMC13364173	[Data Availability Statement] The data presented in this study are openly available in OpenNeuro at https://doi.org/10.18112/openneuro.ds005873.v1.1.0 , reference number ds005873.	"[3.1. Model Architecture] The model consists of a Complex-valued Multimodal Feature Extractor (CMFE), a Dual-Level Semantic Alignment Fusion module (DLSAF), and a 3D convolutional neural network with a spatial attention mechanism (3DCSA).
+
+[3.1. Model Architecture] For each modality, CMFE builds an isomorphic dual-branch complex-valued convolutional network.
+
+[3.1. Model Architecture] (3) 3DCSA classification module.
+
+[3.1. Model Architecture] A 3D convolutional neural network with an embedded spatial attention mechanism is used to deeply process the 3D fused feature blocks in the shared latent space.
+
+[3.1. Model Architecture] A spatial attention mechanism is then introduced to adaptively learn importance weights for each spatial location in the 3D convolutional feature maps, i.e., different time segments, latent feature channels, and modality combinations.
+
+[3.1. Model Architecture] Finally, the weighted high-dimensional features are flattened and fed into a fully connected layer and a Softmax classifier to output the class probabilities of different epilepsy states.
+
+[3.2. Data Preprocessing] The model is trained on the training subset, which includes subjects sub-001 to sub-096.
+
+[3.3. Complex-Valued Multimodal Feature Extractor (CMFE)] For each modality, CMFE includes two parallel complex-valued convolutional pathways.
+
+[3.3. Complex-Valued Multimodal Feature Extractor (CMFE)] As shown in the middle of the upper part of , the analytic signal x a [ n ] is then fed into a 1D complex-valued convolutional network.
+
+[3.3. Complex-Valued Multimodal Feature Extractor (CMFE)] With this parameterization, EEG, ECG, and EMG can be modeled using a unified convolutional kernel form.
+
+[3.3. Complex-Valued Multimodal Feature Extractor (CMFE)] In this way, each modality obtains a unified representation that encodes both time-domain local response characteristics (amplitude–phase) and time–frequency structural variation information, providing a stable input for subsequent multimodal feature fusion and classification.
+
+[3.4. Feature Fusion: DLSAF] This feature block serves as the input to the subsequent 3D convolution/attention classification module.
+
+[3.5. Classifier (3DCSA)] This 3D block encodes multimodal epilepsy-semantic information along the time, feature, and modality dimensions and serves as the input to the subsequent classifier.
+
+[3.5. Classifier (3DCSA)] To fully exploit the joint structure of F across these three dimensions, we design a multimodal feature classifier based on a 3D convolutional neural network with a spatial attention mechanism, termed 3D Convolution with Spatial Attention (3DCSA), as illustrated in .
+
+[3.5. Classifier (3DCSA)] Specifically, F is treated as a 3D feature volume of size T × d z × n , and it is further expanded to a single-channel tensor along the channel dimension: (44) X ∈ R T × d z × n × 1 , which is used as the input to the 3D convolutional network."	convolutional 16; classification 11; classifier 10; neural network 8; svm 8; test set 8; machine-learning 4; deep-learning 4; supervised 4; classifiers 2; machine learning 2; cnn 2	0	1	1	
+39	2025	ds004504, ds006036	NeuroFusionNet: a hybrid EEG feature fusion framework for accurate and explainable Alzheimer's Disease detection.	Europe PMC full text (PMC12706009)	https://europepmc.org/article/PMC/PMC12706009	"[Introduction] id=""Par8"">While the primary evaluation of NeuroFusionNet was conducted on the OpenNeuro eyes-closed dataset (ds004504), reliable clinical translation demands testing under varied demographic conditions.
+
+[Introduction] Hence, two additional datasets were including the OpenNeuro ds006036 (eyes-open) for assessing condition robustness, and the OSF EEG dataset have been used for external validation.
+
+[Key contributions and novelty] id=""Par14"">Comprehensive robustness validation: Demonstrates condition and site generalization via ds004504, ds006036, and OSF datasets.
+
+[Data acquisition and preparation] id=""Par20"">To ensure comprehensive evaluation and generalization, we utilized three publicly available EEG datasets representing distinct recording conditions and demographic distributions: the OpenNeuro ds004504 (eyes-closed), OpenNeuro ds006036 (eyes-open), and the OSF EEG dataset for external validation.
+
+[OpenNeuro ds004504 (eyes-closed):] id=""Par21"">This primary dataset contains EEG recordings from 88 subjects (AD: 36, FTD: 23, CN: 29) publicly available at https://openneuro.org/datasets/ds004504/versions/1.0.8 (https://openneuro.org/datasets/ds004504/versions/1.0.8) .
+
+[Classification network and optimization strategy] Each configuration was evaluated under five-fold cross-validation on the OpenNeuro training set to measure validation accuracy and model stability."	"[OSF EEG dataset (external validation):] This dataset differs in demographics and instrumentation, offering an ideal test set for assessing cross-site transferability and model robustness.
+
+[OSF EEG dataset (external validation):] All signals were preprocessing using notch filtering, ICA-based artifact removal, and z-score normalization.
+
+[OSF EEG dataset (external validation):] To avoid overfitting, SMOTE was applied strictly within training folds during cross-validation; validation and test folds remained unchanged.
+
+[OSF EEG dataset (external validation):] This approach aligns with best practices in biomedical machine learning by maintaining independent evaluation and unbiased model assessment.
+
+[Preprocessing] id=""Par24"">EEG signals are susceptible to non-neural artifacts such as ocular blinks, muscle activity, and electrode drifts, which can distort frequency-domain characteristics relevant for dementia classification.
+
+[Preprocessing] To guarantee reproducibility and minimize observer bias, the NeuroFusionNet pipeline employs a fully standardized and semi-automated denoising strategy comprising three sequential stages: (1) 1–45 Hz band-pass filtering to suppress DC drift and high-frequency interference, (2) Artifact Subspace Reconstruction (ASR) for transient artifact attenuation, and (3) Independent Component Analysis (ICA) using the Infomax algorithm to isolate and remove ocular and myogenic components.
+
+[Preprocessing] ICA components with kurtosis> 5, skewness > 2, or variance exceeding ± 3 SD from the mean were automatically flagged as non-neural.
+
+[Preprocessing] To further enhance reproducibility, the Multiple Artifact Rejection Algorithm (MARA) was employed to validate and refine component classification.
+
+[Preprocessing] id=""Par25"">Across all datasets, SNR increased by roughly 21 % while RAP decreased by 36–38 %, confirming that ICA–MARA effectively suppresses artifacts without distorting neural oscillations.
+
+[Preprocessing] EEG recordings were further processed through the following steps, each contributing to the final denoised and normalized input used for feature extraction and classification.
+
+[Feature extraction] This dual-stream design captures complementary information domain-specific descriptors from handcrafted analysis and nonlinear temporal abstractions from deep learning.
+
+[Automated feature extraction (1D-CNN):] id=""Par31"">We propose a lightweight 1D Convolutional Neural Network (1D-CNN) for automated detection of features from multichannel EEG signals.
+
+[Automated feature extraction (1D-CNN):] It consists of three convolutional layers followed by max pooling and a global average pooling layer for dimensionality reduction.
+
+[Automated feature extraction (1D-CNN):] Each convolutional block includes batch normalization and ReLU activation function: 12 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\begin{aligned} h^{(l)} = \text {ReLU}\big (\text {BN}(W^{(l)} * h^{(l-1)} + \textbf{b}^{(l)})\big ), \end{aligned}$$\end{document} where \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$h^{(l)}$$\end{document} is the \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$l^\text {th}$$\end{document} feature map, \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$W^{(l)}$$\end{document} and \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\textbf{b}^{(l)}$$\end{document} are learnable parameters, and \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\text {BN}$$\end{document} denotes batch normalization.
+
+[Automated feature extraction (1D-CNN):] The 1D-CNN architecture utilizes the temporal nature of EEG data, avoiding the computational burden of 2D convolutions while preserving interpretability."	cnn 14; cross-validation 5; classification 5; convolutional 5; ica 4; neural network 2; svm 1; xgboost 1; test set 1; machine learning 1; independent component analysis 1; deep learning 1	1	1	1	
+40	2022	ds003871	Intrinsic functional connectivity in the default mode network predicts mnemonic discrimination: A connectome-based modeling approach.	Europe PMC full text (PMC11578074)	https://europepmc.org/article/PMC/PMC11578074	"[fMRI Data Acquisition and Preprocessing.] These structural and resting-state fMRI data are available on OpenNeuro: https://openneuro.org/datasets/ds003871/versions/1.0.2 (https://openneuro.org/datasets/ds003871/versions/1.0.2) .
+
+[ACKNOWLEDGEMENTS] id=""P48"">The data that support the findings of this study are openly available in the Open Science Frame-work at https://osf.io/f6vg8/ (https://osf.io/f6vg8/) and OpenNeuro at https://doi.org/10.18112/openneuro.ds003871.v1.0.2 (10.18112/openneuro.ds003871.v1.0.2) ."	"[Statistical Approach for Generating Connectivity Matrices.] CPM constructs a connectome that is significantly associated with a behavioral measure via a leave-one-subject-out cross-validation approach (e.g., ).
+
+[Statistical Approach for Generating Connectivity Matrices.] id=""P28"">Note that our approach to constructing the ROI-ROI matrix used to establish a predictive model of mnemonic discrimination ability did not account for age group differences in intrinsic functional connectivity in the model.
+
+[Mnemonic Similarity Task.] Participants pressed a key to classify repeated objects as “old” (v), similar lures as “similar” (b), and novel foils as “new” (n).
+
+[Perceptual Discrimination Task.] Participants were instructed to classify relationships within pairs.
+
+[Perceptual Discrimination Task.] Participants pressed a key to classify pairs as comprising the “same” objects (v), “similar” objects (b), or “different” objects (n), for repeated objects, similar lures, and novel objects, respectively.
+
+[DMN Connectivity and Mnemonic Discrimination.] Supporting our hypothesis, the positive prediction model was significant, r (60) = .39, p < .01 (see ), and 209 out of 903 possible connections (23%) significantly predicted mnemonic discrimination.
+
+[DMN Connectivity and Mnemonic Discrimination.] Because leave-one-subject-out connectome estimations are not independent, a permutation test was performed to assess the likelihood that the positive prediction model emerged by chance.
+
+[DMN Connectivity and Mnemonic Discrimination.] There was a significant difference between the null and positive prediction models, p < .01, indicating that the positive prediction model was unlikely to have emerged by chance.
+
+[DMN Connectivity and Mnemonic Discrimination.] The negative prediction model, which was not significant, r (60) = − .23, p = .08, included 22 out of 903 possible significant connections (2%) and is not considered further.
+
+[DMN Connectivity and Mnemonic Discrimination.] id=""P31"">The connections among regions in the positive prediction model, hereafter referred to as the Mnemonic Discrimination Connectome (MDC), are displayed in (glass brain format) and (grid format)."	prediction model 6; classify 3; cross-validation 1; predictive model 1	1	1	1	
+41	2026	ds004856	Evaluating the 8-Year Association Between Cognition and Beta Amyloid in the Dallas Lifespan Brain Study Cohort.	Europe PMC full text (PMC13578913)	https://europepmc.org/article/PMC/PMC13578913	"[Data Availability Statement] The data that support the findings of this study are from the Dallas Lifespan Brain Study repository, which is openly available in OpenNeuro at https://openneuro.org/datasets/ds004856/versions/1.0.0 (https://openneuro.org/datasets/ds004856/versions/1.0.0) .
+
+[Data Availability Statement] The data that support the findings of this study are from the Dallas Lifespan Brain Study repository, which is openly available in OpenNeuro at https://openneuro.org/datasets/ds004856/versions/1.0.0 (10.1007/s40520-018-1087-6) ."	[Group Comparison of Aβ Deposition] After cluster correction, the Aβ + group showed significantly more Αβ deposition in all eight ROIs used to compute the Global SUVr metric (see Figure and Table ).	cluster 1	1	0	1	
+42	2025	ds000221	Sequence structure in children's speech reveals non-linear development of relations between word categories.	Europe PMC full text (PMC12847997)	https://europepmc.org/article/PMC/PMC12847997	"[Behavioral data] id=""Par13"">We assessed how well the embeddings predict children’s performance in semantic discrimination and sound discrimination using behavioral responses (accuracy and reaction times) from a publicly available longitudinal dataset, Language Processing in Children [OpenNeuro ds003604 ].
+
+[Ethics and data use] id=""Par15"">This study analyzes publicly available, fully de-identified datasets (CHILDES; OpenNeuro DS000221 (https://www.ncbi.nlm.nih.gov/nuccore/DS000221) ).
+
+[Demographic information] id=""Par16"">For the OpenNeuro dataset ( DS000221 (https://www.ncbi.nlm.nih.gov/nuccore/DS000221) ), age and sex information were provided by the original investigators.
+
+[Word embeddings predict behavioral responses in word similarity and sound discrimination task] id=""Par50"">We evaluated how well cohort-trained CBOW embeddings captured variation in children’s behavioral responses in the longitudinal OpenNeuro dataset DS000221 (https://www.ncbi.nlm.nih.gov/nuccore/DS000221) , which includes semantic relatedness and sound discrimination trials collected from the same participants at 5, 7, and 9 years of age."	"[t-SNE analyses] This nonlinear dimensionality reduction algorithm maps high-dimensional data points into a lower-dimensional space (in this case, a two-dimensional map). tSNE is an embedding technique that maps data points that are close together (similar) in the higher-dimensional space so that they stay close together in the low-dimensional map.
+
+[Between-category discrimination precedes within-category discrimination] We compared category level distances across cohorts using Euclidean and Mahalanobis measures to assess whether models trained on the different age groups transcripts diverge systematically in their relational structure.
+
+[Between-category discrimination precedes within-category discrimination] This pattern of results indicates that changes in the relations between word categories have different effects on the contrasts within the cluster in the open and closed categories, depending on the grammatical function of the words (Fig. c).
+
+[The development of category differences is U-shaped] id=""Par45"">Across child cohorts, the distance between noun clusters and other clusters increased, whereas in the model trained on adult data, this distance decreases (see Supplementary Fig. ).
+
+[The development of category differences is U-shaped] At the same time, the average distance between individual noun items becomes smaller, indicating that the within-cluster contrast in children’s speech increases.
+
+[The development of category differences is U-shaped] Conversely, this within-cluster discrimination decreases in the models trained on adult speech, resulting in a U-shaped development of the semantic distance between and within noun clusters.
+
+[Qualitative differences in cluster geometry are correlated with the perplexity of individual categories] Two-dimensional t-SNE maps showed differences in cluster density, distances between clusters, and distances between clusters and the centroid.
+
+[Qualitative differences in cluster geometry are correlated with the perplexity of individual categories] id=""Par49"">In this context, coherence indicates that the low-dimensional model captures the relevant features of the representation space and identifies the empirical clustering relations, despite differences between the models (the residual sum of squares, which lies between 0.553–0.732, represents the misfit between the shapes, showing greater shape dispersion between children’s and adults’ matrices).
+
+[Word embeddings predict behavioral responses in word similarity and sound discrimination task] Model fit was compared using Akaike’s Information Criterion (AIC), fREML, log-likelihood, and cross-validated log-loss.
+
+[Word embeddings predict behavioral responses in word similarity and sound discrimination task] However, in 10-fold cross-validation, the 5PLUS model achieved the lowest log-loss (0.358), with all embedding-informed models outperforming the baseline (0.375).
+
+[Word embeddings predict behavioral responses in word similarity and sound discrimination task] While AIC and fREML indicated slightly better in-sample fits for the toddler (TO) model, a minimal difference in cross-validated log-loss suggested that the 5PLUS models may offer better generalization to the behavioral responses of a specific cohort of children in this task setting."	cluster 4; trained on 3; cross-validated 2; dimensionality reduction 1; clustering 1; cross-validation 1	1	1	1	
+43	2024	ds004636	Cognitive tasks, anatomical MRI, and functional MRI data evaluating the construct of self-regulation.	Europe PMC full text (PMC11271451)	https://europepmc.org/article/PMC/PMC11271451	"[Data Records] id=""Par52"">This data descriptor provides a description of this neuroimaging dataset, which is openly shared on OpenNeuro under accession number ds004636.
+
+[Data Records] Processed behavioral data are included in the OpenNeuro repository for each task as events.tsv files.
+
+[Derivatives] BIDS derivatives are included as a directory on OpenNeuro ds004636.
+
+[Behavioral data] Raw data were cleaned and processed to create event files using python script named process_data.py, which takes raw_behavioral_files from OSF repo as input and produces cleaned_behavioral_files in OSF repo and event_files in OpenNeuro dataset .
+
+[Behavioral data] Detailed sidecar files for each task’s event file can be found in the BIDS dataset along with the neuroimaging data on OpenNeuro following BIDS specifications.
+
+[Behavioral data] We chose to separate out the code (in Zenodo) and behavioral data (in OSF) from the neuroimaging data (in OpenNeuro) to make each modality easier to navigate in a more tailored repository."	(해당 문장 없음)		1	0	1	
+44	2025	ds000243, ds001747, ds001796, ds002345, ds002382, ds003481, ds003643, ds004073, ds004285, ds004765, ds005613	NEBULA101: an open dataset for the study of language aptitude in behaviour, brain structure and function.	Europe PMC full text (PMC11704325)	https://europepmc.org/article/PMC/PMC11704325	"[The open science of language aptitude] id=""Par14"">Mindful that the panorama of shared neuroimaging data is vast and that datasets might be scattered around repositories of the commercial and institutional type, focusing on either a specific population (clinical, paediatric) or modality , we searched for openly available data similar to ours (MRI and behavioural data from healthy adult participants focusing on language) on OpenNeuro , one of the most recent, easy to access and growing neuroimaging databases.
+
+[The open science of language aptitude] At the time of writing, a search on http://openneuro.org (https://openneuro.org/search/modality/mri?query=%7B%22modality_selected%22%3A%22MRI%22%2C%22subjectCountRange%22%3A%5B50%2Cnull%5D%2C%22keywords%22%3A%5B%22language%22%5D%7D) for BIDS-valid MRI raw/derivative datasets with more than 50 healthy adults, including the keyword ‘language’ and accompanied by a published or pre-registered data descriptor, yields the following entries (Table ), with two of the datasets (ds004215, ds000243) being listed but having no relationship with language (and thus not being included in the below table).
+
+[Data Records] id=""Par37"">The dataset is published on OpenNeuro under a Creative Commons CC0 1.0 (Universal Public Domain Dedication) license with accession number ds005613 at 10.18112/openneuro.ds005613.v1.0.1 ."	"[Data collection] Session 1 was unsupervised, and required participants to fill out online questionnaires.
+
+[Data collection] Session 2 involved online behavioural data collection, and was supervised by an experimenter.
+
+[Session 2: online behavioural testing] id=""Par29"">During session 2, supervised behavioural data collection was conducted via Zoom©.
+
+[Session 2: online behavioural testing] Researchers supervised the session, intervening only if technical issues arose.
+
+[Session 3: in-person behavioural testing] id=""Par32"">An experimenter closely supervised the session through a connected screen, mouse, and keyboard while facing the participant, intervening only when necessary due to task requirements or technical issues."	supervised 4; unsupervised 1	1	1	1	
+45	2026	ds001928	Spatial and temporal connectivity of brain resting-state fMRI during music-induced analgesia in fibromyalgia patients.	Europe PMC full text (PMC13183803)	https://europepmc.org/article/PMC/PMC13183803	"[Data source] Participant data, including resting-state functional MRI (RS-fMRI) and anatomical T1-weighted images, were obtained from the publicly available OpenNeuro dataset (accession number: ds001928).
+
+[Funding Statement] https://openneuro.org/datasets/ds001928/versions/1.1.0 (https://openneuro.org/datasets/ds001928/versions/1.1.0)"	"[Statistical analysis] Multiple comparison correction was completed using Threshold-Free Cluster Enhancement (TFCE) with 5,000 permutations () for all four measures.
+
+[Statistical analysis] A significance threshold of TFCE p < 0.05 and cluster size >100 was applied."	cluster 2	1	0	1	
+46	2019	ds001576	Refresh my memory: Episodic memory reinstatements intrude on working memory maintenance.	Europe PMC full text (PMC6420448)	https://europepmc.org/article/PMC/PMC6420448	[Data and code availability] The fMRI data that support the findings of this study are publicly available on OpenNeuro ( https://openneuro.org/datasets/ds001576/versions/1.0.0 (https://openneuro.org/datasets/ds001576/versions/1.0.0) ).	"[Present study: Three experiments measuring how episodic memory reinstatements can inject contextual associates into working memory, even in the absence of distraction] In Experiment , we repeat the task from Experiment with fMRI, and use multivariate pattern analysis (MVPA) to generate a trial-by-trial neural measure of how likely it was that participants were recalling a specific past context.
+
+[Experiment 1 results] While all three kinds of words should be present in episodic memory, we predicted that previous-target errors, reflecting recency, and same-context errors, reflecting the bias toward clustered recall of items sharing encoding context, should be overrepresented relative to other errors.
+
+[Experiment 3] To directly test this, in Experiment , we had participants perform the same distraction-free DNMS task from Experiment while being scanned using functional magnetic resonance imaging (fMRI), which allowed us to use multivariate pattern analysis (MVPA) to measure the content of memory reinstatement on each trial.
+
+[Multivariate pattern analysis] These labeled time series were used to train an L2-regularized multinomial logistic regression classifier (Polyn, Natu, Cohen, & Norman, ) to predict the four class labels (left face/right face/left scene/right scene).
+
+[Multivariate pattern analysis] In our classifier, the probabilities that each class is present do not sum to 1 because we do not assume the categories are mutually exclusive (e.g., we do not assume that the presence of left face evidence necessarily indicates right face absence; Lewis-Peacock & Norman, ).
+
+[Multivariate pattern analysis] To establish the sensitivity of our classifier to the four categories of interest, we performed a leave-one-out cross-validation.
+
+[Multivariate pattern analysis] Then, we trained the classifier on three of the runs, and tested its performance on the fourth, repeating this procedure once using each run as the holdout set.
+
+[Multivariate pattern analysis] The resulting average performance was significantly above chance (chance = 25.00%, mean classifier accuracy = 66.99%, SD = 18.30%), t (35) = 14.1419, p < .001, one-sample t test compared to chance).
+
+[Multivariate pattern analysis] The trained classifier was then applied to each volume of activity during these three periods of each trial of the DNMS task.
+
+[Multivariate pattern analysis] The classifier provided a readout of the probability that the BOLD signal during that volume corresponded to a left-face, right-face, left-scene, or right-scene image; we will refer to this as “left/right face/scene evidence”.
+
+[FMRI results] id=""Par62"">We trained an fMRI pattern classifier to discriminate between the four encoding contexts.
+
+[FMRI results] Our classifier did not assume that subjects could only think about one context at a time (e.g., the classifier could find simultaneous evidence for faces on the left and right; Lewis-Peacock & Norman, ).
+
+[Data and code availability] The Princeton MVPA toolbox ( https://github.com/PrincetonUniversity/princeton-mvpa-toolbox (https://github.com/PrincetonUniversity/princeton-mvpa-toolbox) ) was used to perform MVPA analyses.
+
+[Region-of-interest definition] We created a bilateral mask combining these three regions that was used for all pattern classifier analyses."	classifier 11; mvpa 6; multivariate pattern 2; clustered 1; logistic regression 1; cross-validation 1; trained the 1	1	1	1	
+47	2026	ds005713	Along-tract white-matter microstructural differences in primary trigeminal neuralgia: a diffusion MRI tractometry study.	Europe PMC full text (PMC13721714)	https://europepmc.org/article/PMC/PMC13721714	"[Study design and participants] id=""Par10"">This cross-sectional study was based on the publicly available imaging dataset OpenNeuro ds005713 [, ].
+
+[Data availability] The dataset supporting the conclusions of this article is available in the OpenNeuro repository, https://doi.org/10.18112/openneuro.ds005713.v1.0.1."	[Statistical analysis] id="Par27">Along-tract inference used Freedman–Lane residual permutation with two-sided threshold-free cluster enhancement (TFCE) based on the absolute t statistic.	cluster 1	1	0	1	
+48	2025	ds000221	Resting-state BOLD temporal variability of the default mode network predicts spontaneous mind wandering, which is negatively associated with mindfulness skills.	Europe PMC full text (PMC11794827)	https://europepmc.org/article/PMC/PMC11794827	"[Participants] From the Max Planck Institute sample (MPI-S) dataset (OpenNeuro database, accession number ds000221; ), which includes behavioral, physiological and neuroimaging data from healthy people (), we selected participants according to the availability of the Five Facet Mindfulness Questionnaire (), the spontaneous and deliberate mind wandering questionnaire (), their age range (20–45 years old, m = 27.1, SD = 5.08), right handedness, and negative drug test (when indicated).
+
+[Data availability statement] This data can be found at: https://openneuro.org/datasets/ds000221/versions/00002 (https://openneuro.org/datasets/ds000221/versions/00002) , OpenNeuro accession number ds000221."	"[Functional analysis] After checking the data with quality assurance plots, independent component analysis (ICA) was applied to voxel-to-voxel analysis and group-ICA to extract the resting-state networks.
+
+[Functional analysis] ICA allows the extraction of patterns for naturally grouping functional connections of brain regions based on individual features of the participants rather than on a priori seeds or predefined masks (; ).
+
+[Functional analysis] This analysis based on Calhoun’s group-level ICA () included: variance normalization preconditioning (BOLD timeseries of each voxel are z-scored and PCA is applied, to ensure that components are not disproportionately influenced by signal amplitudes in certain regions or in some subjects), subject concatenation of BOLD signal data along a temporal dimension, group-level dimensionality reduction, fastICA for estimating independent spatial components, and group-ICA GICA1 back-projection for estimating individual subject-level spatial map (; ).
+
+[Functional analysis] The ICA identified 20 networks (default settings; see ).
+
+[Functional analysis] Using the function ICA.Temporal.Components, the BOLD temporal variability (i.e., the fluctuation of the neural activity, measured as the standard deviation of the amplitude of the BOLD timeseries) of each network was extracted."	ica 7; independent component analysis 1; dimensionality reduction 1	1	0	1	
+49	2025	ds000221	Salience and default networks predict borderline personality traits and affective symptoms: a dynamic functional connectivity analysis.	Europe PMC full text (PMC12259645)	https://europepmc.org/article/PMC/PMC12259645	"[Participants] For this study, we used data from the Max Planck Institute sample (MPI-S) dataset (OpenNeuro database, accession number ds000221), which contains behavioral as well as structural and functional neuroimaging data from 321 German-speaking, healthy subjects ().
+
+[Ethics statement] The studies involving humans were approved by OpenNeuro database, accession number ds000221."	"[Resting-state analysis] See for IC 7 and IC 10 encompass a cluster of regions at cluster statistical significance level of p < (pFDR corrected) and at the voxel significant level p < (pFDR corrected).
+
+[Group-ICA] Connectivity analysis was conducted using the data-driven group-independent component approach (group-ICA) in CONN.
+
+[Group-ICA] The group-ICA process included several steps: first, variance normalization (pre-conditioning); followed by temporal concatenation of the BOLD signal; then, group-level dimensionality reduction; next, fast-ICA for spatial component estimation; and finally, back-projection for individual spatial estimation.
+
+[Group-ICA] To control the risk of Type I errors, a cluster-size-based false discovery rate (FDR) correction was applied, with significance set at p < 0.05 and a voxel threshold of p < 0.001 for each analysis.
+
+[The central execution network] This could either be an indication of true absence in subclinical BPT, but it could also reflect methodical short comings, like ICA resolution, lack of power or statistical thresholding."	ica 4; cluster 3; dimensionality reduction 1	1	0	1	
+50	2023	ds001810, ds002034, ds003458	EEG Phase Can Be Predicted with Similar Accuracy across Cognitive States after Accounting for Power and Signal-to-Noise Ratio.	Europe PMC full text (PMC10481640)	https://europepmc.org/article/PMC/PMC10481640	"[Introduction] The study used rest and task datasets obtained from two online repositories [OpenNeuro and Open Science Foundation (OSF)] and direct solicitation from researchers.
+
+[General criteria] We conducted a systematic search for datasets in the public databases of OpenNeuro and OSF in Spring of 2021 using the search term EEG."	"[Cognitive domain criteria] We classified each task as follows.
+
+[Educated temporal prediction algorithm] Although ETP originally learned the average interpeak interval from separately recorded resting-state data, we opted to use intertrial intervals to train the ETP algorithm for our task datasets because all but one task dataset did not have corresponding resting-state data.
+
+[Epoch extraction] We used pseudo-rest epochs as the training set to learn the average interpeak interval of an individual.
+
+[Epoch extraction] For each resting-state dataset, we split the data into half, with the first half designated as the training set and the second half designated as the testing set.
+
+[Synthesis] Importantly, however, this one dataset with data from both conditions of interest would make for an excellent add-on analysis, in which the reported effects with respect to training on ITI vs. training on rest could be compared within participants.
+
+[Author Response] Importantly, however, this one dataset with data from both conditions of interest would make for an excellent add-on analysis, in which the reported effects with respect to training on ITI vs. training on rest could be compared within participants.
+
+[Author Response] We have completed a additional analysis of the differential effects of training on resting-state versus inter-trial intervals for task-data prediction.
+
+[Author Response] We observed that training on ITIs led to the highest accuracy, potentially due to the higher similarity of ITIs with task data than rest.
+
+[Author Response] However, an exploratory analysis showed that training on these inter-trial intervals provided the highest accuracy when compared to training on pure resting-state conditions, possibly due to shifts in alpha peak frequency that occur during different cognitive states (Mierau et al., 2017).
+
+[Author Response] Shirinpour et al.‘s study only included resting-state recordings in training and prediction (Shirinpour et al., 2020), it is possible that training on the most similar cognitive state used for prediction would yield the highest accuracy, whether it is the resting-state or the task-state.”"	training on 9; training set 2; classified 1; train the 1	1	1	1	
+51	2026	ds007262	Benchmarking Multimodal Workload Classification: Effects of Modality, Validation Protocol, and Segmentation Contrast on an Open Graded-Arithmetic Dataset.	Europe PMC full text (PMC13405904)	https://europepmc.org/article/PMC/PMC13405904	"[1. Introduction] The present study addresses this problem using OpenNeuro ds007262, an open multimodal arithmetic workload dataset containing synchronised EEG, ECG, and pupillometry recordings collected across seven objective arithmetic difficulty bands plus baseline fixation [,,].
+
+[1. Introduction] The contribution of this paper is a reproducible benchmark for graded physiological workload classification on ds007262.
+
+[2.1. Data Source and Pipeline Overview] Original recordings are available on OpenNeuro (accession ds007262) [] as a Brain Imaging Data Structure (BIDS)-conformant [] dataset containing EEG, ECG, and pupillometry streams synchronised through Lab Streaming Layer (LSL) and the acquisition protocol used to time-align multimodal recording streams [], together with complementary marker streams used for event annotation.
+
+[2.2. Quality Checks] Twenty participants were originally enrolled for ds007262.
+
+[2.4. Segmentation] The baseline profile uses one fixed 6 s calculation window aligned to the arithmetic presentation period, matching the trial structure of ds007262.
+
+[5. Conclusions] This study presented a reproducible benchmark for graded physiological workload classification on the open ds007262 dataset []."	"[2. Materials and Methods] Second, segmented physiological data are vulnerable to overly optimistic evaluation when dependent observations from the same participant appear in both training and test sets.
+
+[2.1. Data Source and Pipeline Overview] The classification pipeline consumes these derivatives to build trial tables, apply quality control (QC), segment analysis windows, extract features, and construct machine learning datasets for benchmarking.
+
+[2.1. Data Source and Pipeline Overview] summarises the end-to-end flow from multimodal acquisition to workload classification.
+
+[2.1. Data Source and Pipeline Overview] After BIDS event parsing, the pipeline screens participants and trials using modality-specific quality metrics, segments trial-aligned analysis windows, extracts unimodal features, constructs unimodal and early-fusion feature matrices, and evaluates classifiers under multiple validation protocols.
+
+[2.1. Data Source and Pipeline Overview] The pipeline is designed as a benchmarking framework rather than a single fixed classifier.
+
+[2.3. Preprocessing] Independent component analysis (ICA) was not applied in the reported runs; this choice prioritises pipeline simplicity and reproducibility over per-recording artefact removal, and the impact of optionally enabling ICA is left as an explicit sensitivity analysis for future work.
+
+[3.2.1. Data Retention and Filtering] After modality-specific subject filtering and fused-table intersection, the machine learning tables contained 901 EEG rows, 901 ECG rows, 997 pupil rows, and 811 fused rows.
+
+[3.2.1. Data Retention and Filtering] The current machine learning tables expose 153 EEG features, 18 ECG features, 25 pupil features, and 196 fused features after excluding non-feature metadata columns.
+
+[Statistical Significance Procedures (Stage 7)] Stage 7 implements four procedures: a paired Wilcoxon signed-rank test of the per-cell best-model mean balanced accuracies for the 3 s vs. 6 s contrast, a 2000-sample nonparametric bootstrap of the per-cell mean balanced accuracy over outer-fold scores (percentile-method 95% CIs), a one-sided Wilcoxon signed-rank test of outer-fold balanced accuracies against the per-scenario chance level 1 / n classes , and a 10,000-iteration label-shuffle permutation test on the held-out predicted-label vectors reconstructed from the per-fold confusion matrices, with Bonferroni correction over the full 120-cell grid.
+
+[4.3. Model Family Comparisons] Classical models outperformed the tested neural architectures across most benchmark cells, and random forest alone accounted for half of all winning model slots.
+
+[2.4. Segmentation] Sliding-window approaches of this kind are common in EEG-based classification because they can improve temporal localisation of discriminative signal components and support more frequent decision updates.
+
+[2.6. Machine Learning] The benchmark evaluates three distinct generalisation targets rather than minor cross-validation variants.
+
+[2.6. Machine Learning] Within-participant evaluation trains and tests within one participant at a time using an internal stratified split and therefore estimates personalised decoding performance after participant-specific calibration.
+
+[2.6. Machine Learning] Group-holdout evaluation keeps participants separated between training and test sets and therefore provides the strictest estimate of transfer to unseen participants.
+
+[2.6. Machine Learning] Within-participant results quantify personalised decoding under participant-specific calibration."	random forest 12; classification 10; decoding 6; logistic regression 6; machine learning 5; support vector 5; transformer 5; cross-validation 4; classifiers 3; lstm 3; test set 2; ica 2	1	1	1	
+52	2025	ds004504	EEG classification for neurological disorders using frequency band deciles.	Europe PMC full text (PMC12749137)	https://europepmc.org/article/PMC/PMC12749137	"[Datasets description] id=""Par18"">The first dataset, AD OpenNeuro , comprises EEG recordings from 88 subjects in a resting state with closed eyes.
+
+[Experiment 1: neurodegenerative disorder classification] The AD OpenNeuro dataset was used for two separate binary classification tasks: one for AD and another for FTD, using the same control group (CN) for both tasks (AD versus CN and FTD versus CN).
+
+[Data availability] The datasets used in this study are publicly available in the following repositories: OpenNeuro: https://openneuro.org/datasets/ds004504/versions/1.0.7 (https://openneuro.org/datasets/ds004504/versions/1.0.7) PREDICT: http://predict.cs.unm.edu/downloads.php (http://predict.cs.unm.edu/downloads.php) Temple University Hospital EEG Corpus: https://isip.piconepress.com/projects/nedc/html/tuh_eeg/ (https://isip.piconepress.com/projects/nedc/html/tuh_eeg/)
+
+[Data Availability Statement] The datasets used in this study are publicly available in the following repositories: OpenNeuro: https://openneuro.org/datasets/ds004504/versions/1.0.7 (10.1186/s40779-025-00598-z) PREDICT: http://predict.cs.unm.edu/downloads.php (http://predict.cs.unm.edu/downloads.php) Temple University Hospital EEG Corpus: https://isip.piconepress.com/projects/nedc/html/tuh_eeg/ (https://isip.piconepress.com/projects/nedc/html/tuh_eeg/)"	"[Methods] id=""Par15"">This study proposes a methodology for EEG-based classification of neurological disorders, including AD, FTD, and PD, as well as seizure detection, using frequency band deciles.
+
+[Methods] Machine learning models, including K-Nearest Neighbors (KNN), Random Forest (RF), and LightGBM, were applied to classify the data.
+
+[Methods] The methodology was evaluated on various experiments, including neurological disorder classification, seizure detection, and robustness to reduced channel count, ensuring its applicability to both high-density and wearable EEG systems.
+
+[Datasets description] id=""Par17"">In this study, four different EEG datasets were utilized to explore the classification of neurological disorders and seizure detection.
+
+[Datasets description] The data were referenced to an average, with artifact correction performed through Independent Component Analysis (ICA).
+
+[Datasets description] This subset contains EEG recordings labeled with seizure events, offering annotated seizure and non-seizure segments, which are employed for classification tasks related to seizure detection.
+
+[Data preparation] For our analysis, we used the simplified annotation files, which reduce the complexity of the classification task by focusing solely on background (non-seizure) and seizure labels.
+
+[Data preparation] Preprocessing steps, including filtering, ICA-based artifact removal, and re-referencing, were uniformly applied to maintain consistency with the neurodegenerative disease EEG datasets.
+
+[Preprocessing] Following filtering, artifact removal was performed using ICA.
+
+[Feature extraction] id=""Par29"">To characterize EEG signals for both neurodegenerative disease classification and seizure detection, we employ a decile-based decomposition approach that captures fine-grained variations in the preprocessed voltage time series (see Fig. ).
+
+[Feature extraction] For AD and PD classification, we treat the entire EEG recording as a single window, focusing on overall distributional characteristics of brain activity.
+
+[Feature extraction] The different windowing in seizure and AD, FTD and PD reflects task-specific requirements: AD/FTD/PD classification relies on holistic, long-term patterns, whereas seizure detection requires modeling transient events.
+
+[Classification] id=""Par34"">The extracted frequency band decile features were used as input for machine learning models to classify EEG signals.
+
+[Classification] id=""Par35"">Three supervised learning models were evaluated: KNN, RF, and LightGBM.
+
+[Classification] KNN is a non-parametric classifier that assigns class labels based on the majority vote of the nearest neighbors in feature space."	classification 34; machine learning 4; classify 3; ica 3; classifiers 3; deep learning 2; random forest 2; supervised 2; classifier 2; cross-validation 2; autoencoder 1; independent component analysis 1	1	1	1	
+53	2026	ds006871	Assessing molecular, cellular and transcriptomic bases of laminar perfusion and cytoarchitecture coupling in the human cortex.	Europe PMC full text (PMC13572400)	https://europepmc.org/article/PMC/PMC13572400	"[Data availability] The MP2RAGE and ASL datasets generated in this study are publicly available in the OpenNeuro repository under accession ds006871 ( https://doi.org/10.18112/openneuro.ds006871.v1.0.0 (10.18112/openneuro.ds006871.v1.0.0) ).
+
+[Data Availability Statement] The MP2RAGE and ASL datasets generated in this study are publicly available in the OpenNeuro repository under accession ds006871 ( https://doi.org/10.18112/openneuro.ds006871.v1.0.0 (10.1146/annurev-neuro-110920-035434) )."	"[CCSI is selectively associated with oligodendrocyte and capillary organization] Here, we applied gene-category enrichment analysis (GCEA) to evaluate the spatial correspondence between our CBF-score and CCSI maps and the distribution of canonical cell types, and cross-validated the results using cell-class gene expression mapping (CGEM).
+
+[Cell-class gene expression mapping (CGEM)] id=""Par55"">When conducting cell category enrichment analysis, we also used the cell-class gene expression mapping (CGEM) method for cross-validation."	cross-validated 1; cross-validation 1	1	1	1	
+54	2025	ds003876, ds004100	Seizure onset zone (SoZ) identification from interictal intracranial electroencephalogram.	Europe PMC full text (PMC12624082)	https://europepmc.org/article/PMC/PMC12624082	"[Data availability] The datasets analyzed in the current study are publicly available in the OpenNEURO repository.
+
+[Data availability] The primary dataset can be accessed from https://openneuro.org/datasets/ds004100/versions/1.1.3 (https://openneuro.org/datasets/ds004100/versions/1.1.3) , and the secondary dataset used for validation can be accessed from https://openneuro.org/datasets/ds003876/versions/1.0.2 (https://openneuro.org/datasets/ds003876/versions/1.0.2) .
+
+[Data Availability Statement] The datasets analyzed in the current study are publicly available in the OpenNEURO repository.
+
+[Data Availability Statement] The primary dataset can be accessed from https://openneuro.org/datasets/ds004100/versions/1.1.3 (Malladi, R., Kalamangalam, G., Tandon, N. & Aazhang, B.
+
+[Data Availability Statement] Signal Process.10, 1267–1283 (2016).) , and the secondary dataset used for validation can be accessed from https://openneuro.org/datasets/ds003876/versions/1.0.2 (https://openneuro.org/datasets/ds003876/versions/1.0.2) ."	"[Data description and preprocessing] A subset of this dataset was used to analyze and develop classifier models.
+
+[Data description and preprocessing] Five-minute interictal recordings were utilized explicitly in this analysis for feature extraction and the development of classifier models.
+
+[Data description and preprocessing] This approach also ensures a consistent reference across all viable channels, which is advantageous for our feature-based classification approach that compares biomarkers across the entire sampled network.
+
+[SoZ biomarkers: feature extraction] The directed graphs generated using FD-CCM enable detailed network analysis through ten centrality measures: degree (indegree and outdegree), closeness (in-closeness and out-closeness), betweenness centrality, clustering coefficient, local efficiency, PageRank, and hubs and authorities.
+
+[Classifier] id=""Par19"">The classifier employed in this study is a PyTorch-based multi-layer perceptron (MLP) designed for binary classification tasks, focusing on SoZ identification.
+
+[Classifier] The final layer outputs probabilities for the two classes (SoZ and non-SoZ) used for binary classification.
+
+[Classifier] Training hyperparameters, such as learning rate ([0.0001, 0.001, 0.01, 0.1]), regularization strength (L2 penalty, [0.0001, 0.001]), and the maximum number of iterations (1000), are also optimized through a grid search to ensure that the classifier is well-suited for capturing the relevant patterns in the data.
+
+[Classifier] The classification of a neighbor as non-SoZ is treated as a neutral event; it is neither penalized nor does it factor into the sensitivity or false negative calculations, which are exclusively focused on detecting the ground truth SoZ itself.
+
+[Classifier] This step further refines the classifier’s focus and improves its interpretability in the context of SoZ localization, making it more applicable and reliable.
+
+[Classifier] id=""Par21"">The classifier’s performance is evaluated using a 10-fold group cross-validation (CV) scheme to ensure subject independence across folds.
+
+[Classifier] This ensures that no samples from the same subject appear in both the training and test sets during a single fold, preventing data leakage and overfitting to subject-specific patterns.
+
+[Classifier] Each fold uses 90% of the subjects for training and reserves the remaining 10% for testing, with all subjects included in the test set precisely once over the ten iterations.
+
+[Classifier] Once trained, the model is evaluated on the independent test fold, and key classification performance metrics are recorded.
+
+[Classifier] The cross-validation process provides a robust estimate of the model’s performance by averaging the metrics across all ten folds.
+
+[Classifier] The reported mean performance would lie within the limits of the classifier’s capability to generalize unseen subjects."	classification 8; classifier 7; cross-validation 4; clustering 3; test set 2; held-out 1; trained on 1; classifying 1	1	1	1	
+55	2026	ds004144	Graph theory-based machine learning for automated fibromyalgia diagnosis using fMRI during an emotional task.	Europe PMC full text (PMC13630208)	https://europepmc.org/article/PMC/PMC13630208	"[Ethics statement] The present study employed the UCLA Consortium for Neuropsychiatric Phenomics (CNP) dataset, which is publicly available from the OpenNeuro repository ( https://openneuro.org/datasets/ds004144/versions/1.0.2/file-display/README (https://openneuro.org/datasets/ds004144/versions/1.0.2/file-display/README) ).
+
+[Data Availability] Data were obtained from the UCLA Consortium for Neuropsychiatric Phenomics (CNP) and are hosted on the OpenNeuro repository under accession number ds004144.
+
+[Data Availability] The dataset can be accessed via the following DOI: doi:10.18112/openneuro.ds004144.v1.0.2.
+
+[Data Availability Statement] Data were obtained from the UCLA Consortium for Neuropsychiatric Phenomics (CNP) and are hosted on the OpenNeuro repository under accession number ds004144.
+
+[Data Availability Statement] The dataset can be accessed via the following DOI: doi:10.18112/openneuro.ds004144.v1.0.2."	"[Feature selection using genetic algorithm] Feature selection is crucial in machine learning due to the large number of features, many of which may not carry much information.
+
+[Feature selection using genetic algorithm] The elimination of redundant or irrelevant features is important to obtain a subset with minimal relevant features, thereby building models with reduced computational complexity, and improving classification accuracy.
+
+[Feature selection using genetic algorithm] In each fold, feature selection was restricted to the training set (9 folds), and the selected features were subsequently applied to the corresponding test set (1 fold).
+
+[Compare the performance of models] The chosen machine-learning model was fitted for training set in each 10-fold, and performances were evaluated on the test set.
+
+[Compare the performance of models] Sensitivity represents the proportion of true positive cases (FM) correctly identified by the classifier and is particularly important for minimizing false negatives in clinical screening, whereas specificity denotes the percentage of correct negative cases (HC) correctly diagnosed by the classifier.
+
+[Compare the performance of models] Finally, the area under the performance characteristic curve (AUC) was used as a criterion to measure the discrimination ability of a diagnostic test or prediction model.
+
+[Results of feature selection] In the present study, due to the large number of features (278) and also some demographic variables, a genetic algorithm was used to reduce computational complexity, improve classification accuracy, and select the most effective features.
+
+[Results of feature selection] The number of 50 subsets (chromosomes) was considered the initial population, and the fitness index was used to determine the value of each chromosome, which is the accuracy value obtained from the classification of the random forest algorithm.
+
+[Results of feature selection] Finally, 84 practical and vital features, were selected as input features for machine learning algorithms.
+
+[Results of feature selection] As expected, demographic variables including age, marital status, education level, occupation, and years of schooling were also incorporated as input features for the machine learning models.
+
+[Performance of the methods] Although the SVM (Poly) model achieved the highest accuracy, it was not considered the optimal model based on the predefined priority criteria.
+
+[Performance of the methods] According to these criteria, the SVM‑MK model demonstrated better overall diagnostic performance and was therefore selected as the optimal model for distinguishing FM from HC.
+
+[Performance of the methods] Following the SVM-MK model, the SVM with the polynomial kernel model performed best (ACC = 84%, SE = 72%, SP = 75%, F1 score = 76%, and AUC = 0.74%).
+
+[Performance of the methods] Also, the SVM (RBF), AdaBoost, RF, and GBM models ranked in order of performance, respectively.
+
+[Performance of the methods] The SVM model with RBF kernel achieved an acceptable accuracy of 0.76 and an AUC of 0.66."	svm 16; classification 9; machine learning 6; random forest 5; training set 4; classifier 3; test set 2; cross-validation 2; supervised 2; classifiers 2; predictive model 2; prediction model 2	1	1	1	
+56	2025	ds005713	Network control theory uncovers aberrant connectome controllability in trigeminal neuralgia.	Europe PMC full text (PMC12317636)	https://europepmc.org/article/PMC/PMC12317636	"[Participants] id=""Par40"">All 3D T1-weighted and DTI data with clinical information were obtained from the OpenNeuro database ( https://openneuro.org/datasets/ds005713/versions/1.0.1 (https://openneuro.org/datasets/ds005713/versions/1.0.1) ).
+
+[Participant Characteristics] id=""Par54"">A total of 109 TN patients and 48 HCs were initially recruited from the OpenNeuro database."	[Participants] Inclusion criteria for PTN patients were: (1) diagnosis of PTN based on International Classification of Headache Disorders, Third Edition []; and (2) age 18–80 years.	classification 1	1	1	1	
+57	2026	ds006947	"Dense Amygdala": Extensive Complex-valued Functional MRI of the Ventral and Medial Temporal Lobe during Passive Movie Watching in Three Individuals.	Europe PMC full text (PMC13179352)	https://europepmc.org/article/PMC/PMC13179352	"[Behavioral questionnaires] The questionnaires include the following information: Day of Visit (sleep hours, wakefulness), Video Ratings (subjective enjoyment and engagement) and Standard Questionnaires used in psychological assessment (BDI-2 , STAI-state , PANAS , PSS ) and are included in the OpenNeuro ds006947 repository as a BIDS-format phenotype file.
+
+[Functional data preprocessing] id=""Par35"">Preprocessing scripts are provided in the code folder of the OpenNeuro ds006947 repository .
+
+[Data Record] id=""Par37"">This dataset is made available under a Creative Commons Zero (CC0) license through the OpenNeuro data sharing platform as ds006947 .
+
+[Usage Notes] id=""Par54"">The phase channel images ( part-phasediff images in the OpenNeuro dataset) are dominated by respiration but may contain lower amplitude spatiotemporal signal arising from neurovascular or physiological sources and can be analyzed independently of the magnitude channel or as part of a full complex-valued signal model.
+
+[Data availability] This dataset is made available under a Creative Commons Zero (CC0) license through the OpenNeuro data sharing platform as ds006947 .
+
+[Data Availability Statement] This dataset is made available under a Creative Commons Zero (CC0) license through the OpenNeuro data sharing platform as ds006947 ."	"[Physiological denoising of fMRI data] id=""Par36"">MELODIC spatial ICA was performed following preprocessing.
+
+[Physiological denoising of fMRI data] An IC classification training set for ICA-FIX consisting of 60 ICAs was drawn randomly from all available movie watching series (30 long and 30 short runs).
+
+[Physiological denoising of fMRI data] Five raters manually classified 2 short and two long runs from the training set with no overlap of rated ICAs between raters for a total of 4552 manual IC classifications and a mean of 1517 ICs classified per participant.
+
+[Physiological denoising of fMRI data] All raters were trained and classification consistency measured post-training and prior to classification assignments used for ICA-FIX training.
+
+[Physiological denoising of fMRI data] For training validation, the remaining 81 ICAs (4441 ICs) were classified automatically using ICA-FIX trained on the manually classified ICAs.
+
+[Physiological denoising of fMRI data] Finally, all runs were automatically denoised using the trained ICA-FIX classifier.
+
+[Physiological denoising of fMRI data] We note that the ICA-FIX component classifier was trained on data from an earlier version of slabpreproc which used sequential resampling rather than the current single-step resampling from raw EPI to target output spacebut with all other imaging parameters, system specifications and the participant group held constant.
+
+[Physiological denoising of fMRI data] The impact of the difference in resampling strategy on FIX classification accuracy is detailed in the Supplementary Information.
+
+[Physiological denoising of fMRI data] Overall, the FIX classifier trained on an older pipeline but used on the release data had a high accuracy (~95%, “ground truth” manual classification), but was more conservative than the human rater when labeling components as noise.
+
+[Presence of stimulus-evoked BOLD responses] id=""Par38"">Preliminary characterization of task-evoked BOLD responses used temporally concatenated spatial Independent Component Analysis (tcsICA) of the complex-valued video-watching data for each participant over all sessions and runs.
+
+[Presence of stimulus-evoked BOLD responses] All 4D BOLD images without ICA-FIX physiological denoising were preprocessed for tcsICA as follows: 1.
+
+[Presence of stimulus-evoked BOLD responses] id=""Par39"">ICs were classified by inspection into neurovascular (Fig. ), cardiac and mixed cardiorespiratory (Fig. ) and other components including gross head motion, venous sinus and CSF-localized signal, imaging artifacts and unclassified noise sources.
+
+[Presence of stimulus-evoked BOLD responses] id=""Par40"">For the phase-channel of the functional runs, the tcsICA with 50 components of the temporally unwrapped phase revealed a dominant respiratory component in the 0.1 to 0.3 Hz band, with the remaining components classified from their temporal modes as arising primarily from head motion.
+
+[Inter-rater agreement and consistency for physiological denoising] id=""Par46"">Physiology denoising was performed using the ICA-FIX algorithm trained on manual classifications of a subset of ICA results for the BOLD EPI task series.
+
+[Inter-rater agreement and consistency for physiological denoising] Inter-rater agreement was assessed using Cohen’s Kappa for all rater pairs over all possible classifications and for the binary classification between neurovascular (keep) and non-neurovascular (discard) ICs (Fig. )."	ica 11; classification 6; classified 6; trained on 4; classifications 3; classifier 3; training set 2; independent component analysis 1	1	1	1	
+58	2023	ds004457	Electrical Stimulation of Temporal and Limbic Circuitry Produces Distinct Responses in Human Ventral Temporal Cortex.	No open full text: abstract only. Open the link and read the methods.	https://europepmc.org/article/PMC/PMC10278681	(해당 문장 없음)	"[Abstract] Using a novel unsupervised machine learning method, we uncovered 2-4 distinct response shapes, termed basis profile curves (BPCs), at each measurement electrode in the 11-500 ms after stimulation interval.
+
+[Abstract] Corticocortical evoked potentials of unique shape and high amplitude were elicited following stimulation of several regions and classified into a set of four consensus BPCs across subjects.
+
+[Abstract] By using a data-driven clustering algorithm, we identified anatomic regions with distinct input connectivity profiles to the ventral temporal cortex."	unsupervised 1; machine learning 1; classified 1; clustering 1	1	1	1	
+59	2026	ds001618	Brain neuromarkers predict self- and other-related mentalizing across adult, clinical, and developmental samples.	Europe PMC full text (PMC13396484)	https://europepmc.org/article/PMC/PMC13396484	"[Data availability] Contrast images from Study 4a can be accessed via OpenNeuro ( https://openneuro.org/datasets/ds001618/versions/1.0.1 (https://openneuro.org/datasets/ds001618/versions/1.0.1) ), and data from Study 6 are available through the NIHM Archive ( https://nda.nih.gov/edit_collection.html?id=2643 (https://nda.nih.gov/edit_collection.html?id=2643) ).
+
+[Data Availability Statement] Contrast images from Study 4a can be accessed via OpenNeuro ( https://openneuro.org/datasets/ds001618/versions/1.0.1 (10.1038/s41467-026-73945-w) ), and data from Study 6 are available through the NIHM Archive ( https://nda.nih.gov/edit_collection.html?id=2643 (https://nda.nih.gov/edit_collection.html?id=2643) )."	"[Cross-validated training results] To reduce the influence of non-mentalizing-related brain regions (e.g., visual cortex) and the risk of opportunistic classification based on features not related to mentalizing, we used an inclusive mask of brain regions related to social processing (see Fig. ).
+
+[Cross-validated training results] id=""Par11"">We used support vector machines (SVM) with default parameters (to avoid overfitting) and 10-fold cross-validation to train four distinct mentalizing signatures using the masked contrast images from the training dataset.
+
+[Cross-validated training results] id=""Par12"">All four signatures showed excellent cross-validated (out-of-sample) prediction accuracy (100% accuracy in two-alternative forced-choice tests, p < 0.001, Cohen’s d for the Self-RS = 3.18, the Other-RS = 2.45, the MS = 4.92; the SvO-RS = 2.45; AUC = 1.00 for all signatures).
+
+[Cross-validated training results] To identify which voxels contributed most reliably to the mentalizing signatures, we used bootstrapping (5000 samples) to obtain one p -value per voxel and displayed the thresholded weight maps using false discovery rate (FDR) correction at q < 0.05 and cluster extent k > 10 voxels.
+
+[Leave-one-site-out classifiers trained on all datasets] id=""Par25"">Finally, to ensure that the high accuracies were not an artifact of features unique to the training study (e.g., scanner, sample), we trained new classifiers that combined data across all five training and testing datasets using a leave-one-site-out (LOSiO) cross-validation approach.
+
+[Leave-one-site-out classifiers trained on all datasets] We used the same parameters to train SVM models corresponding to the four mentalizing signatures.
+
+[Leave-one-site-out classifiers trained on all datasets] id=""Par26"">Cross-validated prediction accuracies of all four classifiers were very good to excellent (see Fig. ): 83% averaged accuracy for the Self-RS LOSiO , 91% for the Other-RS LOSiO , 96% for MS LOSiO , and 90% for the SvO-RS LOSiO in 2AFC tests, p < 0.001 (averaged Cohen’s d for the Self-RS LOSiO = 1.10, for the Other-RS LOSiO = 1.36, for the MS LOSiO = 0.64, for the SvO-RS LOSiO = 1.19; averaged AUC for the Self-RS LOSiO = 0.90, for the Other-RS LOSiO = 0.95, for the MS LOSiO = 0.93, for the SvO-RS LOSiO = 0.93).
+
+[Leave-one-site-out classifiers trained on all datasets] Thus, these results show that the high prediction accuracies achieved by the mentalizing signatures were not inflated by task-specific idiosyncrasies but rather reflect consistent, robust multivariate patterns that are achieved using different combinations of the training dataset.
+
+[Leave-one-site-out classifiers trained on all datasets] id=""Par27"">Finally, we applied the LOSiO classifiers to the inference task (Study 6) to test how well they classify attributional versus factual and social versus nonsocial conditions (see Fig. ).
+
+[Leave-one-site-out classifiers trained on all datasets] In Study 6b, the Other-RS LOSiO separated attributional versus factual statements in the social condition with 84% accuracy ( p < 0.001, Cohen’s d = 1.32), whereas this classification was nonsignificant in the nonsocial condition (accuracy = 56%, p = 0.48).
+
+[Leave-one-site-out classifiers trained on all datasets] Together, this illustrates that, similar to the mentalizing signatures, the LOSiO classifiers are most sensitive to attributional processing in the social context, while also capturing nonsocial attributional processing to some degree.
+
+[Training dataset] id=""Par55"">As it is the standard practice in the development of brain signatures ,,, , we used statistical maps from first-level analysis (e.g., single-subject contrast images for each condition versus implicit baseline) as input for training and for testing the classifiers.
+
+[Cross-validated training] id=""Par59"">Using 10-fold cross-validation, we trained three support-vector-machine (SVM) classifiers in Study 1 that discriminate each condition from the other two conditions: the Self-RS was trained to separate the self-condition from the other- and control conditions, the Other-RS to separate the other-condition from the self- and control conditions, and the MS was trained to separate both mentalizing conditions (Self and Other) from the control condition.
+
+[Cross-validated training] The cross-validation folds were organized to ensure that the three contrast images from each participant were kept together within a single fold (nine folds with two participants and one fold with three participants).
+
+[Cross-validated training] To reduce the possibility that classifiers opportunistically used non-mentalizing related processes (e.g., visual information), we applied a mask in the training dataset that includes key social-cognition regions (see Fig. )."	classifiers 24; classification 9; svm 8; cross-validated 8; cross-validation 5; cluster 4; classifier 4; trained on 2; support vector 1; multivariate pattern 1; classify 1; decoding 1	1	1	1	
+60	2026	ds007508	Rapid changes in risk attitudes originate from Bayesian inference on parietal magnitude representations	Europe PMC full text (PMC13658247)	https://europepmc.org/article/PMC/PMC13658247	"[Data availability] The raw fMRI data generated in this study have been deposited on OpenNeuro under accession code ds007508 and are publicly available at https://openneuro.org/datasets/ds007508 (https://openneuro.org/datasets/ds007508) .
+
+[Data Availability Statement] The raw fMRI data generated in this study have been deposited on OpenNeuro under accession code ds007508 and are publicly available at https://openneuro.org/datasets/ds007508 (Stigler, G."	"[The Perception and Memory-based Choice Model (PMCM)] Furthermore, we can also use physiological indices of brain state (e.g., an fMRI activity decoding algorithm) to study how endogenous noise impacts choice behaviour.
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] id=""Par29"">After successfully fitting the nPRF model, we used a Bayesian inversion scheme to decode posterior estimates of presented numerosities from unseen fMRI data (leave-one-run-out cross-validation) .
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] id=""Par30"">Before linking neural uncertainty to behaviour, we first assessed the acuity of the decoder.
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] Importantly, the decoded neural uncertainty (s.d. of the decoded posterior) was significantly correlated with the error of the decoder (absolute difference between mean posterior and actual numerosity) with r = 0.332 (3T; t (29) = 9.8, p < 0.001; 95% CI [0.26, 0.40]) and r = 0.379 (7T; t (29) = 18.8, p < 0.001, 95% CI [0.34, 0.42]).
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] Since the uncertainty of the decoder relates directly to how well it can actually decode a given neural pattern, we can be confident that the variance in the decoded posteriors is meaningful and a useful proxy for the neural noisiness of the payoff magnitude representations that the decision-makers base their choices on ,, .
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] Specifically, participants who had a higher correlation between neurally decoded numerosities and the presented numerosities tended to have a less noisy representation of the first stimulus magnitude according to our behavioural PMCM (the correlation between decoding correlation and the dispersion of the likelihood of the first option, v 1 , r (28) = −0.500, p = 0.005, 95% CI [−0.73, −0.17] for 3T and r (28) = −0.406, p = 0.026 for 7T, 95% CI [−0.67, −0.05]).
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] id=""Par32"">After reconfirming with these replications both the robustness of our IPS-signal decoder and the relevance of these parietal regions for individual risk attitudes, we proceeded to test whether within each participant , trial-to-trial fluctuations in apparent risk attitudes are related to latent fluctuations in the neural code that represents the potential payoffs that are at stake.
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] Thus, the noisier the signal was according to our neural decoder, the more randomly (i.e., independent from the presented payoffs) participants chose between the options.
+
+[Decoded payoff representations in parietal cortex predict noisiness and bias in choice] Thus, the less precise the numerosity-tuned responses in IPS according to our decoder, the more participants reverted to their prior beliefs and the less risk-neutral they became in their risk attitudes.
+
+[fMRI analyses] Following earlier work ,, , we used an encoding/decoding-modelling approach, where we inverted an encoding model that describes how a voxel i responds to specific stimulus magnitude s f ( s ) → x i in a Bayesian framework, by extending the encoding model to a multivariate likelihood function p ( X ∣ s ) using a multivariate t-distribution: [ x 1 , . . , x n ] ~ f 1 . . n ( s ) + ϵ with ϵ ~ t ( 0 , Σ , d ) , where Σ is the residual covariance and d is the degrees-of-freedom of the t-distribution.
+
+[fMRI analyses] Using an explicit likelihood function allows us to decode from trial-to-trial what was the presented payoff magnitude, as well as the acuity of the neural response.
+
+[fMRI analyses] When the amplitude of the response across voxels is smaller and/or they are not consistent with the same numerosities, the posterior will be more dispersed, as the decoder is less certain about which stimulus was presented.
+
+[fMRI analyses] We postulate, as other have done before , , that the uncertainty of our decoding of the presented stimulus is related to the acuity of the neural representation of that stimulus.
+
+[fMRI analyses] id=""Par103"">The main fMRI analysis can roughly be split up in the following steps: (1) Fit a single-trial GLM to estimate trialwise measures of the response amplitude across voxels, (2) Fit a numerical receptive field model to the response, (3) Fit a multivariate noise model to the residuals of the nPRF model in a leave-one-run-out cross-validation scheme , (4) Obtain a posterior estimate of the payoffs magnitudes of unseen data using the noise model and an inverted nPRF model.
+
+[Decoding] id=""Par110"">After voxel selection, we used a leave-one-run-out cross validation scheme where the nPRF model was fitted to all runs but the test run, after which also a multivariate noise model was fitted to the residual signals."	decoding 12; decoder 7; cross-validation 6; decode 3; cross validation 1	1	1	1

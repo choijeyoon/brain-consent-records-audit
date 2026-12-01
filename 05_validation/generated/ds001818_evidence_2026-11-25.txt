@@ -1,0 +1,574 @@
+ds001818 snapshot 1.0.0, files retrieved from https://openneuro.org/crn/datasets/ds001818/snapshots/1.0.0/files/ on 2026-11-25 for the first author's inclusion decision
+
+== dataset_description.json
+{
+    "BIDSVersion": "1.0.1",
+    "Name": "CAT Faces MRI experiment"
+}
+== T1w.json
+{
+  "RepetitionTime": 2.53,
+  "EchoTime": 0.00288,
+  "FlipAngle": 7,
+  "Manufacturer": "SIEMENS",
+  "ManufacturersModelName": "Prisma",
+  "MagneticFieldStrength": 3
+  
+}
+
+== participants.tsv
+participant_id
+sub-001
+sub-002
+sub-003
+sub-004
+sub-005
+sub-006
+sub-007
+sub-008
+sub-009
+sub-010
+sub-011
+sub-012
+sub-013
+sub-014
+sub-015
+sub-016
+sub-017
+sub-018
+sub-019
+sub-020
+sub-021
+sub-022
+sub-023
+sub-024
+sub-025
+sub-026
+sub-027
+sub-028
+sub-029
+sub-030
+sub-031
+sub-032
+sub-033
+sub-034
+sub-035
+sub-036
+sub-037
+sub-038
+sub-039
+sub-040
+sub-041
+sub-042
+sub-043
+sub-044
+sub-045
+sub-046
+sub-047
+sub-048
+sub-049
+sub-050
+== sub-001:ses-01:func:sub-001_ses-01_task-localizer_run-01_events.tsv
+onset	duration	parametric_modulation	regressor	description
+16	16	1	1	faces
+48	16	1	1	faces
+96	16	1	1	faces
+112	16	1	1	faces
+208	16	1	1	faces
+224	16	1	1	faces
+272	16	1	1	faces
+304	16	1	1	faces
+32	16	1	2	objects
+64	16	1	2	objects
+128	16	1	2	objects
+144	16	1	2	objects
+176	16	1	2	objects
+192	16	1	2	objects
+256	16	1	2	objects
+288	16	1	2	objects
+
+== sub-001:ses-01:func:sub-001_ses-01_task-training_run-01_events.tsv
+onset	duration	parametric_modulation	regressor	description
+28.38	1	1	1	HV Go
+55.38	1	1	1	HV Go
+62.38	1	1	1	HV Go
+68.38	1	1	1	HV Go
+77.38	1	1	1	HV Go
+110.38	1	1	1	HV Go
+130.15	1	1	1	HV Go
+143.15	1	1	1	HV Go
+150.15	1	1	1	HV Go
+224.15	1	1	1	HV Go
+241.15	1	1	1	HV Go
+244.15	1	1	1	HV Go
+28.38	1	-0.083333	2	HV Go - by choice
+55.38	1	0.083333	2	HV Go - by choice
+62.38	1	0.083333	2	HV Go - by choice
+68.38	1	0.16667	2	HV Go - by choice
+77.38	1	-0.25	2	HV Go - by choice
+110.38	1	0	2	HV Go - by choice
+130.15	1	0.083333	2	HV Go - by choice
+143.15	1	-0.083333	2	HV Go - by choice
+150.15	1	0.16667	2	HV Go - by choice
+224.15	1	0	2	HV Go - by choice
+241.15	1	-0.25	2	HV Go - by choice
+244.15	1	0.083333	2	HV Go - by choice
+28.38	1	-0.011667	3	HV Go - by value
+55.38	1	-0.0016667	3	HV Go - by value
+62.38	1	0.018333	3	HV Go - by value
+68.38	1	-0.061667	3	HV Go - by value
+77.38	1	-0.0016667	3	HV Go - by value
+110.38	1	0.058333	3	HV Go - by value
+130.15	1	-0.0016667	3	HV Go - by value
+143.15	1	-0.011667	3	HV Go - by value
+150.15	1	-0.061667	3	HV Go - by value
+224.15	1	0.058333	3	HV Go - by value
+241.15	1	-0.0016667	3	HV Go - by value
+244.15	1	0.018333	3	HV Go - by value
+28.38	1	-0.09956	4	HV Go - by GSD
+55.38	1	-0.072555	4	HV Go - by GSD
+62.38	1	-0.065548	4	HV Go - by GSD
+68.38	1	-0.059554	4	HV Go - by GSD
+77.38	1	-0.050551	4	HV Go - by GSD
+110.38	1	-0.01756	4	HV Go - by GSD
+130.15	1	0.0022202	4	HV Go - by GSD
+143.15	1	0.015221	4	HV Go - by GSD
+150.15	1	0.022221	4	HV Go - by GSD
+224.15	1	0.096222	4	HV Go - by GSD
+241.15	1	0.11322	4	HV Go - by GSD
+244.15	1	0.11622	4	HV Go - by GSD
+2.38	1	1	5	LV Go
+15.381	1	1	5	LV Go
+24.379	1	1	5	LV Go
+39.38	1	1	5	LV Go
+47.38	1	1	5	LV Go
+120.38	1	1	5	LV Go
+139.15	1	1	5	LV Go
+145.15	1	1	5	LV Go
+152.16	1	1	5	LV Go
+221.15	1	1	5	LV Go
+226.15	1	1	5	LV Go
+230.15	1	1	5	LV Go
+2.38	1	0.027778	6	LV Go - by choice
+15.381	1	-0.13889	6	LV Go - by choice
+24.379	1	0.027778	6	LV Go - by choice
+39.38	1	0.027778	6	LV Go - by choice
+47.38	1	0.027778	6	LV Go - by choice
+120.38	1	0.027778	6	LV Go - by choice
+139.15	1	0.027778	6	LV Go - by choice
+145.15	1	0.027778	6	LV Go - by choice
+152.16	1	-0.13889	6	LV Go - by choice
+221.15	1	0.027778	6	LV Go - by choice
+226.15	1	0.027778	6	LV Go - by choice
+230.15	1	0.027778	6	LV Go - by choice
+2.38	1	-0.018333	7	LV Go - by value
+15.381	1	-0.0083333	7	LV Go - by value
+24.379	1	0.011667	7	LV Go - by value
+39.38	1	0.031667	7	LV Go - by value
+47.38	1	0.031667	7	LV Go - by value
+120.38	1	-0.048333	7	LV Go - by value
+139.15	1	-0.018333	7	LV Go - by value
+145.15	1	0.031667	7	LV Go - by value
+152.16	1	-0.0083333	7	LV Go - by value
+221.15	1	0.031667	7	LV Go - by value
+226.15	1	-0.048333	7	LV Go - by value
+230.15	1	0.011667	7	LV Go - by value
+2.38	1	0.031943	8	LV Go - by GSD
+15.381	1	0.031943	8	LV Go - by GSD
+24.379	1	0.031943	8	LV Go - by GSD
+39.38	1	0.048613	8	LV Go - by GSD
+47.38	1	0.048613	8	LV Go - by GSD
+120.38	1	-0.068057	8	LV Go - by GSD
+139.15	1	-0.051387	8	LV Go - by GSD
+145.15	1	-0.034727	8	LV Go - by GSD
+152.16	1	-0.018057	8	LV Go - by GSD
+221.15	1	-0.018057	8	LV Go - by GSD
+226.15	1	-0.0013867	8	LV Go - by GSD
+230.15	1	-0.0013867	8	LV Go - by GSD
+44.38	1	1	9	HV NoGo
+75.38	1	1	9	HV NoGo
+79.38	1	1	9	HV NoGo
+88.38	1	1	9	HV NoGo
+102.38	1	1	9	HV NoGo
+122.38	1	1	9	HV NoGo
+167.16	1	1	9	HV NoGo
+196.15	1	1	9	HV NoGo
+203.15	1	1	9	HV NoGo
+215.15	1	1	9	HV NoGo
+232.15	1	1	9	HV NoGo
+236.15	1	1	9	HV NoGo
+44.38	1	0.16667	10	HV NoGo - by choice
+75.38	1	0.41667	10	HV NoGo - by choice
+79.38	1	-0.16667	10	HV NoGo - by choice
+88.38	1	-0.16667	10	HV NoGo - by choice
+102.38	1	-0.16667	10	HV NoGo - by choice
+122.38	1	-0.083333	10	HV NoGo - by choice
+167.16	1	0.41667	10	HV NoGo - by choice
+196.15	1	0.16667	10	HV NoGo - by choice
+203.15	1	-0.16667	10	HV NoGo - by choice
+215.15	1	-0.16667	10	HV NoGo - by choice
+232.15	1	-0.083333	10	HV NoGo - by choice
+236.15	1	-0.16667	10	HV NoGo - by choice
+44.38	1	-0.018333	11	HV NoGo - by value
+75.38	1	0.021667	11	HV NoGo - by value
+79.38	1	-0.0083333	11	HV NoGo - by value
+88.38	1	-0.038333	11	HV NoGo - by value
+102.38	1	0.0016667	11	HV NoGo - by value
+122.38	1	0.041667	11	HV NoGo - by value
+167.16	1	0.021667	11	HV NoGo - by value
+196.15	1	-0.018333	11	HV NoGo - by value
+203.15	1	0.0016667	11	HV NoGo - by value
+215.15	1	-0.038333	11	HV NoGo - by value
+232.15	1	0.041667	11	HV NoGo - by value
+236.15	1	-0.0083333	11	HV NoGo - by value
+7.3797	1	1	12	LV NoGo
+12.381	1	1	12	LV NoGo
+41.38	1	1	12	LV NoGo
+51.38	1	1	12	LV NoGo
+65.38	1	1	12	LV NoGo
+108.38	1	1	12	LV NoGo
+124.16	1	1	12	LV NoGo
+162.16	1	1	12	LV NoGo
+165.16	1	1	12	LV NoGo
+180.16	1	1	12	LV NoGo
+201.15	1	1	12	LV NoGo
+210.15	1	1	12	LV NoGo
+7.3797	1	-0.027778	13	LV NoGo - by choice
+12.381	1	-0.027778	13	LV NoGo - by choice
+41.38	1	-0.027778	13	LV NoGo - by choice
+51.38	1	0.055556	13	LV NoGo - by choice
+65.38	1	0.055556	13	LV NoGo - by choice
+108.38	1	-0.027778	13	LV NoGo - by choice
+124.16	1	0.055556	13	LV NoGo - by choice
+162.16	1	-0.027778	13	LV NoGo - by choice
+165.16	1	0.055556	13	LV NoGo - by choice
+180.16	1	-0.027778	13	LV NoGo - by choice
+201.15	1	-0.027778	13	LV NoGo - by choice
+210.15	1	-0.027778	13	LV NoGo - by choice
+7.3797	1	-0.0066667	14	LV NoGo - by value
+12.381	1	0.043333	14	LV NoGo - by value
+41.38	1	0.013333	14	LV NoGo - by value
+51.38	1	0.013333	14	LV NoGo - by value
+65.38	1	-0.076667	14	LV NoGo - by value
+108.38	1	0.013333	14	LV NoGo - by value
+124.16	1	0.013333	14	LV NoGo - by value
+162.16	1	-0.0066667	14	LV NoGo - by value
+165.16	1	-0.076667	14	LV NoGo - by value
+180.16	1	0.013333	14	LV NoGo - by value
+201.15	1	0.013333	14	LV NoGo - by value
+210.15	1	0.043333	14	LV NoGo - by value
+0	0	0	15	Go - missed
+0	0	0	16	NoGo - erroneous response
+9.3805	1	1	17	NoGo - Sanity and fillers
+22.379	1	1	17	NoGo - Sanity and fillers
+30.38	1	1	17	NoGo - Sanity and fillers
+35.38	1	1	17	NoGo - Sanity and fillers
+59.38	1	1	17	NoGo - Sanity and fillers
+70.38	1	1	17	NoGo - Sanity and fillers
+73.38	1	1	17	NoGo - Sanity and fillers
+82.38	1	1	17	NoGo - Sanity and fillers
+86.38	1	1	17	NoGo - Sanity and fillers
+90.38	1	1	17	NoGo - Sanity and fillers
+94.38	1	1	17	NoGo - Sanity and fillers
+96.38	1	1	17	NoGo - Sanity and fillers
+98.381	1	1	17	NoGo - Sanity and fillers
+106.38	1	1	17	NoGo - Sanity and fillers
+112.38	1	1	17	NoGo - Sanity and fillers
+114.38	1	1	17	NoGo - Sanity and fillers
+128.15	1	1	17	NoGo - Sanity and fillers
+135.15	1	1	17	NoGo - Sanity and fillers
+137.15	1	1	17	NoGo - Sanity and fillers
+147.15	1	1	17	NoGo - Sanity and fillers
+156.16	1	1	17	NoGo - Sanity and fillers
+169.16	1	1	17	NoGo - Sanity and fillers
+171.16	1	1	17	NoGo - Sanity and fillers
+173.16	1	1	17	NoGo - Sanity and fillers
+176.16	1	1	17	NoGo - Sanity and fillers
+183.16	1	1	17	NoGo - Sanity and fillers
+187.15	1	1	17	NoGo - Sanity and fillers
+192.15	1	1	17	NoGo - Sanity and fillers
+199.15	1	1	17	NoGo - Sanity and fillers
+213.15	1	1	17	NoGo - Sanity and fillers
+219.15	1	1	17	NoGo - Sanity and fillers
+239.15	1	1	17	NoGo - Sanity and fillers
+2.38	1	0.22511	18	All Go - by RT
+15.381	1	0.042991	18	All Go - by RT
+24.379	1	-0.061249	18	All Go - by RT
+28.38	1	-0.010391	18	All Go - by RT
+39.38	1	-0.023624	18	All Go - by RT
+47.38	1	-0.015759	18	All Go - by RT
+55.38	1	0.075255	18	All Go - by RT
+62.38	1	-0.0099025	18	All Go - by RT
+68.38	1	0.037185	18	All Go - by RT
+77.38	1	0.04495	18	All Go - by RT
+110.38	1	-0.03913	18	All Go - by RT
+120.38	1	0.012292	18	All Go - by RT
+130.15	1	-0.029408	18	All Go - by RT
+139.15	1	0.030134	18	All Go - by RT
+143.15	1	-0.093542	18	All Go - by RT
+145.15	1	-0.042011	18	All Go - by RT
+150.15	1	0.0081752	18	All Go - by RT
+152.16	1	-0.049183	18	All Go - by RT
+221.15	1	-0.0065875	18	All Go - by RT
+224.15	1	-0.01014	18	All Go - by RT
+226.15	1	0.00049067	18	All Go - by RT
+230.15	1	-0.022159	18	All Go - by RT
+241.15	1	0.034046	18	All Go - by RT
+244.15	1	-0.097547	18	All Go - by RT
+
+== sub-001:ses-01:func:sub-001_ses-01_task-probe_run-01_events.tsv
+onset	duration	parametric_modulation	regressor	description
+16.014	0.95604	1	1	HV Go
+21.014	0.95604	1	1	HV Go
+34.014	0.95604	1	1	HV Go
+64.018	0.95604	1	1	HV Go
+88.023	0.95604	1	1	HV Go
+113.02	0.95604	1	1	HV Go
+126.02	0.95604	1	1	HV Go
+143.02	0.95604	1	1	HV Go
+151.02	0.95604	1	1	HV Go
+154.02	0.95604	1	1	HV Go
+169.02	0.95604	1	1	HV Go
+172.02	0.95604	1	1	HV Go
+182.02	0.95604	1	1	HV Go
+16.014	0.95604	0.070513	2	HV Go - by choice
+21.014	0.95604	0.15385	2	HV Go - by choice
+34.014	0.95604	0.15385	2	HV Go - by choice
+64.018	0.95604	0.070513	2	HV Go - by choice
+88.023	0.95604	-0.012821	2	HV Go - by choice
+113.02	0.95604	-0.012821	2	HV Go - by choice
+126.02	0.95604	0.070513	2	HV Go - by choice
+143.02	0.95604	-0.096154	2	HV Go - by choice
+151.02	0.95604	-0.096154	2	HV Go - by choice
+154.02	0.95604	-0.096154	2	HV Go - by choice
+169.02	0.95604	-0.26282	2	HV Go - by choice
+172.02	0.95604	-0.012821	2	HV Go - by choice
+182.02	0.95604	0.070513	2	HV Go - by choice
+16.014	0.95604	0.01	3	HV Go - by value diff
+21.014	0.95604	-0.1	3	HV Go - by value diff
+34.014	0.95604	-0.08	3	HV Go - by value diff
+64.018	0.95604	-0.02	3	HV Go - by value diff
+88.023	0.95604	0.1	3	HV Go - by value diff
+113.02	0.95604	0.06	3	HV Go - by value diff
+126.02	0.95604	0	3	HV Go - by value diff
+143.02	0.95604	-0.01	3	HV Go - by value diff
+151.02	0.95604	0.03	3	HV Go - by value diff
+154.02	0.95604	0	3	HV Go - by value diff
+169.02	0.95604	0.04	3	HV Go - by value diff
+172.02	0.95604	0.08	3	HV Go - by value diff
+182.02	0.95604	0.04	3	HV Go - by value diff
+37.014	0.95604	1	4	HV NoGo
+69.019	0.95604	1	4	HV NoGo
+118.02	0.95604	1	4	HV NoGo
+147.02	0.95604	1	4	HV NoGo
+157.02	0.95604	1	4	HV NoGo
+37.014	0.95604	0.15	5	HV NoGo - by choice
+69.019	0.95604	-0.35	5	HV NoGo - by choice
+118.02	0.95604	0.15	5	HV NoGo - by choice
+147.02	0.95604	-0.1	5	HV NoGo - by choice
+157.02	0.95604	0.15	5	HV NoGo - by choice
+37.014	0.95604	0.02	6	HV NoGo - by value diff
+69.019	0.95604	0.04	6	HV NoGo - by value diff
+118.02	0.95604	0.03	6	HV NoGo - by value diff
+147.02	0.95604	-0.01	6	HV NoGo - by value diff
+157.02	0.95604	-0.04	6	HV NoGo - by value diff
+16.014	0.95604	-0.036401	7	HV - by RT
+21.014	0.95604	-0.089461	7	HV - by RT
+34.014	0.95604	-0.15976	7	HV - by RT
+37.014	0.95604	0.053249	7	HV - by RT
+64.018	0.95604	0.049159	7	HV - by RT
+69.019	0.95604	-0.0027411	7	HV - by RT
+88.023	0.95604	-0.28502	7	HV - by RT
+113.02	0.95604	-0.12275	7	HV - by RT
+118.02	0.95604	-0.033651	7	HV - by RT
+126.02	0.95604	0.030919	7	HV - by RT
+143.02	0.95604	-0.11315	7	HV - by RT
+147.02	0.95604	-0.065691	7	HV - by RT
+151.02	0.95604	-0.012371	7	HV - by RT
+154.02	0.95604	0.025239	7	HV - by RT
+157.02	0.95604	0.044569	7	HV - by RT
+169.02	0.95604	0.19948	7	HV - by RT
+172.02	0.95604	0.41017	7	HV - by RT
+182.02	0.95604	0.10822	7	HV - by RT
+2.0139	0.95604	1	8	LV Go
+46.018	0.95604	1	8	LV Go
+49.016	0.95604	1	8	LV Go
+59.018	0.95604	1	8	LV Go
+77.021	0.95604	1	8	LV Go
+84.022	0.95604	1	8	LV Go
+91.015	0.95604	1	8	LV Go
+96.015	0.95604	1	8	LV Go
+107.02	0.95604	1	8	LV Go
+123.02	0.95604	1	8	LV Go
+140.02	0.95604	1	8	LV Go
+163.02	0.95604	1	8	LV Go
+175.02	0.95604	1	8	LV Go
+179.02	0.95604	1	8	LV Go
+185.02	0.95604	1	8	LV Go
+188.02	0.95604	1	8	LV Go
+2.0139	0.95604	0.010417	9	LV Go - by choice
+46.018	0.95604	0.010417	9	LV Go - by choice
+49.016	0.95604	0.010417	9	LV Go - by choice
+59.018	0.95604	0.010417	9	LV Go - by choice
+77.021	0.95604	0.010417	9	LV Go - by choice
+84.022	0.95604	0.010417	9	LV Go - by choice
+91.015	0.95604	0.010417	9	LV Go - by choice
+96.015	0.95604	0.010417	9	LV Go - by choice
+107.02	0.95604	0.010417	9	LV Go - by choice
+123.02	0.95604	-0.15625	9	LV Go - by choice
+140.02	0.95604	0.010417	9	LV Go - by choice
+163.02	0.95604	0.010417	9	LV Go - by choice
+175.02	0.95604	0.010417	9	LV Go - by choice
+179.02	0.95604	0.010417	9	LV Go - by choice
+185.02	0.95604	0.010417	9	LV Go - by choice
+188.02	0.95604	0.010417	9	LV Go - by choice
+2.0139	0.95604	0.02	10	LV Go - by value diff
+46.018	0.95604	-0.04	10	LV Go - by value diff
+49.016	0.95604	-0.03	10	LV Go - by value diff
+59.018	0.95604	0.06	10	LV Go - by value diff
+77.021	0.95604	0.02	10	LV Go - by value diff
+84.022	0.95604	0.03	10	LV Go - by value diff
+91.015	0.95604	-0.06	10	LV Go - by value diff
+96.015	0.95604	0	10	LV Go - by value diff
+107.02	0.95604	0.02	10	LV Go - by value diff
+123.02	0.95604	-0.02	10	LV Go - by value diff
+140.02	0.95604	0.04	10	LV Go - by value diff
+163.02	0.95604	0	10	LV Go - by value diff
+175.02	0.95604	-0.06	10	LV Go - by value diff
+179.02	0.95604	-0.09	10	LV Go - by value diff
+185.02	0.95604	0.02	10	LV Go - by value diff
+188.02	0.95604	0.11	10	LV Go - by value diff
+31.014	0.95604	1	11	LV NoGo
+99.015	0.95604	1	11	LV NoGo
+31.014	0.95604	0	12	LV NoGo - by choice
+99.015	0.95604	0	12	LV NoGo - by choice
+31.014	0.95604	0.02	13	LV NoGo - by value diff
+99.015	0.95604	-0.07	13	LV NoGo - by value diff
+2.0139	0.95604	-0.062965	14	LV - by RT
+31.014	0.95604	0.29567	14	LV - by RT
+46.018	0.95604	-0.002725	14	LV - by RT
+49.016	0.95604	-0.22889	14	LV - by RT
+59.018	0.95604	0.14826	14	LV - by RT
+77.021	0.95604	-0.11488	14	LV - by RT
+84.022	0.95604	-0.19302	14	LV - by RT
+91.015	0.95604	0.024865	14	LV - by RT
+96.015	0.95604	-0.11632	14	LV - by RT
+99.015	0.95604	-0.023245	14	LV - by RT
+107.02	0.95604	-0.20743	14	LV - by RT
+123.02	0.95604	0.57846	14	LV - by RT
+140.02	0.95604	0.098115	14	LV - by RT
+163.02	0.95604	0.009885	14	LV - by RT
+175.02	0.95604	0.018755	14	LV - by RT
+179.02	0.95604	-0.1824	14	LV - by RT
+185.02	0.95604	-0.062455	14	LV - by RT
+188.02	0.95604	0.020365	14	LV - by RT
+6.0139	0.95604	1	15	Sanity
+13.014	0.95604	1	15	Sanity
+0	0	0	16	Missed trials
+
+== sub-001:ses-01:func:sub-001_ses-01_task-responsetostim_run-01_events.tsv
+onset	duration	parametric_modulation	regressor	description
+2.1291	2	1	1	HV Go
+24.025	2	1	1	HV Go
+63.026	2	1	1	HV Go
+122.03	2	1	1	HV Go
+139.03	2	1	1	HV Go
+161.03	2	1	1	HV Go
+11.031	2	1	2	HV NoGo
+35.025	2	1	2	HV NoGo
+47.026	2	1	2	HV NoGo
+66.026	2	1	2	HV NoGo
+69.026	2	1	2	HV NoGo
+145.03	2	1	2	HV NoGo
+20.025	2	1	3	LV Go
+27.025	2	1	3	LV Go
+105.03	2	1	3	LV Go
+108.03	2	1	3	LV Go
+125.03	2	1	3	LV Go
+130.03	2	1	3	LV Go
+31.025	2	1	4	LV NoGo
+72.026	2	1	4	LV NoGo
+82.026	2	1	4	LV NoGo
+95.029	2	1	4	LV NoGo
+102.03	2	1	4	LV NoGo
+148.03	2	1	4	LV NoGo
+15.031	2	1	5	HV Neutral
+44.026	2	1	5	HV Neutral
+79.026	2	1	5	HV Neutral
+116.03	2	1	5	HV Neutral
+135.03	2	1	5	HV Neutral
+152.03	2	1	5	HV Neutral
+6.0298	2	1	6	LV Neutral
+52.026	2	1	6	LV Neutral
+85.027	2	1	6	LV Neutral
+90.03	2	1	6	LV Neutral
+111.03	2	1	6	LV Neutral
+157.03	2	1	6	LV Neutral
+60.026	2	1	7	HV Sanity
+75.026	2	1	7	HV Sanity
+41.026	2	1	8	LV Sanity
+119.03	2	1	8	LV Sanity
+2.1291	2	-0.25	9	HV Go - by choice
+24.025	2	0.083333	9	HV Go - by choice
+63.026	2	0	9	HV Go - by choice
+122.03	2	0.083333	9	HV Go - by choice
+139.03	2	-0.083333	9	HV Go - by choice
+161.03	2	0.16667	9	HV Go - by choice
+11.031	2	-0.083333	10	HV NoGo - by choice
+35.025	2	0.41667	10	HV NoGo - by choice
+47.026	2	0.16667	10	HV NoGo - by choice
+66.026	2	-0.16667	10	HV NoGo - by choice
+69.026	2	-0.16667	10	HV NoGo - by choice
+145.03	2	-0.16667	10	HV NoGo - by choice
+20.025	2	0.027778	11	LV Go - by choice
+27.025	2	-0.13889	11	LV Go - by choice
+105.03	2	0.027778	11	LV Go - by choice
+108.03	2	0.027778	11	LV Go - by choice
+125.03	2	0.027778	11	LV Go - by choice
+130.03	2	0.027778	11	LV Go - by choice
+31.025	2	-0.027778	12	LV NoGo - by choice
+72.026	2	-0.027778	12	LV NoGo - by choice
+82.026	2	-0.027778	12	LV NoGo - by choice
+95.029	2	0.055556	12	LV NoGo - by choice
+102.03	2	0.055556	12	LV NoGo - by choice
+148.03	2	-0.027778	12	LV NoGo - by choice
+2.1291	2	0.24005	13	All - by value
+6.0298	2	-0.12928	13	All - by value
+11.031	2	0.27788	13	All - by value
+15.031	2	0.1342	13	All - by value
+20.025	2	-0.28675	13	All - by value
+24.025	2	0.254	13	All - by value
+27.025	2	-0.24249	13	All - by value
+31.025	2	-0.24293	13	All - by value
+35.025	2	0.26262	13	All - by value
+41.026	2	-0.32991	13	All - by value
+44.026	2	0.17102	13	All - by value
+47.026	2	0.218	13	All - by value
+52.026	2	-0.098641	13	All - by value
+60.026	2	0.32947	13	All - by value
+63.026	2	0.29504	13	All - by value
+66.026	2	0.24284	13	All - by value
+69.026	2	0.20093	13	All - by value
+72.026	2	-0.19711	13	All - by value
+75.026	2	0.32735	13	All - by value
+79.026	2	0.32949	13	All - by value
+82.026	2	-0.22048	13	All - by value
+85.027	2	-0.1967	13	All - by value
+90.03	2	-0.18664	13	All - by value
+95.029	2	-0.22652	13	All - by value
+102.03	2	-0.31016	13	All - by value
+105.03	2	-0.20408	13	All - by value
+108.03	2	-0.22454	13	All - by value
+111.03	2	-0.38762	13	All - by value
+116.03	2	0.35281	13	All - by value
+119.03	2	-0.32471	13	All - by value
+122.03	2	0.24164	13	All - by value
+125.03	2	-0.25613	13	All - by value
+130.03	2	-0.2049	13	All - by value
+135.03	2	0.16011	13	All - by value
+139.03	2	0.22677	13	All - by value
+145.03	2	0.23185	13	All - by value
+148.03	2	-0.225	13	All - by value
+152.03	2	0.15074	13	All - by value
+157.03	2	-0.33323	13	All - by value
+161.03	2	0.18101	13	All - by value

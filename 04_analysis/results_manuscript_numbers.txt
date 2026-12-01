@@ -1,0 +1,77 @@
+== corpus 2173 {'OpenNeuro': 1810, 'DANDI': 47, 'EBRAINS': 90, 'Donders': 226}
+upper 95% bound for 0 of 2173 0.18%
+
+== licences
+OpenNeuro public domain 1781 of 1810 ; empty licence 54 ; named 1727
+DANDI {'open, attribution': 43, 'open, public domain': 4}
+EBRAINS {'registered or controlled': 42, 'closed or embargoed': 31, 'open, attribution': 9, 'open, non-commercial': 5, 'open, public domain': 3}
+Donders {'registered or controlled': 151, 'open, attribution': 36, 'open, public domain': 25, 'open, non-commercial': 14}
+Donders licences {'Radboud University - Donders Institute - Human Data 1.0': 94, 'Creative Commons Zero v1.0 Universal': 25, 'Creative Commons Attribution 4.0 International': 16, 'Radboud University - Human Data 1.1': 16, 'Radboud University - Donders Institute - Non-Human Data 1.0': 15, 'Creative Commons Attribution Share Alike 4.0 International': 7, 'Radboud University - Human Data 2.0': 6, 'Creative Commons Attribution Non Commercial 4.0 International': 6, 'Radboud University - Human Data - Scientific Use 2.0': 6, 'Radboud University - Human Data - Scientific Use 1.0': 6, 'Creative Commons Attribution Non Commercial No Derivatives 4.0 International': 5, 'OpenDataCommons Open Database License': 5, 'RU-RA-DUA-1.0': 4, 'Open Data Commons Attribution License v1.0': 3, 'Creative Commons Attribution Non Commercial Share Alike 4.0 International': 3, 'Radboud University - Donders Institute - Human Data 1.1': 3, 'GNU General Public License v3.0 only': 3, 'Apache License 2.0': 1, 'MIT License': 1, 'RUMC-RA-DUA-1.0': 1}
+
+== ethics approval documented: 601 ; in the field 508 ; every counted sentence names Helsinki (upper bound of Helsinki-only): 7 {'OpenNeuro': 4, 'EBRAINS': 3}
+
+== Thomas et al. pre-training datasets: 34 ; in the corpus 34 ; consent to sharing 0 ; incl. ? 1 ; scope of future use 0 ; withdrawal 0 ; consent mentioned 1 ; public domain 34
+
+== record length (characters), median
+{'OpenNeuro': 1424.5, 'DANDI': 431.0, 'EBRAINS': 11029.5, 'Donders': 1354.5}
+
+== consent to sharing given length: ORDINARY logistic model, for comparison only (not reported; the paper uses Firth)
+  C(repo, Treatment('OpenNeuro'))[T.DANDI]: OR 0.02 (0.00-14687733.61)
+  C(repo, Treatment('OpenNeuro'))[T.Donders]: OR 0.29 (0.04-2.17)
+  C(repo, Treatment('OpenNeuro'))[T.EBRAINS]: OR 0.14 (0.02-1.14)
+  without DANDI: LR p 0.0197
+  positives: 40 {'OpenNeuro': 38, 'EBRAINS': 1, 'Donders': 1}
+  incl. ?: 42
+  withheld type: see analysis.py layers
+
+== EBRAINS agreement by access level
+terms_reid_ban     False  True 
+access                         
+controlled access      2     39
+free access           17      0
+restricted access     14      1
+under embargo          6     11
+
+== HCP
+records naming HCP 36 ; referring to its terms 2
+derived 10 {'EBRAINS': 6, 'OpenNeuro': 3, 'Donders': 1} ; refer to terms 2
+
+== country of origin (OpenNeuro)
+{'unresolved': 998, 'US': 360, 'other': 270, 'EU/EEA': 182} resolved 812 of 1810
+ethics documented % {'EU/EEA': 52.0, 'US': 54.0, 'other': 57.0, 'unresolved': 14.0}
+EU/EEA created 2020 or later 165
+both routes 118 ; same country 86% ; same EU/EEA status 93%
+country source {'': 998, 'ethics_field': 264, 'readme': 195, 'funding': 195, 'paper_last': 136, 'paper_first': 22}
+
+== reuse (datasets in the corpus)
+papers 916 ; datasets named 607
+      ml    n   pct
+year               
+2019   4   28  14.0
+2020   6   34  18.0
+2021  12   59  20.0
+2022  22   96  23.0
+2023  32  100  32.0
+2024  35  150  23.0
+2025  70  208  34.0
+2026  75  228  33.0
+screen check: flagged 0.833 used a learned model, unflagged 0.300 (17-48%)
+year           2019  2020  2021  2022  2023  2024  2025  2026
+corrected_pct  38.0  39.0  41.0  42.0  47.0  42.0  48.0  48.0
+papers before 2024 326
+datasets named that state consent to sharing 12 of 607
+datasets named in ML papers 224 ; of these stating consent 5
+ML check papers whose dataset is in the corpus 52
+
+== candidates and outside-net check (corpus)
+candidate sentences 535 datasets 333
+outside-net sentences 120 ->in corpus 102 datasets 81
+                    item value      repo       id  already_positive
+   Q1 Consent to sharing     1 OpenNeuro ds002550             False
+Q4 Re-identification ban     1 OpenNeuro ds004280              True
+Q4 Re-identification ban     ? OpenNeuro ds005863             False
+Q4 Re-identification ban     ? OpenNeuro ds006018             False
+Q4 Re-identification ban     ? OpenNeuro ds007720             False
+
+== frequent-item validation sample in the corpus
+validation sheet rows 370 ; in corpus 263

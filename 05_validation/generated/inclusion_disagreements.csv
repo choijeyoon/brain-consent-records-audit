@@ -1,0 +1,35 @@
+No,Repository,Dataset,included,judged,Note
+1,DANDI,DANDI:001603,True,0,
+6,Donders,10.34973/6ats-e232,False,1,
+9,OpenNeuro,ds001529,True,0,
+14,DANDI,DANDI:000538,True,0,
+17,Donders,10.34973/7d6w-bx80,False,1,
+19,Donders,10.34973/ehq6-b836,False,1,Includes EEG data and a participant validation experiment.
+37,Donders,10.34973/fvkz-ty07,False,1,
+38,Donders,10.34973/9kng-2p34,False,1,
+41,OpenNeuro,ds005486,True,?,"There is no description by which to check sample information, so left as ?."
+43,DANDI,DANDI:001336,True,0,
+47,DANDI,DANDI:000933,True,?,"Labeled as human tissue, but whether it was collected during life is not confirmed."
+50,DANDI,DANDI:001855,True,?,"Human Patch-seq data, but the tissue source is not stated."
+52,DANDI,DANDI:000559,True,0,
+57,Donders,10.34973/x6fy-4q26,False,1,
+61,DANDI,DANDI:001359,True,?,"The donation route is not given, so it is hard to judge whether the sample was collected during life."
+62,Donders,10.34973/xzd1-zs16,False,1,Provides human and monkey connectivity data together.
+71,Donders,10.34973/19gn-7v46,False,1,
+76,Donders,10.34973/jkwh-cn26,False,1,
+78,Donders,10.34973/z3rz-jt33,False,1,
+101,Donders,10.34973/ew6p-x929,False,1,Human facial EMG data and analysis code.
+102,Donders,10.34973/74t0-w530,False,1,
+108,OpenNeuro,ds004850,True,0,
+115,EBRAINS,24bfa523-5f93-42d0-a249-2f3813f3b7d8,True,0,
+116,Donders,10.34973/3k98-1q60,False,1,
+120,DANDI,DANDI:000630,True,?,"Human cell recordings are confirmed, but the tissue source is not given."
+122,Donders,10.34973/97he-mp85,True,0,
+127,DANDI,DANDI:001048,True,0,
+135,OpenNeuro,ds003805,False,1,
+138,EBRAINS,c0811fcf-0d37-4d64-ac9f-d6201e4525e7,True,0,
+139,DANDI,DANDI:000988,True,0,
+149,DANDI,DANDI:001872,True,0,
+152,OpenNeuro,ds007859,True,0,
+153,DANDI,DANDI:000288,True,?,"Human Patch-seq data, but it is unclear whether the samples were collected during life."
+157,OpenNeuro,ds002374,True,0,

@@ -1,0 +1,91 @@
+document,clause,found,n,sentences
+ru-di-hd-1.0,reid_ban,1,1,[RU-DI-HD-1.0.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-di-hd-1.0,no_redistribution,1,1,"[RU-DI-HD-1.0.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-di-hd-1.0,ethics_required,1,1,[RU-DI-HD-1.0.html] my Institutional Review Board or Ethics Committee.
+ru-di-hd-1.0,deletion,0,0,
+ru-di-hd-1.0,purpose_limited,0,0,
+ru-di-hd-1.0,withdrawal,0,0,
+ru-di-hd-1.1,reid_ban,1,1,[RU-DI-HD-1.1.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-di-hd-1.1,no_redistribution,1,1,"[RU-DI-HD-1.1.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-di-hd-1.1,ethics_required,1,1,[RU-DI-HD-1.1.html] my Institutional Review Board or Ethics Committee.
+ru-di-hd-1.1,deletion,0,0,
+ru-di-hd-1.1,purpose_limited,0,0,
+ru-di-hd-1.1,withdrawal,0,0,
+ru-hd-1.1,reid_ban,1,1,[RU-HD-1.1.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-hd-1.1,no_redistribution,1,1,"[RU-HD-1.1.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-hd-1.1,ethics_required,1,1,[RU-HD-1.1.html] my Institutional Review Board or Ethics Committee.
+ru-hd-1.1,deletion,0,0,
+ru-hd-1.1,purpose_limited,0,0,
+ru-hd-1.1,withdrawal,0,0,
+ru-hd-2.0,reid_ban,1,1,[RU-HD-2.0.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-hd-2.0,no_redistribution,1,1,"[RU-HD-2.0.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-hd-2.0,ethics_required,1,1,[RU-HD-2.0.html] my Institutional Review Board or Ethics Committee.
+ru-hd-2.0,deletion,1,2,"[RU-HD-2.0.html] I will delete all data as soon as I no longer need them for my (research) project and in any case before the specified retention period of the data collection expires. || [RU-HD-2.0.html] Upon request from the data provider, I will confirm in writing the complete deletion of this data."
+ru-hd-2.0,purpose_limited,0,0,
+ru-hd-2.0,withdrawal,0,0,
+ru-hd-su-1.0,reid_ban,1,1,[RU-HD-SU-1.0.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-hd-su-1.0,no_redistribution,1,1,"[RU-HD-SU-1.0.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-hd-su-1.0,ethics_required,1,1,[RU-HD-SU-1.0.html] my Institutional Review Board or Ethics Committee.
+ru-hd-su-1.0,deletion,0,0,
+ru-hd-su-1.0,purpose_limited,1,6,"[RU-HD-SU-1.0.html] I am a bona fide(*) researcher working within a bona fide research organization. || [RU-HD-SU-1.0.html] (*) Key characteristics of bona fide research can be considered to be as follows (cf. || [RU-HD-SU-1.0.html] In practical terms, a research project or proposal that has been approved by a recognised funder should normally be considered to be “bona fide”."
+ru-hd-su-1.0,withdrawal,0,0,
+ru-hd-su-2.0,reid_ban,1,1,[RU-HD-SU-2.0.html] I will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-hd-su-2.0,no_redistribution,1,1,"[RU-HD-SU-2.0.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to this data."
+ru-hd-su-2.0,ethics_required,1,1,[RU-HD-SU-2.0.html] my Institutional Review Board or Ethics Committee.
+ru-hd-su-2.0,deletion,1,2,"[RU-HD-SU-2.0.html] I will delete all data as soon as I no longer need them for my (research) project and in any case before the specified retention period of the data collection expires. || [RU-HD-SU-2.0.html] Upon request from the data provider, I will confirm in writing the complete deletion of this data."
+ru-hd-su-2.0,purpose_limited,1,6,"[RU-HD-SU-2.0.html] I am a bona fide(*) researcher working within a bona fide research organization. || [RU-HD-SU-2.0.html] (*) Key characteristics of bona fide research can be considered to be as follows (cf. || [RU-HD-SU-2.0.html] In practical terms, a research project or proposal that has been approved by a recognised funder should normally be considered to be “bona fide”."
+ru-hd-su-2.0,withdrawal,0,0,
+ru-ra-dua-1.0,reid_ban,1,1,[RU-RA-DUA-1.0.html] User will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-ra-dua-1.0,no_redistribution,1,2,"[RU-RA-DUA-1.0.html] Except as authorized under this Agreement or otherwise required by law, User agrees to retain control over the Data and shall not disclose, release, sell, rent, lease, loan, or otherwise grant access to the Data to any third party, except Authorized Persons, without the prior written consent of Provider. || [RU-RA-DUA-1.0.html] Provider makes no representation and gives no warranty that the Data is complete, accurate and/or fit for any particular purpose nor that it will not infringe intellectual property rights of third parties."
+ru-ra-dua-1.0,ethics_required,1,1,"[RU-RA-DUA-1.0.html] By signing this Agreement, User provides assurance that relevant institutional policies and applicable local laws and regulations have been followed including ethics review or approval that may be required."
+ru-ra-dua-1.0,deletion,0,0,
+ru-ra-dua-1.0,purpose_limited,1,2,"[RU-RA-DUA-1.0.html] User may only use the Data for the purpose of their own scientific research within the scope of the Project. || [RU-RA-DUA-1.0.html] The Data will be used solely to conduct the Project and solely by User Scientist and User’s faculty, employees, fellows, students, and agents (""User Personnel"") and Third-Party Personnel (as defined in Attachment 3) that have a need to use, or provide a service regarding the Data in connection with the Project and whose obligations of use are consistent with the terms of this Agreement (collective"
+ru-ra-dua-1.0,withdrawal,0,0,
+ru-ra-dua-2.1,reid_ban,1,1,[RU-RA-DUA-2.1.html] User will not attempt to establish the identity of or attempt to contact any of the included human subjects.
+ru-ra-dua-2.1,no_redistribution,1,2,"[RU-RA-DUA-2.1.html] Except as authorized under this Agreement or otherwise required by law, User agrees to retain control over the Data and shall not disclose, release, sell, rent, lease, loan, or otherwise grant access to the Data to any third party, except Authorized Persons, without the prior written consent of Provider. || [RU-RA-DUA-2.1.html] Provider makes no representation and gives no warranty that the Data is complete, accurate and/or fit for any particular purpose nor that it will not infringe intellectual property rights of third parties."
+ru-ra-dua-2.1,ethics_required,1,1,"[RU-RA-DUA-2.1.html] By signing this Agreement, User provides assurance that relevant institutional policies and applicable local laws and regulations have been followed including ethics review or approval that may be required."
+ru-ra-dua-2.1,deletion,1,2,"[RU-RA-DUA-2.1.html] Upon expiry or termination of this Agreement, User shall immediately stop all use of the Data and shall delete all Data. || [RU-RA-DUA-2.1.html] Upon request from Provider, User shall confirm in writing the complete deletion of such Data."
+ru-ra-dua-2.1,purpose_limited,1,2,"[RU-RA-DUA-2.1.html] User may only use the Data for the purpose of their own scientific research within the scope of the Project. || [RU-RA-DUA-2.1.html] The Data will be used solely to conduct the Project and solely by User Scientist and User's faculty, employees, fellows, students, and agents (""User Personnel"") and Third-Party Personnel (as defined in Attachment 3) that have a need to use, or provide a service regarding the Data in connection with the Project and whose obligations of use are consistent with the terms of this Agreement (collective"
+ru-ra-dua-2.1,withdrawal,0,0,
+rumc-ra-dua-1.0,reid_ban,1,1,"[RUMC-RA-DUA-1.0.html] RECIPIENT shall not carry out any procedures with the DATA, such as linking, comparison, processing, with which the identity of the Subject could be derived.."
+rumc-ra-dua-1.0,no_redistribution,1,4,"[RUMC-RA-DUA-1.0.html] Furthermore, in carrying out the RECIPIENT'S RESEARCH PLAN, RECIPIENT shall not allow third parties that are not expressly mentioned in the Annexes to access or otherwise process the DATA without prior written approval of PROVIDER. || [RUMC-RA-DUA-1.0.html] Notwithstanding the restrictions on transfer given directly above, RECIPIENT may transfer the DATA to academic third parties solely for the purpose of replication of the RECIPIENT'S RESEARCH PROJECT, in conformance with the data and replication policies of a journal that published the results of RECIPIENT'S RESEARCH PROJECT. || [RUMC-RA-DUA-1.0.html] PROVIDER cannot and shall not be held liable for any claims or damages by RECIPIENT or any third party, in connection with or as a result of the use of DATA by RECIPIENT."
+rumc-ra-dua-1.0,ethics_required,1,1,[RUMC-RA-DUA-1.0.html] PROVIDER warrants a) that it has verified that there is an appropriate legal ground for the provision of the DATA to RECIPIENT in accordance with the GDPR (such as Article 6 and/or 5.1 sub b GDPR) b) that there is a valid exception to the prohibition for processing personal health data (Article 9 GDPR) and c) that it shall be provided under approval from the relevant ethics committee to the extent
+rumc-ra-dua-1.0,deletion,1,4,"[RUMC-RA-DUA-1.0.html] In the event that SUBJECT withdraws his/her permission for the use thereof, PROVIDER shall supply RECIPIENT with sufficient information and RECIPIENT shall immediately cease all use of the relevant DATA and shall delete all copies of the relevant DATA. || [RUMC-RA-DUA-1.0.html] Upon request from PROVIDER, RECIPIENT shall confirm in writing the complete deletion of such DATA. || [RUMC-RA-DUA-1.0.html] After expiration or termination of this Agreement, RECIPIENT will destroy all DATA received from PROVIDER."
+rumc-ra-dua-1.0,purpose_limited,1,2,"[RUMC-RA-DUA-1.0.html] (a) is to be used only for the academic purposes as described in RECIPIENT'S RESEARCH PLAN; || [RUMC-RA-DUA-1.0.html] (b) will not be used for other, including commercial purposes."
+rumc-ra-dua-1.0,withdrawal,1,1,"[RUMC-RA-DUA-1.0.html] In the event that SUBJECT withdraws his/her permission for the use thereof, PROVIDER shall supply RECIPIENT with sufficient information and RECIPIENT shall immediately cease all use of the relevant DATA and shall delete all copies of the relevant DATA."
+ru-di-nh-1.0,reid_ban,0,0,
+ru-di-nh-1.0,no_redistribution,1,1,"[RU-DI-NH-1.0.html] I will not redistribute or share the data with others, including individuals in my research group, unless they have independently applied and been granted access to the data."
+ru-di-nh-1.0,ethics_required,1,1,[RU-DI-NH-1.0.html] This may mean that I need my research to be approved or declared exempt by a Institutional Review Board or Ethics Committee.
+ru-di-nh-1.0,deletion,0,0,
+ru-di-nh-1.0,purpose_limited,0,0,
+ru-di-nh-1.0,withdrawal,0,0,
+ebrains_data_use_agreement,reid_ban,1,1,[EBRAINS_Data_Use_Agreement_90858e7836_ef3ee29d50.txt] You will not attempt to re-identify the Research Participants.
+ebrains_data_use_agreement,no_redistribution,1,1,"[EBRAINS_Data_Use_Agreement_90858e7836_ef3ee29d50.txt] You will not attempt to transfer these Data, in whole or part, to anyone beyond your institution."
+ebrains_data_use_agreement,ethics_required,0,0,
+ebrains_data_use_agreement,deletion,1,1,"[EBRAINS_Data_Use_Agreement_90858e7836_ef3ee29d50.txt] You will destroy/discard the Data held, once it is no longer used for the Project, unless obliged to retain the data for archival purposes in conformity with audit or legal requirements."
+ebrains_data_use_agreement,purpose_limited,0,0,
+ebrains_data_use_agreement,withdrawal,0,0,
+OpenNeuro,reid_ban,1,2,"[OpenNeuro_download-agreement.ts] export const DownloadAgreement = ""I affirm that I have the appropriate institutional permissions to receive de-identified data for secondary data analysis, and that neither I nor my collaborators will attempt to reidentify individuals whose data are contained in downloads from OpenNeuro. || [OpenNeuro_download-agreement.ts] Further, if for any reason the identity of participants contained in downloads from OpenNeuro become known to me I will make no effort to recontact such participants and will provide immediate notice to OpenNeuro staff."""
+OpenNeuro,no_redistribution,0,0,
+OpenNeuro,ethics_required,0,0,
+OpenNeuro,deletion,1,2,[OpenNeuro_terms.tsx] I agree to destroy any key linking the personal identity of research participants to the subject codes used in the dataset. || [OpenNeuro_faq.md] Datasets found to not have been defaced will be deleted and the dataset owner is invited to reupload their dataset with the defaced images.
+OpenNeuro,purpose_limited,0,0,
+OpenNeuro,withdrawal,0,0,
+DANDI,reid_ban,0,0,
+DANDI,no_redistribution,0,0,
+DANDI,ethics_required,0,0,
+DANDI,deletion,1,1,"[DANDI_terms_v1.0.1.md] The DANDI team reserves the right, without notice, at its sole discretion and without liability, (i) to alter, delete or block access to content that it deems to be inappropriate or insufficiently protected, and (ii) to restrict or remove User access where it considers that use of DANDI interferes with its operations or violates these Terms of Use or applicable laws."
+DANDI,purpose_limited,0,0,
+DANDI,withdrawal,1,2,"[DANDI_policies_v1.3.0.md] - **Withdrawal:** If the uploaded research object must later be withdrawn, the reason for the withdrawal will be indicated on a tombstone page, which will henceforth be served in its place. || [DANDI_policies_v1.3.0.md] Withdrawal is considered an exceptional action, which normally should be requested and fully justified by the original uploader."
+EBRAINS,reid_ban,1,2,"[EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.txt] Owing to the changing landscape of technology and the increasing possibility of a positive re-identification of human datasets, EBRAINS requires that applicants intending to use human datasets enter into an agreement not to make any attempt to re-identify data subjects. || [EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.txt] They may amongst others not re-identify, or attempt to re-identify data subjects in any manner or way, including by making use of new technologies which increase the possibility to re-identify data subjects behind human Datasets."
+EBRAINS,no_redistribution,1,4,"[EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.txt] The User (i) remains responsible for any access to the Service through the Account, (ii) is obligated to protect and not to disclose to third parties the password or any other form of access credentials linked to the EBRAINS account, (iii) is responsible for keeping the EBRAINS account secure and, (iv) shall take reasonable steps to ensure that the User abides by the terms and conditions herein. || [EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.txt] User will not, and will not permit any other person or User or deliberately knowingly or with wilful negligence enable any other third party, to: || [EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.txt] • distribute, re-distribute, sublicense, assign, share, sell, resell, time-share, rent, lease or otherwise make the Services available to any third party or grant a security interest in the Services;"
+EBRAINS,ethics_required,0,0,
+EBRAINS,deletion,0,0,
+EBRAINS,purpose_limited,0,0,
+EBRAINS,withdrawal,0,0,
+Donders,reid_ban,0,0,
+Donders,no_redistribution,1,2,"[RDR_Repository_policy_2025_v6.txt] Collection managers shall ensure that deposited content is not unlawful, threatening, abusive, deceptive, fraudulent, erroneous, or invasive of another person’s privacy • The validity and authenticity of the data collection are entirely the responsibility of the collection manager • The collection manager shall ensure that the deposit and publication of a data collection does not infringe (intelle || [RDR_Repository_policy_2025_v6.txt] The RDR is not liable for damages that result from any copyright or other intellectual property right infringements • All data collections are automatically checked for the presence of obligatory metadata • Submission of a data collection is non-exclusive, meaning that the collection manager is free to submit the data collection to other publishers or repositories • Collection managers shall ensur"
+Donders,ethics_required,0,0,
+Donders,deletion,1,1,"[RDR_Repository_policy_2025_v6.txt] Preservation, Deletion, and Retraction Policy The RDR aims to ensure continued content readability and accessibility of the deposited data for as long as indicated by the depositor."
+Donders,purpose_limited,0,0,
+Donders,withdrawal,0,0,
