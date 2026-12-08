@@ -1,6 +1,8 @@
 # Data and code for: Records of human brain datasets in four public repositories rarely state what participants consented to
 
-Data, judgments and code for the article "Records of human brain datasets in four public repositories rarely state what participants consented to" by Jeyoon Choi (Tohoku University) and Maria Claudia Solarte Vasquez (Tallinn University of Technology) ([citation and DOI to be added]).
+Data, judgments and code for the article "Records of human brain datasets in four public repositories rarely state what participants consented to" by Jeyoon Choi (Tohoku University) and Maria Claudia Solarte Vasquez (Tallinn University of Technology). The article citation will be added on publication.
+
+Archived at Zenodo: https://doi.org/10.5281/zenodo.24707498 (all versions; version 1.0.1: https://doi.org/10.5281/zenodo.24959783, version 1.0.0: https://doi.org/10.5281/zenodo.24707499).
 
 Version 1.0.1 (8 December 2026) changes two scripts and no data or result: `tables.py` labels the Table 2 row "Consent to sharing, saying what participants consented to" (was "agreed to") and writes `tables_2026-12-08.md`, and `figures.py` draws the error bars in Fig. 3 with caps. Version 1.0.0 (1 December 2026) is the state of the deposit at the time of the audit.
 

@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these data or this code, please cite the article and this deposit."
 type: dataset
+doi: 10.5281/zenodo.24707498
+url: "https://doi.org/10.5281/zenodo.24707498"
 title: "Data and code for: Records of human brain datasets in four public repositories rarely state what participants consented to"
 authors:
   - family-names: Choi
