@@ -58,7 +58,7 @@ ROWS2 = [  # (group, label, column in analysis.load)
     ("Record", "Ethics approval documented", "ethics_doc"),
     ("Record", "Consent mentioned", "text_consent_any"),
     ("Record", "Consent to sharing stated", "text_consent_sharing"),
-    ("Record", "Consent to sharing, saying what participants agreed to", "consent_sharing_affirmed"),
+    ("Record", "Consent to sharing, saying what participants consented to", "consent_sharing_affirmed"),
     ("Record", "Scope of future use stated", "text_future_scope"),
     ("Record", "Withdrawal of shared data addressed", "text_withdrawal"),
     ("Record", "Re-identification ban", "text_reid_ban"),
@@ -158,8 +158,8 @@ if __name__ == "__main__":
     t3 = table3()
     for name, t in [("table1_items", t1), ("table2_by_repository", t2), ("table3_platform_terms", t3)]:
         t.to_csv(OUT + name + ".csv", index=False)
-    with open(OUT + "tables_2026-11-06.md", "w") as f:
-        f.write("# Tables (draft, 6 November 2026)\n\n")
+    with open(OUT + "tables_2026-12-08.md", "w") as f:
+        f.write("# Tables (draft, 8 December 2026)\n\n")
         f.write("**Table 1. Items, operational definitions and examples.** "
                 "Examples are verbatim from public dataset records or agreement texts, with the source in brackets. "
                 "Frequent items (ethics approval, consent mentioned, de-identification) were coded with text rules; the other record "

@@ -264,7 +264,9 @@ def fig3():
                 pr = m.predict(pd.DataFrame(dict(t=tt, post=(tt >= 0).astype(int), t_post=tt * (tt >= 0))))
                 ax.plot(xs, 100 * pr, color=c, lw=1)
             dx = -0.04 if filled else 0.04  # small offset so that the two intervals of a window do not overlap
-            ax.vlines(yr + dx, tr[y + "_lo"], tr[y + "_hi"], color=c, lw=0.6)
+            # caps as in Fig. 2a and 3c (1 Dec 2026); clip guards against rounding when the share is 0
+            ax.errorbar(yr + dx, tr[y], yerr=[(tr[y] - tr[y + "_lo"]).clip(lower=0), (tr[y + "_hi"] - tr[y]).clip(lower=0)],
+                        fmt="none", ecolor=c, elinewidth=0.6, capsize=1.5, capthick=0.6)
             ax.plot(yr + dx, tr[y], mk, color=c, mfc=c if filled else "white", ms=3, mew=0.8, ls="none")
             handles.append(matplotlib.lines.Line2D([], [], color=c, marker=mk, mfc=c if filled else "white", ms=3,
                                                    mew=0.8, lw=1, label=lab))

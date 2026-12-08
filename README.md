@@ -1,6 +1,8 @@
 # Data and code for: Records of human brain datasets in four public repositories rarely state what participants consented to
 
-Data, judgments and code for the article "Records of human brain datasets in four public repositories rarely state what participants consented to" by Jeyoon Choi (Tohoku University) and Maria Claudia Solarte Vasquez (Tallinn University of Technology), submitted to Scientific Data ([citation and DOI to be added]).
+Data, judgments and code for the article "Records of human brain datasets in four public repositories rarely state what participants consented to" by Jeyoon Choi (Tohoku University) and Maria Claudia Solarte Vasquez (Tallinn University of Technology) ([citation and DOI to be added]).
+
+Version 1.0.1 (8 December 2026) changes two scripts and no data or result: `tables.py` labels the Table 2 row "Consent to sharing, saying what participants consented to" (was "agreed to") and writes `tables_2026-12-08.md`, and `figures.py` draws the error bars in Fig. 3 with caps. Version 1.0.0 (1 December 2026) is the state of the deposit at the time of the audit.
 
 The audit reads the records and access terms of all 2,173 datasets that contain individual-level recordings of the brain from living human participants in OpenNeuro, DANDI, EBRAINS and the Donders Repository, retrieved on 4 November 2026 (3,710 records were retrieved; the inclusion rules are in `code_items.py`). Every number in the paper is produced by the scripts here from the files here.
 
